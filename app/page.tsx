@@ -171,7 +171,7 @@ export default function HomePage() {
           </p>
 
           <div className="hero-btns animate-up animate-up-3">
-            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-accent">Schedule Service</a>
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
           </div>
         </div>

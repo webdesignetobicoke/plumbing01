@@ -134,7 +134,7 @@ export default function Navbar() {
 
             <li><a href="tel:+16476864566" className="nav-phone">(647) 686-4566</a></li>
             <li className="nav-cta">
-              <Link href="/contact-us" className="btn btn-primary">Schedule Service</Link>
+              <Link href="/contact-us" className="btn btn-accent">Schedule Service</Link>
             </li>
           </ul>
 

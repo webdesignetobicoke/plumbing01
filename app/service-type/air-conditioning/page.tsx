@@ -31,7 +31,7 @@ export default function AirConditioningPage() {
           <p>Crystal Drain & Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
           <div className="page-hero-btns">
             <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-accent">Schedule Service</a>
           </div>
         </div>
       </section>

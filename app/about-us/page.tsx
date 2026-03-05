@@ -100,7 +100,7 @@ export default function AboutPage() {
           <p>Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for drain cleaning and plumbing services in Toronto GTA.</p>
           <div className="page-hero-btns">
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-accent">Schedule Service</a>
           </div>
         </div>
       </section>

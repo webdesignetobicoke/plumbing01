@@ -803,7 +803,7 @@ h1,h2,h3,h4,h5 {
   margin: 0 auto;
   padding: 0 2rem;
 }
-.page-hero .eyebrow { color: rgba(12,109,182,0.9); }
+.page-hero .eyebrow { color: #fff; }
 .page-hero h1 { color: #fff; font-size: clamp(2rem, 4vw, 3rem); margin: 0.25rem 0 1rem; }
 .page-hero p { color: rgba(255,255,255,0.75); max-width: 560px; }
 .page-hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
