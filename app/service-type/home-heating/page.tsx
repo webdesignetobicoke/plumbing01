@@ -32,7 +32,7 @@ export default function HomeHeatingPage() {
           <p>Crystal Drain & Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
           <div className="page-hero-btns">
             <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
           </div>
         </div>
       </section>

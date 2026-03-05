@@ -7,12 +7,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        gold: "#c9a84c",
-        "gold-light": "#e2c97e",
-        "gold-dark": "#9e7a2a",
-        forest: "#1a2e1a",
-        "forest-mid": "#2d4a2d",
-        "forest-light": "#3d5c3d",
+        primary: "#0c6db6",
+        "primary-light": "#1a7ecf",
+        "primary-dark": "#084fa3",
+        accent: "#ed1e26",
+        "accent-light": "#f53a3f",
+        "accent-dark": "#c01419",
         cream: "#f8f5ee",
       },
       fontFamily: {

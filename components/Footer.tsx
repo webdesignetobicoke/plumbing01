@@ -14,7 +14,7 @@ export default function Footer() {
             <Link href="/"><Image src={LOGO} alt="Crystal Drain & Plumbing" width={180} height={46} /></Link>
           </div>
           <a href="tel:+16476864566" className="footer-phone">(647) 686-4566</a>
-          <Link href="/contact-us" className="btn btn-gold" style={{ fontSize: "0.7rem", padding: "0.7rem 1.25rem" }}>
+          <Link href="/contact-us" className="btn btn-primary" style={{ fontSize: "0.7rem", padding: "0.7rem 1.25rem" }}>
             Schedule Service
           </Link>
         </div>

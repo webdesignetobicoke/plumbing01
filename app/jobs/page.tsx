@@ -30,14 +30,14 @@ export default function JobsPage() {
               <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=Plumbing+Jobs" alt="Plumbing Jobs Toronto" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Toronto, ON</h3>
-                <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Apply Now</a>
+                <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Now</a>
               </div>
             </div>
             <div style={{ overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.1)" }}>
               <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=GTA+Careers" alt="Careers in GTA" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Greater Toronto Area</h3>
-                <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Apply Now</a>
+                <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Now</a>
               </div>
             </div>
           </div>
@@ -49,8 +49,8 @@ export default function JobsPage() {
           <h2 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Ready to Join Our Team?</h2>
           <p style={{ color: "var(--text-mid)", marginBottom: "1.5rem" }}>Contact us today to discuss available positions and opportunities with Crystal Drain & Plumbing.</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="tel:+16476864566" className="btn btn-gold">(647) 686-4566</a>
-            <a href="/contact-us" className="btn btn-outline-gold">Contact Us</a>
+            <a href="tel:+16476864566" className="btn btn-primary">(647) 686-4566</a>
+            <a href="/contact-us" className="btn btn-outline-primary">Contact Us</a>
           </div>
         </div>
       </section>

@@ -115,7 +115,7 @@ export default function ContactPage() {
                 <label>Message</label>
                 <textarea placeholder="Describe your plumbing issue or question..." />
               </div>
-              <button className="btn btn-gold" style={{ width: "100%", justifyContent: "center" }}>
+              <button className="btn btn-primary" style={{ width: "100%", justifyContent: "center" }}>
                 Send Message
               </button>
               <p style={{ fontSize: "0.75rem", color: "var(--text-light)", marginTop: "1rem", textAlign: "center" }}>

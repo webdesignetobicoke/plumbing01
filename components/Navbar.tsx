@@ -134,7 +134,7 @@ export default function Navbar() {
 
             <li><a href="tel:+16476864566" className="nav-phone">(647) 686-4566</a></li>
             <li className="nav-cta">
-              <Link href="/contact-us" className="btn btn-gold">Schedule Service</Link>
+              <Link href="/contact-us" className="btn btn-primary">Schedule Service</Link>
             </li>
           </ul>
 
@@ -194,7 +194,7 @@ export default function Navbar() {
 
             <a href="tel:+16476864566" className="mobile-nav-phone">(647) 686-4566</a>
             <div style={{ marginTop: "1.25rem" }}>
-              <Link href="/contact-us" className="btn btn-gold" style={{ display: "block", textAlign: "center" }} onClick={() => setMobileOpen(false)}>
+              <Link href="/contact-us" className="btn btn-primary" style={{ display: "block", textAlign: "center" }} onClick={() => setMobileOpen(false)}>
                 Schedule Service
               </Link>
             </div>

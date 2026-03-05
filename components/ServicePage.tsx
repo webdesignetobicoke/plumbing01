@@ -63,7 +63,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
             <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "2rem", fontSize: "1rem", lineHeight: 1.7 }}>{tagline}</p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
               <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
-              <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+              <a href="https://booking.aspenmtnplumbing.com" className="btn btn-primary">Schedule Service</a>
             </div>
           </div>
           <div>
@@ -118,7 +118,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
               <div style={{ background: "var(--cream)", padding: "2rem", marginTop: "2.5rem", borderLeft: "4px solid var(--gold)" }}>
                 <h3 style={{ fontSize: "1.1rem", color: "var(--forest)", marginBottom: "0.5rem" }}>Schedule Your Service Today!</h3>
                 <p style={{ fontSize: "0.875rem", color: "var(--text-mid)", margin: "0 0 1.25rem" }}>Easy to use online booking platform with up-to-date availability.</p>
-                <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Book Online Now</a>
+                <a href="https://booking.aspenmtnplumbing.com" className="btn btn-primary">Book Online Now</a>
               </div>
             </div>
 

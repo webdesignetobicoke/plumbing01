@@ -171,7 +171,7 @@ export default function HomePage() {
           </p>
 
           <div className="hero-btns animate-up animate-up-3">
-            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function HomePage() {
                   </div>
                 ))}
               </div>
-              <Link href="/about-us" className="btn btn-outline-forest">About Us</Link>
+              <Link href="/about-us" className="btn btn-outline-secondary">About Us</Link>
             </div>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function HomePage() {
             <span className="eyebrow" style={{ color: "rgba(201,168,76,0.9)", textAlign: "center", display: "block", marginBottom: "0.5rem" }}>Crystal Drain & Plumbing</span>
             <h2>Schedule Your Service</h2>
             <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>We've simplified the process of scheduling a Crystal Drain & Plumbing expert for your drain and plumbing needs.</p>
-            <span className="btn btn-gold">Book Online Now</span>
+            <span className="btn btn-primary">Book Online Now</span>
           </div>
         </div>
       </a>
@@ -361,7 +361,7 @@ export default function HomePage() {
               <h2>Our Latest Articles</h2>
               <p>Check out Crystal Drain & Plumbing's up-to-date content on all things drain cleaning and plumbing services.</p>
             </div>
-            <Link href="/blog" className="btn btn-outline-forest" style={{ flexShrink: 0 }}>Our Blog</Link>
+            <Link href="/blog" className="btn btn-outline-secondary" style={{ flexShrink: 0 }}>Our Blog</Link>
           </div>
           <div className="blog-grid">
             {articles.map(a => (
@@ -392,7 +392,7 @@ export default function HomePage() {
           <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
             <p style={{ color: "var(--text-mid)", marginBottom: "1rem", fontWeight: 700 }}>Still have questions?</p>
             <p style={{ color: "var(--text-mid)", marginBottom: "1.5rem", fontSize: "0.9rem" }}>Feel free to reach out to Aspen Mountain Plumbing.</p>
-            <Link href="/contact-us" className="btn btn-gold">Contact Us</Link>
+            <Link href="/contact-us" className="btn btn-primary">Contact Us</Link>
           </div>
         </div>
       </section>

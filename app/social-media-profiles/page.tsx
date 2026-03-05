@@ -30,7 +30,7 @@ export default function SocialMediaPage() {
           <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "0.5rem" }}>The Gold Leaf Standard of Plumbing.</p>
           <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.875rem", marginBottom: "2rem" }}>Greater Toronto Area</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="https://www.facebook.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Facebook</a>
+            <a href="https://www.facebook.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Facebook</a>
             <a href="https://www.instagram.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">Instagram</a>
             <a href="https://www.youtube.com/@aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">YouTube</a>
             <a href="/contact-us" className="btn btn-outline-white">Schedule Service</a>
@@ -53,7 +53,7 @@ export default function SocialMediaPage() {
           <div style={{ textAlign: "center", background: "var(--forest)", padding: "2.5rem", color: "#fff" }}>
             <h3 style={{ color: "var(--gold)", marginBottom: "1rem" }}>WEBSITE LINKS</h3>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <a href="/contact-us" className="btn btn-gold">SCHEDULE SERVICE</a>
+              <a href="/contact-us" className="btn btn-primary">SCHEDULE SERVICE</a>
               <Link href="/about-us" className="btn btn-outline-white">ABOUT US</Link>
               <Link href="/contact-us" className="btn btn-outline-white">CONTACT</Link>
             </div>

@@ -100,7 +100,7 @@ export default function AboutPage() {
           <p>Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for drain cleaning and plumbing services in Toronto GTA.</p>
           <div className="page-hero-btns">
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -165,7 +165,7 @@ export default function AboutPage() {
             <h2>Our Team</h2>
             <p>With decades of combined experience, the team at Aspen Mountain Plumbing ensures top-notch service and customer satisfaction.</p>
             <div style={{ marginTop: "1rem" }}>
-              <Link href="/jobs" className="btn btn-gold">Now Hiring!</Link>
+              <Link href="/jobs" className="btn btn-primary">Now Hiring!</Link>
             </div>
           </div>
 

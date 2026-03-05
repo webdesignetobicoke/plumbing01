@@ -28,7 +28,7 @@ export default function PhotoUploadPage() {
             <a href="tel:+18332697794" style={{ color: "var(--gold)", fontWeight: 900, fontSize: "1.25rem", display: "block", marginBottom: "0.5rem" }}>(647) 686-4566</a>
             <p style={{ color: "var(--text-mid)", fontSize: "0.875rem" }}>or use our online contact form</p>
           </div>
-          <a href="/contact-us" className="btn btn-gold">Contact Us</a>
+          <a href="/contact-us" className="btn btn-primary">Contact Us</a>
         </div>
       </section>
 

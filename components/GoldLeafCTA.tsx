@@ -10,7 +10,7 @@ export default function GoldLeafCTA() {
         </p>
         <div className="cta-btns">
           <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
-          <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
+          <a href="/contact-us" className="btn btn-primary">Schedule Service</a>
         </div>
       </div>
     </section>
