@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Air Conditioning Services Wyoming | Crystal Drain & Plumbing",
-  description: "Crystal Drain & Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. Serving Wyoming homeowners.",
+  title: "Air Conditioning Services Toronto | Crystal Drain & Plumbing",
+  description: "Crystal Drain & Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. Serving Toronto homeowners.",
 };
 
 const services = [
@@ -40,7 +40,7 @@ export default function AirConditioningPage() {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center", marginBottom: "4rem" }}>
             <div>
               <span className="eyebrow">Stay Cool</span>
-              <h2>Expert Air Conditioning Services Across Wyoming</h2>
+              <h2>Expert Air Conditioning Services Across Toronto</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "1rem" }}>
                 Whether you need a new AC installation, emergency repair, or routine maintenance to keep your system running at peak efficiency, Crystal Drain & Plumbing is your trusted partner for all things cooling.
               </p>

@@ -224,9 +224,9 @@ export default function HomePage() {
               <h2>About Us - Aspen Mountain Plumbing</h2>
               <div className="about-pillars">
                 {[
-                  { title: "A Passion For Great Service", desc: "It's our passion for great service that drives our team to exceed the expectations of every Wyoming homeowner." },
+                  { title: "A Passion For Great Service", desc: "It's our passion for great service that drives our team to exceed the expectations of every Toronto GTA homeowner." },
                   { title: "A Customer First Experience", desc: "We prioritize your needs, ensuring a personalized and exceptional experience with each job we service." },
-                  { title: "A Commitment To Quality", desc: "Our unwavering dedication to excellence ensures Wyoming homeowner receives reliable, top-quality service every time." },
+                  { title: "A Commitment To Quality", desc: "Our unwavering dedication to excellence ensures every Toronto homeowner receives reliable, top-quality service every time." },
                 ].map(p => (
                   <div key={p.title} className="about-pillar">
                     <Image src={LOGO_ICON} alt="" width={32} height={32} />

@@ -109,7 +109,7 @@ export default function ContactPage() {
               </div>
               <div className="form-group">
                 <label>Your City</label>
-                <input type="text" placeholder="Rock Springs, Green River, Cheyenne..." />
+                <input type="text" placeholder="Toronto, Mississauga, Etobicoke..." />
               </div>
               <div className="form-group">
                 <label>Message</label>

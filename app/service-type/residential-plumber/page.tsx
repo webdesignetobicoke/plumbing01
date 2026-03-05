@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Residential Plumbing Services Wyoming | Crystal Drain & Plumbing",
-  description: "Complete residential plumbing solutions for Wyoming homes. Expert water heater services, pipe repairs & water line installations. Serving Rock Springs, Cheyenne & beyond.",
+  title: "Residential Plumbing Services Toronto | Crystal Drain & Plumbing",
+  description: "Complete residential plumbing solutions for Toronto homes. Expert water heater services, pipe repairs & water line installations. Serving Rock Springs, Cheyenne & beyond.",
 };
 
 const services = [

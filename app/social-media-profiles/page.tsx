@@ -6,17 +6,17 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Connect With Aspen Mountain Plumbing | Wyoming Social Media Profiles",
-  description: "Follow Aspen Mountain Plumbing on social media. Find us on Facebook, Instagram, YouTube, and more.",
+  title: "Connect With Crystal Drain & Plumbing | Toronto Social Media Profiles",
+  description: "Follow Crystal Drain & Plumbing on social media. Find us on Facebook, Instagram, YouTube, and more.",
 };
 
 const articles = [
-  { title: "The Water in Cheyenne, WY: A Plumber's Look at its History, Hardness, and Your Health", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/68a34377a8cfd2968f747389_Aspen%20Mountain%20Plumbing%20Cheyenne%20WY%20near%20the%20water%20towers%20perched%20atop%20Storey%20Boulevard.jpg" },
-  { title: "Heat Transfer vs. Heat Retention in Your Wyoming Home", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/67d02d52a8bd4ac3c3e7772e_heat-transfer-vs-heat-retention-wyoming-home-heating-guide.jpg" },
-  { title: "Sweetwater County Homeowner's Guide to Home Heating", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/6786d19bd74dff5ba3701676_Sweetwater%20County%20Wyoming%20Home%20Heating%20Guide.jpg" },
-  { title: "Western Wyoming Community College Welcomes Aspen Mountain Plumbing", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/671fe6e5d6d5be8ad29c6cce_ibOjsk2qIVx3xnlW55kduEuQ5MH0Ee_fV9tIl-rFZtw.jpeg" },
-  { title: "Guide: Dominion Energy's Wyoming Plumbing Rebates", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/671fe6cb21e9f78ec54d2474_nAiTUNw8YoQVOKXqM5lP9UNsVFz7L4EZR10nJSEGbu4.jpeg" },
-  { title: "A Guide to Dual-Sink Installations in Your Master Bathroom", href: "/blog", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/671fe6d31686a387efd2eef2_pYTAb-okWKHwiB_2831Bki27bpYukXRwegEqyUtCntM.jpeg" },
+  { title: "Toronto Water Quality: What Every Homeowner Should Know", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Water" },
+  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Winter+Pipes" },
+  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Rebates" },
+  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Tech" },
+  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Tankless" },
+  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Bathroom" },
 ];
 
 export default function SocialMediaPage() {
@@ -25,10 +25,10 @@ export default function SocialMediaPage() {
       <Navbar />
       <section style={{ background: "var(--forest)", padding: "4rem 2rem", textAlign: "center" }}>
         <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "1rem" }}>ASPEN MOUNTAIN PLUMBING</p>
+          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "1rem" }}>CRYSTAL DRAIN & PLUMBING</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "0.75rem" }}>Social Media Profiles</h1>
           <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "0.5rem" }}>The Gold Leaf Standard of Plumbing.</p>
-          <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.875rem", marginBottom: "2rem" }}>Wyoming</p>
+          <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.875rem", marginBottom: "2rem" }}>Greater Toronto Area</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="https://www.facebook.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Facebook</a>
             <a href="https://www.instagram.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">Instagram</a>

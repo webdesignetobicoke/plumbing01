@@ -6,7 +6,7 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Home Heating Services Wyoming | Crystal Drain & Plumbing",
+  title: "Home Heating Services Toronto | Crystal Drain & Plumbing",
   description: "Crystal Drain & Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. *Not available in Albany or Laramie County.",
 };
 
@@ -43,12 +43,12 @@ export default function HomeHeatingPage() {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center", marginBottom: "4rem" }}>
             <div>
               <span className="eyebrow">Expert HVAC Service</span>
-              <h2>Keeping Wyoming Homes Warm All Winter Long</h2>
+              <h2>Keeping Toronto Homes Warm All Winter Long</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "1rem" }}>
                 Our team of certified HVAC technicians has undergone extensive training to diagnose, repair, and maintain a wide range of home heating systems. Whether you have a traditional furnace, a heat pump, or a boiler, we&apos;ve got you covered.
               </p>
               <p style={{ color: "var(--text-mid)" }}>
-                From annual tune-ups and maintenance to emergency repairs, we&apos;re here to ensure that your heating system runs efficiently and effectively through Wyoming&apos;s harshest winters.
+                From annual tune-ups and maintenance to emergency repairs, we&apos;re here to ensure that your heating system runs efficiently and effectively through Toronto&apos;s harshest winters.
               </p>
             </div>
             <Image

@@ -4,8 +4,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Plumbing & HVAC Video Resources | Aspen Mountain Plumbing Wyoming",
-  description: "Watch plumbing and HVAC videos from Aspen Mountain Plumbing — tips, service walkthroughs, and more from Wyoming's Gold Leaf plumbing experts.",
+  title: "Plumbing & HVAC Video Resources | Crystal Drain & Plumbing Toronto",
+  description: "Watch plumbing and HVAC videos from Crystal Drain & Plumbing — tips, service walkthroughs, and more from Toronto's trusted drain cleaning and plumbing experts.",
 };
 
 export default function VideosPage() {
@@ -16,7 +16,7 @@ export default function VideosPage() {
         <div style={{ maxWidth: 800, margin: "0 auto" }}>
           <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Video Vault</h1>
-          <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Watch our latest plumbing tips, service walkthroughs, and company updates from Wyoming's Gold Leaf plumbing experts.</p>
+          <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Watch our latest plumbing tips, service walkthroughs, and company updates from Crystal Drain & Plumbing's Toronto and GTA experts.</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="tel:+18332697794" className="btn btn-gold">(647) 686-4566</a>
             <a href="/contact-us" className="btn btn-outline-white">Schedule Service</a>

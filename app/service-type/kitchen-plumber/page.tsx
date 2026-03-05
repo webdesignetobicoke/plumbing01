@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Plumber Services Wyoming | Crystal Drain & Plumbing",
-  description: "Need a licensed plumber to add value to your kitchen? Crystal Drain & Plumbing offers complete kitchen plumbing solutions across Wyoming.",
+  title: "Kitchen Plumber Services Toronto | Crystal Drain & Plumbing",
+  description: "Need a licensed plumber to add value to your kitchen? Crystal Drain & Plumbing offers complete kitchen plumbing solutions across Toronto.",
 };
 
 const services = [

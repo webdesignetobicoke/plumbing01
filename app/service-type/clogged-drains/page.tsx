@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Clogged Drain Services Wyoming | Crystal Drain & Plumbing",
-  description: "Expert clogged drain services across Wyoming. Our technicians are always available to answer your drain cleaning questions and resolve any blockage fast.",
+  title: "Clogged Drain Services Toronto | Crystal Drain & Plumbing",
+  description: "Expert clogged drain services across Toronto. Our technicians are always available to answer your drain cleaning questions and resolve any blockage fast.",
 };
 
 const services = [
@@ -27,7 +27,7 @@ export default function CloggedDrainsPage() {
         <div className="page-hero-inner">
           <span className="eyebrow">Crystal Drain & Plumbing</span>
           <h1>Clogged Drains</h1>
-          <p>If you are looking for a plumber in Wyoming that can provide clogged drain repair services, then Crystal Drain & Plumbing is the company for you. Our technicians are always available to answer your drain cleaning questions.</p>
+          <p>If you are looking for a plumber in Toronto GTA that can provide clogged drain repair services, then Crystal Drain & Plumbing is the company for you. Our technicians are always available to answer your drain cleaning questions.</p>
         </div>
       </section>
 
