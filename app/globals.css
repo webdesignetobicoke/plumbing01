@@ -54,7 +54,7 @@ h1,h2,h3,h4,h5 {
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--accent);
   margin-bottom: 0.5rem;
 }
 
@@ -113,6 +113,17 @@ h1,h2,h3,h4,h5 {
 .btn-outline-primary:hover {
   background: var(--primary);
   color: #fff;
+}
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.btn-accent:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(237,30,38,0.35);
 }
 
 /* =====================================================
@@ -252,7 +263,7 @@ h1,h2,h3,h4,h5 {
   max-width: 580px;
   text-transform: capitalize;
 }
-.hero h1 span { color: var(--primary); }
+.hero h1 span { color: var(--accent); }
 .hero-sub {
   color: rgba(255,255,255,0.85);
   font-size: 1rem;
@@ -278,7 +289,7 @@ h1,h2,h3,h4,h5 {
   letter-spacing: 0.05em;
 }
 .hero-rating .stars { display: flex; gap: 2px; }
-.hero-rating .star { color: var(--primary); font-size: 0.9rem; }
+.hero-rating .star { color: var(--accent); font-size: 0.9rem; }
 .hero-rating .score { color: #fff; font-weight: 900; font-size: 1.1rem; }
 .hero-rating .reviews { color: rgba(255,255,255,0.7); font-size: 0.75rem; }
 .hero-rating .service-type {
@@ -407,7 +418,7 @@ h1,h2,h3,h4,h5 {
   position: absolute;
   bottom: -12px; right: -12px;
   width: 80px; height: 80px;
-  border: 3px solid rgba(12,109,182,0.3);
+  border: 3px solid var(--accent);
   z-index: 0;
 }
 .about-image-wrap img {
@@ -464,8 +475,10 @@ h1,h2,h3,h4,h5 {
 .service-card-body h3 {
   font-size: 1.1rem;
   font-weight: 600;
-  color: var(--primary);
+  color: #000;
   margin: 0 0 0.5rem;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.5rem;
 }
 .service-card-body p {
   font-size: 0.85rem;
@@ -481,7 +494,7 @@ h1,h2,h3,h4,h5 {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--accent);
   transition: gap 0.2s;
 }
 .service-card:hover .service-card-link { gap: 0.7rem; }
@@ -575,10 +588,10 @@ h1,h2,h3,h4,h5 {
 .review-card {
   background: var(--cream);
   padding: 1.5rem;
-  border-left: 3px solid var(--primary);
+  border-left: 3px solid var(--accent);
 }
 .review-stars { display: flex; gap: 2px; margin-bottom: 1rem; }
-.review-star { color: var(--primary); font-size: 1rem; }
+.review-star { color: var(--accent); font-size: 1rem; }
 .review-text {
   font-size: 0.875rem;
   color: var(--text-mid);
@@ -614,7 +627,7 @@ h1,h2,h3,h4,h5 {
 .blog-card-tag {
   position: absolute;
   top: 0.75rem; left: 0.75rem;
-  background: var(--primary);
+  background: var(--accent);
   color: #fff;
   font-size: 0.6rem;
   font-weight: 900;
@@ -664,11 +677,11 @@ h1,h2,h3,h4,h5 {
 .faq-question:hover { background: var(--cream); }
 .faq-icon {
   width: 20px; height: 20px;
-  border: 2px solid var(--primary);
+  border: 2px solid var(--accent);
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
-  color: var(--primary);
+  color: var(--accent);
   font-size: 1rem;
   line-height: 1;
   transition: transform 0.2s;
@@ -701,7 +714,7 @@ h1,h2,h3,h4,h5 {
   margin: 0 auto;
   padding: 0 2rem;
 }
-.cta-banner .gold-star { color: var(--primary); font-size: 2rem; display: block; margin-bottom: 0.75rem; }
+.cta-banner .gold-star { color: var(--accent); font-size: 2rem; display: block; margin-bottom: 0.75rem; }
 .cta-banner h2 { font-size: clamp(2rem, 4vw, 3rem); color: #fff; margin: 0 0 1rem; }
 .cta-banner p { color: rgba(255,255,255,0.75); margin: 0 0 2rem; font-size: 1rem; }
 .cta-btns { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
@@ -813,7 +826,7 @@ h1,h2,h3,h4,h5 {
   top: 0.2rem;
   width: 12px; height: 12px;
   border-radius: 50%;
-  background: var(--primary);
+  background: var(--accent);
   border: 2px solid #fff;
 }
 .timeline-year {
@@ -837,7 +850,7 @@ h1,h2,h3,h4,h5 {
 .team-card:hover .team-card-img img { transform: scale(1.04); }
 .team-card-body { padding: 1.25rem; }
 .team-card-name { font-weight: 700; font-size: 1rem; color: var(--primary); margin: 0 0 0.2rem; }
-.team-card-role { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); margin: 0 0 0.75rem; }
+.team-card-role { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.75rem; }
 .team-card-bio { font-size: 0.8rem; color: var(--text-mid); margin: 0 0 1rem; line-height: 1.6; }
 .team-card a { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); transition: color 0.15s; }
 .team-card a:hover { color: var(--primary); }
