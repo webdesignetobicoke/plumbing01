@@ -42,21 +42,21 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
       <Navbar />
 
       {/* Breadcrumb + hero */}
-      <section style={{ background: "var(--forest)", paddingBottom: 0 }}>
+      <section style={{ background: "var(--primary)", paddingBottom: 0 }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", padding: "1rem 2rem 0", display: "flex", gap: "0.5rem", alignItems: "center" }}>
-          <Link href={parentCategory.href} style={{ color: "var(--gold)", fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.05em" }}>{parentCategory.label}</Link>
+          <Link href={parentCategory.href} style={{ color: "#fff", fontSize: "0.78rem", fontWeight: 700, letterSpacing: "0.05em" }}>{parentCategory.label}</Link>
           <span style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem" }}>›</span>
           <span style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.78rem" }}>{title}</span>
         </div>
       </section>
 
       {/* Hero image + title */}
-      <section style={{ background: "var(--forest)" }}>
+      <section style={{ background: "var(--primary)" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", padding: "1.5rem 2rem 3rem", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "3rem", alignItems: "center" }}>
           <div>
             <h1 style={{ color: "#fff", fontSize: "clamp(2rem, 4vw, 3rem)", marginBottom: "1rem" }}>{title}</h1>
             <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "1.25rem" }}>
-              <span style={{ color: "var(--gold)", fontSize: "1rem" }}>★★★★★</span>
+              <span style={{ color: "var(--accent)", fontSize: "1rem" }}>★★★★★</span>
               <span style={{ color: "#fff", fontWeight: 900 }}>4.7</span>
               <a href="https://maps.google.com/maps?cid=17655562515239911386" style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.8rem" }}>(353)</a>
             </div>
@@ -87,14 +87,14 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
             <div>
               {sections.map((sec, i) => (
                 <div key={i} style={{ marginBottom: "2rem" }}>
-                  <h2 style={{ fontSize: "1.25rem", color: "var(--forest)", marginBottom: "1rem" }}>{sec.heading}</h2>
+                  <h2 style={{ fontSize: "1.25rem", color: "#000", marginBottom: "1rem" }}>{sec.heading}</h2>
                   {sec.paragraphs?.map((p, j) => (
-                    <p key={j} style={{ color: "var(--text-mid)", fontSize: "0.925rem", lineHeight: 1.8, marginBottom: "0.75rem" }}>{p}</p>
+                    <p key={j} style={{ color: "#444", fontSize: "0.925rem", lineHeight: 1.8, marginBottom: "0.75rem" }}>{p}</p>
                   ))}
                   {sec.items && (
                     <ul style={{ paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.5rem" }}>
                       {sec.items.map((item, j) => (
-                        <li key={j} style={{ color: "var(--text-mid)", fontSize: "0.9rem", lineHeight: 1.7 }}>{item}</li>
+                        <li key={j} style={{ color: "#444", fontSize: "0.9rem", lineHeight: 1.7 }}>{item}</li>
                       ))}
                     </ul>
                   )}
@@ -104,45 +104,45 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
               {/* FAQs */}
               {faqs && faqs.length > 0 && (
                 <div style={{ marginTop: "2.5rem" }}>
-                  <h2 style={{ fontSize: "1.25rem", color: "var(--forest)", marginBottom: "1.5rem" }}>FAQs on {title}</h2>
+                  <h2 style={{ fontSize: "1.25rem", color: "#000", marginBottom: "1.5rem" }}>FAQs on {title}</h2>
                   {faqs.map((faq, i) => (
-                    <div key={i} style={{ borderBottom: "1px solid var(--border)", paddingBottom: "1.25rem", marginBottom: "1.25rem" }}>
-                      <h3 style={{ fontSize: "0.95rem", fontFamily: "'Lato', sans-serif", fontWeight: 700, color: "var(--forest)", marginBottom: "0.5rem" }}>{faq.q}</h3>
-                      <p style={{ fontSize: "0.875rem", color: "var(--text-mid)", margin: 0, lineHeight: 1.75 }}>{faq.a}</p>
+                    <div key={i} style={{ borderBottom: "1px solid #e0e0e0", paddingBottom: "1.25rem", marginBottom: "1.25rem" }}>
+                      <h3 style={{ fontSize: "0.95rem", fontFamily: "'Lato', sans-serif", fontWeight: 700, color: "#000", marginBottom: "0.5rem" }}>{faq.q}</h3>
+                      <p style={{ fontSize: "0.875rem", color: "#444", margin: 0, lineHeight: 1.75 }}>{faq.a}</p>
                     </div>
                   ))}
                 </div>
               )}
 
               {/* Schedule CTA inline */}
-              <div style={{ background: "var(--cream)", padding: "2rem", marginTop: "2.5rem", borderLeft: "4px solid var(--gold)" }}>
-                <h3 style={{ fontSize: "1.1rem", color: "var(--forest)", marginBottom: "0.5rem" }}>Schedule Your Service Today!</h3>
-                <p style={{ fontSize: "0.875rem", color: "var(--text-mid)", margin: "0 0 1.25rem" }}>Easy to use online booking platform with up-to-date availability.</p>
-                <a href="https://booking.aspenmtnplumbing.com" className="btn btn-primary">Book Online Now</a>
+              <div style={{ background: "#f8f8f8", padding: "2rem", marginTop: "2.5rem", borderLeft: "4px solid var(--accent)" }}>
+                <h3 style={{ fontSize: "1.1rem", color: "#000", marginBottom: "0.5rem" }}>Schedule Your Service Today!</h3>
+                <p style={{ fontSize: "0.875rem", color: "#444", margin: "0 0 1.25rem" }}>Easy to use online booking platform with up-to-date availability.</p>
+                <a href="https://booking.aspenmtnplumbing.com" className="btn btn-accent">Book Online Now</a>
               </div>
             </div>
 
             {/* Sidebar */}
             <aside style={{ position: "sticky", top: "90px" }}>
               {/* Google profiles */}
-              <div style={{ background: "var(--cream)", padding: "1.5rem", marginBottom: "1.5rem" }}>
-                <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--gold)", marginBottom: "1rem" }}>Our Google Business Profiles</h4>
+              <div style={{ background: "#f8f8f8", padding: "1.5rem", marginBottom: "1.5rem" }}>
+                <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--accent)", marginBottom: "1rem" }}>Our Google Business Profiles</h4>
                 {googleProfiles.map(p => (
                   <a key={p.city} href={p.href} target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "0.75rem", background: "#fff", marginBottom: "0.5rem", transition: "box-shadow 0.15s", boxShadow: "0 1px 4px rgba(0,0,0,0.07)" }}>
-                    <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "var(--forest)", marginBottom: "0.2rem" }}>Aspen Mountain Plumbing - {p.city}</div>
+                    <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "#000", marginBottom: "0.2rem" }}>Aspen Mountain Plumbing - {p.city}</div>
                     <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-                      <span style={{ color: "var(--gold)", fontSize: "0.8rem" }}>★★★★★</span>
-                      <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--forest)" }}>{p.rating}</span>
-                      <span style={{ fontSize: "0.72rem", color: "var(--text-light)" }}>({p.reviews})</span>
+                      <span style={{ color: "var(--accent)", fontSize: "0.8rem" }}>★★★★★</span>
+                      <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "#000" }}>{p.rating}</span>
+                      <span style={{ fontSize: "0.72rem", color: "#666" }}>({p.reviews})</span>
                     </div>
-                    <div style={{ fontSize: "0.7rem", color: "var(--gold)", fontWeight: 700, marginTop: "0.35rem" }}>Book Online →</div>
+                    <div style={{ fontSize: "0.7rem", color: "var(--accent)", fontWeight: 700, marginTop: "0.35rem" }}>Book Online →</div>
                   </a>
                 ))}
               </div>
 
               {/* Service categories */}
-              <div style={{ background: "var(--forest)", padding: "1.5rem" }}>
-                <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--gold)", marginBottom: "1rem" }}>Service Categories</h4>
+              <div style={{ background: "var(--primary)", padding: "1.5rem" }}>
+                <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "#fff", marginBottom: "1rem" }}>Service Categories</h4>
                 {serviceCategories.map(cat => (
                   <Link key={cat.href} href={cat.href} style={{ display: "flex", alignItems: "center", gap: "0.6rem", padding: "0.6rem 0", borderBottom: "1px solid rgba(255,255,255,0.08)", color: "rgba(255,255,255,0.75)", fontSize: "0.82rem", transition: "color 0.15s" }}>
                     <Image src={WEBCLIP} alt="" width={20} height={20} />
