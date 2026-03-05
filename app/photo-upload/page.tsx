@@ -4,7 +4,7 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Upload Your Photo | Aspen Mountain Plumbing Wyoming",
+  title: "Upload Your Photo | Crystal Drain & Plumbing Toronto",
   description: "Share a photo of your plumbing issue with Aspen Mountain Plumbing so we can better prepare for your service appointment.",
 };
 

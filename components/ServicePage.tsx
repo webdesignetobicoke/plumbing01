@@ -16,9 +16,9 @@ const serviceCategories = [
 ];
 
 const googleProfiles = [
-  { city: "Rock Springs, WY", rating: "4.7", reviews: "350", href: "https://maps.app.goo.gl/BFQAnaVebjxBJtbf8" },
-  { city: "Cheyenne, WY", rating: "5.0", reviews: "89", href: "https://maps.app.goo.gl/UBr4b9E63XxW6vJN9" },
-  { city: "Green River, WY", rating: "4.8", reviews: "102", href: "https://maps.app.goo.gl/DM1T9vAe5RJuQeBX7" },
+  { city: "Toronto, ON", rating: "4.9", reviews: "428", href: "https://maps.app.goo.gl/" },
+  { city: "Mississauga, ON", rating: "4.8", reviews: "356", href: "https://maps.app.goo.gl/" },
+  { city: "Etobicoke, ON", rating: "4.8", reviews: "312", href: "https://maps.app.goo.gl/" },
 ];
 
 export interface ServiceSection {

@@ -2,7 +2,7 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom Plumbing Remodeling | Crystal Drain & Plumbing Wyoming",
+  title: "Bathroom Plumbing Remodeling | Crystal Drain & Plumbing Toronto",
   description: "Crystal Drain & Plumbing handles all plumbing aspects of bathroom remodels — from relocating drain lines to installing new fixtures and supply lines.",
 };
 
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Why Choose Crystal Drain & Plumbing for Your Remodel",
-          items: ["Licensed Wyoming plumbers familiar with local code requirements", "Experience with all fixture types and custom shower systems", "Coordination with general contractors and tile setters", "Transparent pricing and detailed scope of work before work begins"],
+          items: ["Licensed Toronto plumbers familiar with local code requirements", "Experience with all fixture types and custom shower systems", "Coordination with general contractors and tile setters", "Transparent pricing and detailed scope of work before work begins"],
         }
       ]}
       faqs={[

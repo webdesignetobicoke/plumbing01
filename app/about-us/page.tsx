@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const timeline = [
-  { year: "2013", text: "Official founding year of Aspen Mountain Plumbing in Wyoming." },
+  { year: "2013", text: "Official founding year as a plumbing service company." },
   { year: "2015", text: "Beginning to grow as we hire our first service technician." },
   { year: "2017", text: "We received the keys to our first plumbing shop." },
   { year: "2019", text: "Aspen Mountain Plumbing rebrands with Gold Leaf logo." },
@@ -148,7 +148,7 @@ export default function AboutPage() {
               </div>
               <Image
                 src="https://via.placeholder.com/500x400/2B5D4C/FFFFFF?text=Plumbing+Team"
-                alt="Plumbers in Wyoming"
+                alt="Crystal Drain & Plumbing Team"
                 width={600} height={380}
                 style={{ width: "100%", height: "280px", objectFit: "cover" }}
               />
