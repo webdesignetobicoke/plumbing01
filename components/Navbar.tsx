@@ -40,6 +40,10 @@ const companyLinks = [
   { label: "Reviews", href: "/reviews" },
   { label: "Video Vault", href: "/videos" },
   { label: "Social Media", href: "/social-media-profiles" },
+  { label: "Gold Leaf Club", href: "/gold-leaf-club" },
+  { label: "Leasing Program", href: "/leasing-program" },
+  { label: "Franchising", href: "/franchising" },
+  { label: "Photo Upload", href: "/photo-upload" },
   { label: "Hiring", href: "/jobs" },
   { label: "Financing", href: "/financing" },
 ];
@@ -172,7 +176,15 @@ export default function Navbar() {
               </div>
             )}
 
-            <Link href="/about-us" className="mobile-nav-link" onClick={() => setMobileOpen(false)}>Company</Link>
+            <button className="mobile-nav-link" style={{ background: "none", border: "none", cursor: "pointer", width: "100%", textAlign: "left", display: "flex", justifyContent: "space-between" }} onClick={() => toggleSection("company")}>
+              Company <ChevronDown />
+            </button>
+            {mobileSection === "company" && (
+              <div className="mobile-nav-section">
+                {companyLinks.map(l => <Link key={l.href} href={l.href} className="mobile-nav-sub-link" onClick={() => setMobileOpen(false)}>{l.label}</Link>)}
+              </div>
+            )}
+
             <Link href="/contact-us" className="mobile-nav-link" onClick={() => setMobileOpen(false)}>Contact</Link>
 
             <a href="tel:+16476864566" className="mobile-nav-phone">(647) 686-4566</a>
