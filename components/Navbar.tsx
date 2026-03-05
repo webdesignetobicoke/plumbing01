@@ -77,7 +77,7 @@ export default function Navbar() {
         <div className="navbar-inner">
           {/* Logo */}
           <Link href="/" className="nav-logo">
-            <Image src={LOGO} alt="Crystal Drain & Plumbing" width={280} height={70} priority />
+            <Image src={LOGO} alt="Crystal Drain & Plumbing" width={360} height={90} priority />
           </Link>
 
           {/* Desktop nav */}
