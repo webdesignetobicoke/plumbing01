@@ -12,9 +12,9 @@ export default function VideosPage() {
   return (
     <>
       <Navbar />
-      <section style={{ background: "var(--forest)", padding: "3rem 2rem", textAlign: "center" }}>
+      <section style={{ background: "var(--primary)", padding: "3rem 2rem", textAlign: "center" }}>
         <div style={{ maxWidth: 800, margin: "0 auto" }}>
-          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
+          <p style={{ color: "var(--accent)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Video Vault</h1>
           <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Watch our latest plumbing tips, service walkthroughs, and company updates from Crystal Drain & Plumbing's Toronto and GTA experts.</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>

@@ -130,9 +130,9 @@ export default function ReviewsPage() {
   return (
     <>
       <Navbar />
-      <section style={{ background: "var(--forest)", padding: "3rem 2rem" }}>
+      <section style={{ background: "var(--primary)", padding: "3rem 2rem" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", textAlign: "center" }}>
-          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
+          <p style={{ color: "var(--accent)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Our Reviews</h1>
           <p style={{ color: "rgba(255,255,255,0.75)", maxWidth: 600, margin: "0 auto" }}>
             Toggle between our different Google Business Profile locations to see what homeowners near you are saying about Aspen Mountain Plumbing.
@@ -144,7 +144,7 @@ export default function ReviewsPage() {
         <div className="container">
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap", marginBottom: "2.5rem" }}>
             {locations.map(loc => (
-              <span key={loc} style={{ padding: "0.4rem 1.25rem", border: "1px solid var(--forest)", fontSize: "0.8rem", fontWeight: 700, color: "var(--forest)", borderRadius: "2px", cursor: "pointer" }}>{loc}</span>
+              <span key={loc} style={{ padding: "0.4rem 1.25rem", border: "1px solid var(--primary)", fontSize: "0.8rem", fontWeight: 700, color: "var(--primary)", borderRadius: "2px", cursor: "pointer" }}>{loc}</span>
             ))}
           </div>
 
@@ -154,12 +154,12 @@ export default function ReviewsPage() {
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "0.75rem" }}>
                   <Image src={r.img} alt={r.name} width={40} height={40} style={{ borderRadius: "50%", objectFit: "cover" }} />
                   <div>
-                    <div style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--forest)" }}>{r.name}</div>
+                    <div style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--primary)" }}>{r.name}</div>
                     <div style={{ fontSize: "0.75rem", color: "var(--text-mid)" }}>{r.location}</div>
                   </div>
                   <span style={{ marginLeft: "auto", fontSize: "0.7rem", color: "#4285F4", fontWeight: 700 }}>Google</span>
                 </div>
-                <div style={{ color: "var(--gold)", fontSize: "0.9rem", marginBottom: "0.5rem" }}>★★★★★</div>
+                <div style={{ color: "var(--accent)", fontSize: "0.9rem", marginBottom: "0.5rem" }}>★★★★★</div>
                 <p style={{ fontSize: "0.85rem", color: "var(--text-mid)", lineHeight: 1.7, margin: 0 }}>{r.text}</p>
               </div>
             ))}

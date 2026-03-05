@@ -139,7 +139,7 @@ export default function AboutPage() {
                     { title: "Quality Assurance", desc: "We ensure every job meets our high standards and exceeds your expectations." },
                     { title: "Customer Focus", desc: "Your satisfaction is our priority, and we strive for excellence in every project." },
                   ].map(card => (
-                    <div key={card.title} style={{ background: "var(--cream)", padding: "1.5rem", borderLeft: "3px solid var(--gold)" }}>
+                    <div key={card.title} style={{ background: "var(--cream)", padding: "1.5rem", borderLeft: "3px solid var(--accent)" }}>
                       <h3 style={{ fontSize: "1rem", marginBottom: "0.5rem" }}>{card.title}</h3>
                       <p style={{ fontSize: "0.875rem", color: "var(--text-mid)", margin: 0 }}>{card.desc}</p>
                     </div>

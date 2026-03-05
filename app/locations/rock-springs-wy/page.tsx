@@ -50,7 +50,7 @@ export default function RockSpringsPage() {
                   { label: "HVAC", items: ["Furnace Installation", "AC Services", "Heat Pumps", "Annual Tune-Ups"] },
                 ].map(cat => (
                   <div key={cat.label} style={{ background: "var(--cream)", padding: "1.25rem" }}>
-                    <h4 style={{ fontSize: "0.75rem", fontWeight: 900, letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--gold)", marginBottom: "0.75rem" }}>{cat.label}</h4>
+                    <h4 style={{ fontSize: "0.75rem", fontWeight: 900, letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--accent)", marginBottom: "0.75rem" }}>{cat.label}</h4>
                     <ul style={{ fontSize: "0.82rem", color: "var(--text-mid)", lineHeight: 2, padding: 0, listStyle: "none" }}>
                       {cat.items.map(i => <li key={i}>→ {i}</li>)}
                     </ul>
@@ -70,9 +70,9 @@ export default function RockSpringsPage() {
               />
 
               {/* Local reviews */}
-              <div style={{ background: "var(--cream)", padding: "1.5rem", borderLeft: "3px solid var(--gold)" }}>
+              <div style={{ background: "var(--cream)", padding: "1.5rem", borderLeft: "3px solid var(--accent)" }}>
                 <div style={{ display: "flex", gap: "2px", marginBottom: "0.75rem" }}>
-                  {[...Array(5)].map((_, i) => <span key={i} style={{ color: "var(--gold)" }}>★</span>)}
+                  {[...Array(5)].map((_, i) => <span key={i} style={{ color: "var(--accent)" }}>★</span>)}
                 </div>
                 <p style={{ fontStyle: "italic", fontSize: "0.875rem", color: "var(--text-mid)", marginBottom: "1rem" }}>
                   &ldquo;We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!&rdquo;

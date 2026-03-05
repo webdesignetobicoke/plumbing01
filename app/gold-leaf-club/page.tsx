@@ -88,7 +88,7 @@ export default function GoldLeafClubPage() {
               <div style={{ display: "grid", gap: "1.25rem" }}>
                 {whyJoin.map(item => (
                   <div key={item.title} style={{ display: "flex", gap: "1rem", alignItems: "flex-start" }}>
-                    <span style={{ color: "var(--gold)", fontWeight: 900, fontSize: "1.2rem", marginTop: "2px", flexShrink: 0 }}>✓</span>
+                    <span style={{ color: "var(--accent)", fontWeight: 900, fontSize: "1.2rem", marginTop: "2px", flexShrink: 0 }}>✓</span>
                     <div>
                       <h3 style={{ fontSize: "0.95rem", marginBottom: "0.25rem", fontFamily: "'Lato', sans-serif", fontWeight: 700 }}>{item.title}</h3>
                       <p style={{ fontSize: "0.825rem", color: "var(--text-mid)", margin: 0 }}>{item.desc}</p>
