@@ -25,7 +25,7 @@ const teamMembers = [
     name: "Lance Ball",
     role: "CEO & Founder",
     bio: "Lance brings decades of plumbing expertise to the leadership position of Aspen Mountain Plumbing. His consistent commitment to excellence has transformed the company into Wyoming's most trusted plumbing & HVAC service, where his guiding principle remains steadfast: treat every customer's home as if it were his own.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/672bb980dd3fd0c93ba17c15_CEO%20and%20Founder%20-%20Lance%20Ball%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -33,7 +33,7 @@ const teamMembers = [
     name: "Jake Reed",
     role: "HQ Service Manager",
     bio: "Jake is originally from Lander. He has one son named Wyatt. He loves spending time in the outdoors fishing and hunting. He has been plumbing for over 5 years. He is Certified as an Aspen Mountain Plumbing Technician.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/672a402ac7a1588e234c3c1b_Technician%20-%20Jake%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80",
     cta: "SCHEDULE SERVICE",
     ctaHref: "https://crystaldrain.ca/booking?t=s&uuid=5e15f4c2-de19-4314-8675-fc11a623f6cc",
   },
@@ -41,7 +41,7 @@ const teamMembers = [
     name: "Travis James",
     role: "Cheyenne Franchisee",
     bio: "Travis has been plumbing for over 6 years. He is from Cheyenne. He has 3 sons. In his spare time he enjoys creating music, hunting, and skateboarding. He is a Certified Gold Leaf Technician.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/672a4031c58df0d9577d0e06_Technician%20-%20Travis%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -49,7 +49,7 @@ const teamMembers = [
     name: "Kane Wiseman",
     role: "Service Plumber",
     bio: "Born and raised in the Corn Palace - Mitchell, South Dakota - Kane's love for the plumbing trade and over half a decade of plumbing experience has earned him the nickname, 'Mr. Reliability' internally because he always gets the job done right with a smile.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/67f825ac9f88f1164d66313e_Service%20Technician%20-%20Kane%20Wiseman%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80",
     cta: "SCHEDULE SERVICE",
     ctaHref: "https://crystaldrain.ca/booking?t=s&uuid=17b95381-2f3d-42e0-94f6-1a0831378187",
   },
@@ -57,7 +57,7 @@ const teamMembers = [
     name: "Kelli Ball",
     role: "CFO & HR Manager",
     bio: "As a proud University of Wyoming graduate, Kelli brings her sharp financial acumen and exceptional people skills to her role as CFO and HR Manager at Aspen Mountain Plumbing, where she masterfully handles the company's financial strategy.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/672bbae2e986bfc497e330b1_CFO%20and%20HR%20Manager%20-%20Kelli%20Ball%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -65,7 +65,7 @@ const teamMembers = [
     name: "Abby English",
     role: "Customer Service Representative",
     bio: "Abby English is a committed customer service representative at Aspen Mountain Plumbing. Her intimate familiarity with the great state of Wyoming guarantees that every customer inquiry is met with personalized, exceptional support.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/68ac7d68b6b5412289a35191_CSR%20-%20Abby%20English%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -73,7 +73,7 @@ const teamMembers = [
     name: "Scarlet Skorcz",
     role: "Customer Service Representative",
     bio: "Scarlet Skorcz is a dedicated customer service representative at Aspen Mountain Plumbing. With her friendly demeanor and extensive knowledge of the communities that make up Sweetwater County, Scarlet provides top-notch support.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/681a256dd4d38586246c8fd9_Customer%20Service%20Representative%20-%20Scarlet%20Skorcz%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -81,7 +81,7 @@ const teamMembers = [
     name: "Nick Bedard",
     role: "Chief Marketing Officer",
     bio: "Leading the development and execution of Aspen Mountain Plumbing's marketing strategies to ensure the company effectively reaches its target audience while maintaining its position as a leading service provider in Wyoming.",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/672bbecf055730ba9ea6dccc_CMO%20-%20Nick%20Bedard%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&q=80",
     cta: "(647) 686-4566",
     ctaHref: "tel:+18332697794",
   },
@@ -147,7 +147,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <Image
-                src="https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fb09de4af2a0886ed8bd4a_Plumbers%20in%20Wyoming%20-%20Aspen%20Mountain%20Plumbing.jpg"
+                src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=500&h=400&fit=crop&q=80"
                 alt="Plumbers in Wyoming"
                 width={600} height={380}
                 style={{ width: "100%", height: "280px", objectFit: "cover" }}

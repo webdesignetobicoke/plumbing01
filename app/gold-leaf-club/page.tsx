@@ -56,7 +56,7 @@ export default function GoldLeafClubPage() {
             <div className="membership-card">
               <div className="membership-icon">
                 <Image
-                  src="https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/6732789a48a76b29c7d2bf22_icon-aspen-mountain-plumbing.svg"
+                  src="https://images.unsplash.com/photo-1621905251999-48416b8ba58f?w=100&h=100&fit=crop&q=80"
                   alt="Gold Leaf Club"
                   width={60} height={60}
                   style={{ filter: "brightness(0) invert(1)" }}
