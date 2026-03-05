@@ -64,7 +64,8 @@ export default function CloggedDrainsPage() {
 
           <div className="section-header center">
             <span className="eyebrow">Our Services</span>
-            <h2>Clogged Drain Services</h2>
+            <h2>Drain & Plumbing Services</h2>
+            <p>If there's a plumbing or drain issue in or outside your home, we can fix it. We specialize in professional drain and plumbing services.</p>
           </div>
           <div className="service-list">
             {services.map(s => (
