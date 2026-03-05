@@ -19,7 +19,7 @@ export default function LeasingPage() {
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Leasing Program</h1>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
             <a href="tel:+16476864566" className="btn btn-gold">(647) 686-4566</a>
-            <a href="https://crystaldrain.ca" className="btn btn-outline-white">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-outline-white">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -44,7 +44,7 @@ export default function LeasingPage() {
                   <div><strong style={{ color: "var(--forest)" }}>Monthly Rates:</strong> <span style={{ color: "var(--text-mid)" }}>Low minimum monthly payments</span></div>
                 </div>
               </div>
-              <a href="https://crystaldrain.ca" className="btn btn-gold" style={{ marginTop: "1.5rem", display: "inline-block" }}>SCHEDULE SERVICE</a>
+              <a href="/contact-us" className="btn btn-gold" style={{ marginTop: "1.5rem", display: "inline-block" }}>SCHEDULE SERVICE</a>
             </div>
             <div>
               <Image src="{CDN}67327a07703d174c253f5de8_Leasing%20Program%20Lance%20Ball%20Aspen%20Mountain%20Plumbing.jpg" alt="Leasing Program - Lance Ball, Aspen Mountain Plumbing" width={580} height={380} style={{ width: "100%", height: "auto", objectFit: "cover" }} />

@@ -16,16 +16,16 @@ const hvacServices = [
   { label: "Commercial Services", href: "/service-type/air-conditioning" },
 ];
 const primaryLocations = [
-  { label: "Toronto, ON", href: "/locations/toronto-on" },
-  { label: "Mississauga, ON", href: "/locations/mississauga-on" },
-  { label: "Etobicoke, ON", href: "/locations/etobicoke-on" },
-  { label: "Scarborough, ON", href: "/locations/scarborough-on" },
-  { label: "North York, ON", href: "/locations/north-york-on" },
-  { label: "Oakville, ON", href: "/locations/oakville-on" },
-  { label: "Brampton, ON", href: "/locations/brampton-on" },
-  { label: "Hamilton, ON", href: "/locations/hamilton-on" },
-  { label: "Ajax, ON", href: "/locations/ajax-on" },
-  { label: "Pickering, ON", href: "/locations/pickering-on" },
+  { label: "Cheyenne, WY", href: "/locations/cheyenne-wy" },
+  { label: "Rock Springs, WY", href: "/locations/rock-springs-wy" },
+  { label: "Laramie, WY", href: "/locations/laramie-wy" },
+  { label: "Green River, WY", href: "/locations/green-river-wy" },
+  { label: "Rawlins, WY", href: "/locations/rawlins-wy" },
+  { label: "Casper, WY", href: "/locations/casper-wy" },
+  { label: "Evanston, WY", href: "/locations/evanston-wy" },
+  { label: "Kemmerer, WY", href: "/locations/kemmerer-wy" },
+  { label: "Fort Bridger, WY", href: "/locations/ft-bridger-wy" },
+  { label: "Lyman, WY", href: "/locations/lyman-wy" },
 ];
 const counties = [
   { label: "Greater Toronto Area", href: "/service-county/greater-toronto-area" },
@@ -48,7 +48,7 @@ const companyLinks = [
   { label: "Financing", href: "/financing" },
 ];
 const contactLinks = [
-  { label: "Schedule Service", href: "https://crystaldrain.ca" },
+  { label: "Schedule Service", href: "/contact-us" },
   { label: "Contact Us", href: "/contact-us" },
   { label: "Write a Review", href: "https://crystaldrain.ca" },
 ];
@@ -129,7 +129,7 @@ export default function Navbar() {
 
             <li><a href="tel:+16476864566" className="nav-phone">(647) 686-4566</a></li>
             <li className="nav-cta">
-              <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
+              <Link href="/contact-us" className="btn btn-gold">Schedule Service</Link>
             </li>
           </ul>
 
@@ -189,9 +189,9 @@ export default function Navbar() {
 
             <a href="tel:+16476864566" className="mobile-nav-phone">(647) 686-4566</a>
             <div style={{ marginTop: "1.25rem" }}>
-              <a href="https://crystaldrain.ca" className="btn btn-gold" style={{ display: "block", textAlign: "center" }}>
+              <Link href="/contact-us" className="btn btn-gold" style={{ display: "block", textAlign: "center" }} onClick={() => setMobileOpen(false)}>
                 Schedule Service
-              </a>
+              </Link>
             </div>
           </div>
         </div>

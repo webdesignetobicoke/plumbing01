@@ -35,7 +35,7 @@ const teamMembers = [
     bio: "Jake is originally from Lander. He has one son named Wyatt. He loves spending time in the outdoors fishing and hunting. He has been plumbing for over 5 years. He is Certified as an Aspen Mountain Plumbing Technician.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "SCHEDULE SERVICE",
-    ctaHref: "https://crystaldrain.ca/booking?t=s&uuid=5e15f4c2-de19-4314-8675-fc11a623f6cc",
+    ctaHref: "/contact-us/booking?t=s&uuid=5e15f4c2-de19-4314-8675-fc11a623f6cc",
   },
   {
     name: "Travis James",
@@ -51,7 +51,7 @@ const teamMembers = [
     bio: "Born and raised in the Corn Palace - Mitchell, South Dakota - Kane's love for the plumbing trade and over half a decade of plumbing experience has earned him the nickname, 'Mr. Reliability' internally because he always gets the job done right with a smile.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "SCHEDULE SERVICE",
-    ctaHref: "https://crystaldrain.ca/booking?t=s&uuid=17b95381-2f3d-42e0-94f6-1a0831378187",
+    ctaHref: "/contact-us/booking?t=s&uuid=17b95381-2f3d-42e0-94f6-1a0831378187",
   },
   {
     name: "Kelli Ball",
@@ -100,7 +100,7 @@ export default function AboutPage() {
           <p>Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for drain cleaning and plumbing services in Toronto GTA.</p>
           <div className="page-hero-btns">
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>

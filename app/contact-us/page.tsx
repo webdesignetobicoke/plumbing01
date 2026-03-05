@@ -44,7 +44,7 @@ export default function ContactPage() {
                 <div className="contact-info-icon">📅</div>
                 <div>
                   <h4>Schedule Service</h4>
-                  <a href="https://crystaldrain.ca" target="_blank" rel="noopener noreferrer">
+                  <a href="/contact-us" target="_blank" rel="noopener noreferrer">
                     Book Online at crystaldrain.ca
                   </a>
                 </div>

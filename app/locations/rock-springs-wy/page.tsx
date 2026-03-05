@@ -21,7 +21,7 @@ export default function RockSpringsPage() {
           <p>Serving zip codes 82901, 82902, 82942. Crystal Drain & Plumbing is the trusted choice for plumbing and HVAC services in Rock Springs and the surrounding Sweetwater County area.</p>
           <div className="page-hero-btns">
             <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
-            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -58,7 +58,7 @@ export default function RockSpringsPage() {
                 ))}
               </div>
 
-              <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service in Rock Springs</a>
+              <a href="/contact-us" className="btn btn-gold">Schedule Service in Rock Springs</a>
             </div>
 
             <div>

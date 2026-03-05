@@ -171,7 +171,7 @@ export default function HomePage() {
           </p>
 
           <div className="hero-btns animate-up animate-up-3">
-            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
+            <a href="/contact-us" className="btn btn-gold">Schedule Service</a>
             <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
           </div>
         </div>
@@ -272,7 +272,7 @@ export default function HomePage() {
       </section>
 
       {/* ── SCHEDULE BANNER ──────────────────────────────────────────────── */}
-      <a href="https://crystaldrain.ca" className="schedule-banner">
+      <a href="/contact-us" className="schedule-banner">
         <Image
           src="https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671e9b8e420cf85029140445_Plumbing%20Gold%20Leaf%20Standard%20-%20Aspen%20Mountain%20Plumbing.jpg"
           alt="Schedule Your Service"
