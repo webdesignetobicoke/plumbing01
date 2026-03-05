@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GoldLeafCTA from "@/components/GoldLeafCTA";
 
-const WEBCLIP = "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=128&h=128&fit=crop&q=80";
+const WEBCLIP = "https://via.placeholder.com/128x128/2B5D4C/C9A84C?text=CD";
 
 const serviceCategories = [
   { label: "Residential Plumber", href: "/service-type/residential-plumber" },

@@ -147,7 +147,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <Image
-                src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=500&h=400&fit=crop&q=80"
+                src="https://via.placeholder.com/500x400/2B5D4C/FFFFFF?text=Plumbing+Team"
                 alt="Plumbers in Wyoming"
                 width={600} height={380}
                 style={{ width: "100%", height: "280px", objectFit: "cover" }}

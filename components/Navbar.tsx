@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-const LOGO = "https://images.unsplash.com/photo-1621905251999-48416b8ba58f?w=100&h=100&fit=crop&q=80";
+const LOGO = "https://via.placeholder.com/100x100/2B5D4C/C9A84C?text=Crystal+Drain";
 
 const plumbingServices = [
   { label: "Drain Cleaning", href: "/service-type/clogged-drains" },

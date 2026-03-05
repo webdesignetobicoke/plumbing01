@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import GoldLeafCTA from "@/components/GoldLeafCTA";
 import FAQList from "@/components/FAQList";
 
-const LOGO_ICON = "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=200&h=200&fit=crop";
+const LOGO_ICON = "https://via.placeholder.com/200x200/2B5D4C/FFFFFF?text=Crystal+Drain";
 
 // ─── DATA ──────────────────────────────────────────────────────────────────────
 const allLocations = [
@@ -32,28 +32,28 @@ const plumbingServices = [
     desc: "We unclog all types of drains for immediate solutions to drainage issues.",
     cta: "Drain Cleaning Services",
     href: "/service-type/clogged-drains",
-    img: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Cleaning",
   },
   {
     title: "Sewer Repair",
     desc: "Sewer line issues require immediate professional attention and expertise.",
     cta: "Sewer Repair Services",
     href: "/service-type/residential-plumber",
-    img: "https://images.unsplash.com/photo-1581092163562-40fed08a1e29?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Sewer+Repair",
   },
   {
     title: "Main Drain",
     desc: "Main drain services for residential and commercial properties in the GTA.",
     cta: "Main Drain Services",
     href: "/service-type/bathroom-plumber",
-    img: "https://images.unsplash.com/photo-1623193292187-f84e2b9cec37?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Main+Drain",
   },
   {
     title: "Emergency Plumbing",
     desc: "24/7 emergency plumbing services available when you need us most.",
     cta: "Emergency Services",
     href: "/service-type/kitchen-plumber",
-    img: "https://images.unsplash.com/photo-1621905251999-48416b8ba58f?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Emergency+Plumbing",
   },
 ];
 
@@ -63,14 +63,14 @@ const hvacServices = [
     desc: "High-pressure water flushing to clean pipes and remove debris.",
     cta: "Power Flushing Services",
     href: "/service-type/home-heating",
-    img: "https://images.unsplash.com/photo-1513233905037-fc62da72f285?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Power+Flushing",
   },
   {
     title: "Commercial Services",
     desc: "Professional drain and plumbing services for commercial properties.",
     cta: "Commercial Services",
     href: "/service-type/air-conditioning",
-    img: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&h=400&fit=crop",
+    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Commercial+Services",
   },
 ];
 
@@ -88,12 +88,12 @@ const brands = [
 ];
 
 const reviews = [
-  { name: "Mike Curtis", location: "Toronto, ON", text: "Very courteous and efficient.", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" },
-  { name: "Tami McWhorter", location: "Mississauga, ON", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" },
-  { name: "Tasha Mowrey", location: "Oakville, ON", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" },
-  { name: "Haley Rueb", location: "Toronto, ON", text: "Our plumber with Crystal Drain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" },
-  { name: "Angie Mattocks", location: "Etobicoke, ON", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" },
-  { name: "Caleb Whetsell", location: "Brampton, ON", text: "Very professional and helpful.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" },
+  { name: "Mike Curtis", location: "Toronto, ON", text: "Very courteous and efficient.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Mike+C" },
+  { name: "Tami McWhorter", location: "Mississauga, ON", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Tami+M" },
+  { name: "Tasha Mowrey", location: "Oakville, ON", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Tasha+M" },
+  { name: "Haley Rueb", location: "Toronto, ON", text: "Our plumber with Crystal Drain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Haley+R" },
+  { name: "Angie Mattocks", location: "Etobicoke, ON", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Angie+M" },
+  { name: "Caleb Whetsell", location: "Brampton, ON", text: "Very professional and helpful.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Caleb+W" },
 ];
 
 const articles = [
