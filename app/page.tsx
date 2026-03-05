@@ -9,62 +9,49 @@ const LOGO_ICON = "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/6
 
 // ─── DATA ──────────────────────────────────────────────────────────────────────
 const allLocations = [
-  { city: "Rock Springs, WY", zip: "82901, 82902, 82942", slug: "rock-springs-wy" },
-  { city: "Green River, WY", zip: "82935", slug: "green-river-wy" },
-  { city: "Cheyenne, WY", zip: "82001, 82009, 82007, 82005", slug: "cheyenne-wy" },
-  { city: "Kemmerer, WY", zip: "83101, 83121", slug: "kemmerer-wy" },
-  { city: "Laramie, WY", zip: "82070, 82072, 82073", slug: "laramie-wy" },
-  { city: "Lyman, WY", zip: "82937", slug: "lyman-wy" },
-  { city: "Mountain View, WY", zip: "82939", slug: "mountain-view-wy" },
-  { city: "Evanston, WY", zip: "82930", slug: "evanston-wy" },
-  { city: "Reliance, WY", zip: "82943, 82901", slug: "reliance-wy" },
-  { city: "Marbleton, WY", zip: "83113", slug: "marbleton-wy" },
-  { city: "Farson, WY", zip: "82932", slug: "farson-wy" },
-  { city: "Pine Bluffs, WY", zip: "82082", slug: "pine-bluffs-wy" },
-  { city: "Superior, WY", zip: "82945", slug: "superior-wy" },
-  { city: "Eden, WY", zip: "82932", slug: "eden-wy" },
-  { city: "Diamondville, WY", zip: "83116", slug: "diamondville-wy" },
-  { city: "Frontier, WY", zip: "83121", slug: "frontier-wy" },
-  { city: "Opal, WY", zip: "83124", slug: "opal-wy" },
-  { city: "Jamestown, WY", zip: "82935", slug: "jamestown-wy" },
-  { city: "Wamsutter, WY", zip: "82336", slug: "wamsutter-wy" },
-  { city: "Point of Rocks, WY", zip: "82942", slug: "point-of-rocks-wy" },
-  { city: "LaBarge, WY", zip: "83123", slug: "labarge-wy" },
-  { city: "Granger, WY", zip: "82934", slug: "granger-wy" },
-  { city: "McKinnon, WY", zip: "82935", slug: "mckinnon-wy" },
-  { city: "Lonetree, WY", zip: "82936", slug: "lonetree-wy" },
-  { city: "Robertson, WY", zip: "82944", slug: "robertson-wy" },
-  { city: "Ft. Bridger, WY", zip: "82933", slug: "ft-bridger-wy" },
-  { city: "Big Piney, WY", zip: "83113", slug: "big-piney-wy" },
-  { city: "Rawlins, WY", zip: "82301", slug: "rawlins-wy" },
+  { city: "Toronto, ON", zip: "M8X", slug: "toronto-on" },
+  { city: "Mississauga, ON", zip: "L4W", slug: "mississauga-on" },
+  { city: "Etobicoke, ON", zip: "M9C", slug: "etobicoke-on" },
+  { city: "Scarborough, ON", zip: "M1G", slug: "scarborough-on" },
+  { city: "North York, ON", zip: "M3J", slug: "north-york-on" },
+  { city: "Oakville, ON", zip: "L6H", slug: "oakville-on" },
+  { city: "Brampton, ON", zip: "L6V", slug: "brampton-on" },
+  { city: "Hamilton, ON", zip: "L8H", slug: "hamilton-on" },
+  { city: "Ajax, ON", zip: "L1S", slug: "ajax-on" },
+  { city: "Pickering, ON", zip: "L1V", slug: "pickering-on" },
+  { city: "Oshawa, ON", zip: "L1G", slug: "oshawa-on" },
+  { city: "Whitby, ON", zip: "L1N", slug: "whitby-on" },
+  { city: "Burlington, ON", zip: "L7R", slug: "burlington-on" },
+  { city: "Richmond Hill, ON", zip: "L4B", slug: "richmond-hill-on" },
+  { city: "Newmarket, ON", zip: "L3Y", slug: "newmarket-on" },
 ];
 
 const plumbingServices = [
   {
-    title: "Clogged Drains",
-    desc: "Common plumbing issue for homeowners are clogged drains.",
-    cta: "Clogged Drain Services",
+    title: "Drain Cleaning",
+    desc: "We unclog all types of drains for immediate solutions to drainage issues.",
+    cta: "Drain Cleaning Services",
     href: "/service-type/clogged-drains",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671ed218b6f7a79d7cfbd575_Service%20Category%20-%20Clogged%20Drains%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
   {
-    title: "Residential Plumber",
-    desc: "Check out our wide-array of residential plumber services.",
-    cta: "General Plumber Services",
+    title: "Sewer Repair",
+    desc: "Sewer line issues require immediate professional attention and expertise.",
+    cta: "Sewer Repair Services",
     href: "/service-type/residential-plumber",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa5cba89e547b3bd8324e_Service%20Category%20-%20Residential%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
   {
-    title: "Bathroom Plumber",
-    desc: "We provide quality bathroom plumbing services in Wyoming.",
-    cta: "Bathroom Plumber Services",
+    title: "Main Drain",
+    desc: "Main drain services for residential and commercial properties in the GTA.",
+    cta: "Main Drain Services",
     href: "/service-type/bathroom-plumber",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa5a05f5f17c9b7f15d5b_Service%20Category%20-%20Bathroom%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
   {
-    title: "Kitchen Plumber",
-    desc: "Need a licensed plumber to add value to your kitchen?",
-    cta: "Kitchen Plumber Services",
+    title: "Emergency Plumbing",
+    desc: "24/7 emergency plumbing services available when you need us most.",
+    cta: "Emergency Services",
     href: "/service-type/kitchen-plumber",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa69ffde55d0fe1725028_Service%20Category%20-%20Kitchen%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
@@ -72,16 +59,16 @@ const plumbingServices = [
 
 const hvacServices = [
   {
-    title: "Home Heating",
-    desc: "Aspen Mountain Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter.",
-    cta: "Home Heating Services",
+    title: "Power Flushing",
+    desc: "High-pressure water flushing to clean pipes and remove debris.",
+    cta: "Power Flushing Services",
     href: "/service-type/home-heating",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fab9eee5f14950cd9c39f_Service%20Category%20-%20Home%20Heating%20Services%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
   {
-    title: "Air Conditioning",
-    desc: "Aspen Mountain Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer.",
-    cta: "Air Conditioning Services",
+    title: "Commercial Services",
+    desc: "Professional drain and plumbing services for commercial properties.",
+    cta: "Commercial Services",
     href: "/service-type/air-conditioning",
     img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671faea4d94004a34722f5de_Service%20Category%20-%20Air%20Condistioner%20Services%20-%20Aspen%20Mountain%20Plumbing.jpg",
   },
@@ -123,7 +110,7 @@ const faqs = [
   { q: "Do you have a drain inspection camera?", a: "Yes, we have state-of-the-art drain inspection cameras that allow us to inspect up to 200 feet of your drain line. Our high-resolution cameras provide a clear view of the inside of your pipes, helping us accurately locate and diagnose any issues, such as clogs, leaks, or damage." },
   { q: "Can you service me today?", a: "At Aspen Mountain Plumbing, we understand that plumbing issues can't always wait. That's why we offer a convenient online booking platform that allows you, the homeowner, to schedule service at a time that works best for you. Our online booking system shows up-to-the-minute availability, so you can easily find a slot that fits your schedule. Plus, you have the option to choose the plumber you prefer based on their availability." },
   { q: "How long should my water heater last?", a: "The lifespan of a water heater depends on several factors. Traditional natural gas water heaters can last 6 years or more. Electric water heaters typically last around 8 to 12 years. Tankless water heaters often last more than 20 years. Heat pump water heaters can last 10 to 15 years with proper maintenance." },
-  { q: "Do you service HVAC units?", a: "Aspen Mountain Plumbing is now certified to work on all types of home heating and cooling units. Our team of skilled technicians has undergone extensive training to diagnose, repair, and maintain a wide range of HVAC systems, including traditional furnaces and air conditioners, heat pumps, and ductless mini-split systems. *HVAC services not available in Albany County & Laramie County." },
+  { q: "How quickly can you respond to emergencies?", a: "Crystal Drain & Plumbing offers 24/7 emergency plumbing services to the Greater Toronto Area. Our team can typically respond within hours of your call, depending on current demand and location." },
 ];
 
 function Stars() {
@@ -161,31 +148,31 @@ export default function HomePage() {
         <div className="hero-content">
           <span className="eyebrow animate-up">Plumbing &amp; HVAC in Wyoming</span>
           <h1 className="animate-up animate-up-1">
-            Plumbers &amp; <span>HVAC</span><br />in Wyoming
+            Drain &amp; <span>Plumbing</span><br />Services in Toronto
           </h1>
           <p className="hero-sub animate-up animate-up-2">
-            plumbing and HVAC services across the state of Wyoming
+            Expert drain cleaning and plumbing services across the Greater Toronto Area
           </p>
 
           <div className="hero-rating animate-up animate-up-2">
             <div>
-              <div className="company-name">Aspen Mountain Plumbing</div>
+              <div className="company-name">Crystal Drain & Plumbing</div>
               <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginTop: "2px" }}>
                 <div className="stars">★★★★★</div>
-                <span className="score" style={{ color: "#fff", fontWeight: 900, fontSize: "1rem" }}>4.6</span>
-                <a href="#reviews" className="reviews" style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.8rem" }}>476 reviews</a>
+                <span className="score" style={{ color: "#fff", fontWeight: 900, fontSize: "1rem" }}>4.9</span>
+                <a href="#reviews" className="reviews" style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.8rem" }}>250+ reviews</a>
               </div>
-              <div className="service-type">PLUMBING &amp; Heating &amp; AC SERVICES</div>
+              <div className="service-type">DRAIN &amp; PLUMBING SERVICES</div>
             </div>
           </div>
 
           <p className="hero-sub animate-up animate-up-2" style={{ marginBottom: "1.5rem" }}>
-            At Aspen Mountain Plumbing, we make sure that Wyoming residents receive the best plumbing service from our team of experienced, licensed, plumbing technicians.
+            At Crystal Drain & Plumbing, we provide fast, professional drain and plumbing services to the GTA with our team of experienced, licensed, technicians.
           </p>
 
           <div className="hero-btns animate-up animate-up-3">
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
-            <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
+            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
+            <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
           </div>
         </div>
         <div className="wave-bottom">
@@ -199,9 +186,9 @@ export default function HomePage() {
       <section className="section location-finder">
         <div className="container">
           <div className="section-header center">
-            <span className="eyebrow">Aspen Mountain Plumbing</span>
-            <h2>Find Your Local Wyoming Plumber &amp; HVAC Service</h2>
-            <p>With service across the great state of Wyoming. Please enter your location:</p>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
+            <h2>Find Your Local GTA Drain Service</h2>
+            <p>With service across the Greater Toronto Area. Please enter your location:</p>
           </div>
           <div className="location-search">
             <input type="text" placeholder="Enter city or zip code..." />
@@ -260,9 +247,9 @@ export default function HomePage() {
       <section className="section">
         <div className="container">
           <div className="section-header center">
-            <span className="eyebrow">Aspen Mountain Plumbing</span>
-            <h2>Plumbing Services</h2>
-            <p>If there&apos;s a plumbing issue in or outside your home, we can fix it. We specialize in residential plumbing.</p>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
+            <h2>Drain & Plumbing Services</h2>
+            <p>If there's a plumbing or drain issue in or outside your home, we can fix it. We specialize in professional drain and plumbing services.</p>
           </div>
           <div className="services-grid">
             {plumbingServices.map(s => <ServiceCard key={s.href} s={s} />)}
@@ -274,10 +261,9 @@ export default function HomePage() {
       <section className="section" style={{ background: "var(--cream)" }}>
         <div className="container">
           <div className="section-header center">
-            <span className="eyebrow">Aspen Mountain Plumbing</span>
-            <h2>HVAC Services</h2>
-            <p>Now offering reliable and efficient HVAC services, with expert installation, maintenance, and repair services.</p>
-            <p style={{ fontSize: "0.78rem", color: "var(--text-light)", marginTop: "0.5rem" }}>*HVAC services not available in Albany County &amp; Laramie County</p>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
+            <h2>Additional Services</h2>
+            <p>Professional plumbing and drain services for residential and commercial properties.</p>
           </div>
           <div className="services-grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))" }}>
             {hvacServices.map(s => <ServiceCard key={s.href} s={s} />)}
@@ -286,7 +272,7 @@ export default function HomePage() {
       </section>
 
       {/* ── SCHEDULE BANNER ──────────────────────────────────────────────── */}
-      <a href="https://booking.aspenmtnplumbing.com" className="schedule-banner">
+      <a href="https://crystaldrain.ca" className="schedule-banner">
         <Image
           src="https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671e9b8e420cf85029140445_Plumbing%20Gold%20Leaf%20Standard%20-%20Aspen%20Mountain%20Plumbing.jpg"
           alt="Schedule Your Service"
@@ -295,9 +281,9 @@ export default function HomePage() {
         />
         <div className="schedule-banner-overlay">
           <div className="schedule-banner-text">
-            <span className="eyebrow" style={{ color: "rgba(201,168,76,0.9)", textAlign: "center", display: "block", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</span>
+            <span className="eyebrow" style={{ color: "rgba(201,168,76,0.9)", textAlign: "center", display: "block", marginBottom: "0.5rem" }}>Crystal Drain & Plumbing</span>
             <h2>Schedule Your Service</h2>
-            <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>We&apos;ve simplified the process of scheduling an Aspen Mountain Plumbing expert for our residential plumbing services and HVAC services.</p>
+            <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>We've simplified the process of scheduling a Crystal Drain & Plumbing expert for your drain and plumbing needs.</p>
             <span className="btn btn-gold">Book Online Now</span>
           </div>
         </div>
@@ -307,9 +293,9 @@ export default function HomePage() {
       <section className="section stats-brands">
         <div className="container">
           <div className="section-header center" style={{ marginBottom: "2rem" }}>
-            <span className="eyebrow" style={{ color: "rgba(201,168,76,0.85)" }}>Aspen Mountain Plumbing</span>
-            <h2 style={{ color: "#fff" }}>We Service Most Plumbing &amp; HVAC Brands On The Market</h2>
-            <p style={{ color: "rgba(255,255,255,0.6)" }}>Discover the trusted brands Aspen Mountain Plumbing services and explore our service achievements over the years.</p>
+            <span className="eyebrow" style={{ color: "rgba(201,168,76,0.85)" }}>Crystal Drain & Plumbing</span>
+            <h2 style={{ color: "#fff" }}>We Service Most Plumbing & Drain Brands On The Market</h2>
+            <p style={{ color: "rgba(255,255,255,0.6)" }}>Discover the trusted brands Crystal Drain & Plumbing services and our service achievements over the years.</p>
           </div>
 
           {/* Brand scroll */}
@@ -344,9 +330,9 @@ export default function HomePage() {
       <section className="section" id="reviews">
         <div className="container">
           <div className="section-header center">
-            <span className="eyebrow">Aspen Mountain Plumbing</span>
-            <h2>Aspen Mountain Plumbing Service Reviews</h2>
-            <p>Read what homeowners are saying about Aspen Mountain Plumbing&apos;s exceptional service and reliability.</p>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
+            <h2>Crystal Drain & Plumbing Service Reviews</h2>
+            <p>Read what homeowners are saying about Crystal Drain & Plumbing's exceptional service and reliability.</p>
           </div>
           <div className="reviews-grid">
             {reviews.map(r => (
@@ -371,9 +357,9 @@ export default function HomePage() {
         <div className="container">
           <div className="section-header" style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: "1rem" }}>
             <div>
-              <span className="eyebrow">Aspen Mountain Plumbing</span>
+              <span className="eyebrow">Crystal Drain & Plumbing</span>
               <h2>Our Latest Articles</h2>
-              <p>Check out Aspen Mountain Plumbing&apos;s up-to-date content on all things plumbing and HVAC, featuring our latest blog post articles.</p>
+              <p>Check out Crystal Drain & Plumbing's up-to-date content on all things drain cleaning and plumbing services.</p>
             </div>
             <Link href="/blog" className="btn btn-outline-forest" style={{ flexShrink: 0 }}>Our Blog</Link>
           </div>

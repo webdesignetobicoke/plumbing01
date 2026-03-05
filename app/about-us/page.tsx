@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Aspen Mountain Plumbing: Trusted Wyoming Plumbers Since 2012 | HVAC Experts",
-  description: "Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for plumbing and HVAC services in Wyoming.",
+  title: "About Crystal Drain & Plumbing: Toronto's Trusted Drain Experts | 24/7 Services",
+  description: "Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for drain cleaning and plumbing services in Toronto GTA.",
 };
 
 const timeline = [
@@ -95,12 +95,12 @@ export default function AboutPage() {
       {/* Page Hero */}
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing</span>
-          <h1>About Aspen Mountain Plumbing</h1>
-          <p>Learn about our experienced team, our dedication to customer satisfaction, and why we&apos;re the trusted choice for plumbing and HVAC services in Wyoming.</p>
+          <span className="eyebrow">Crystal Drain & Plumbing</span>
+          <h1>About Crystal Drain & Plumbing</h1>
+          <p>Learn about our experienced team, our dedication to customer satisfaction, and why we're the trusted choice for drain cleaning and plumbing services in Toronto GTA.</p>
           <div className="page-hero-btns">
-            <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+            <a href="tel:+16476864566" className="btn btn-outline-white">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>

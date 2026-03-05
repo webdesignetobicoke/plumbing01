@@ -4,8 +4,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Aspen Mountain Plumbing Wyoming",
-  description: "Contact Aspen Mountain Plumbing for all your plumbing and HVAC needs in Wyoming. Call (833) 269-7794 or schedule service online.",
+  title: "Contact Us | Crystal Drain & Plumbing Toronto",
+  description: "Contact Crystal Drain & Plumbing for all your drain cleaning and plumbing needs in Toronto GTA. Call (647) 686-4566 or schedule service online.",
 };
 
 export default function ContactPage() {
@@ -15,9 +15,9 @@ export default function ContactPage() {
 
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing</span>
+          <span className="eyebrow">Crystal Drain & Plumbing</span>
           <h1>Contact Us</h1>
-          <p>Ready to schedule service or have a question? We&apos;re here to help Wyoming homeowners with all their plumbing and HVAC needs.</p>
+          <p>Ready to schedule service or have a question? We're here to help Toronto GTA residents with all their drain and plumbing needs.</p>
         </div>
       </section>
 
@@ -27,16 +27,16 @@ export default function ContactPage() {
             {/* Contact info */}
             <div>
               <span className="eyebrow">Get In Touch</span>
-              <h2>We&apos;re Here to Help</h2>
+              <h2>We're Here to Help</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "2.5rem" }}>
-                Whether you&apos;re facing a plumbing emergency or looking to schedule routine maintenance, our team is ready to assist. Contact us today to experience the Gold Leaf standard of service.
+                Whether you're facing a drain emergency or looking to schedule routine maintenance, our team is ready to assist. Contact us today to experience exceptional Crystal Drain & Plumbing service.
               </p>
 
               <div className="contact-info-item">
                 <div className="contact-info-icon">📞</div>
                 <div>
                   <h4>Phone</h4>
-                  <a href="tel:+18332697794">(833) 269-7794</a>
+                  <a href="tel:+16476864566">(647) 686-4566</a>
                 </div>
               </div>
 
@@ -44,8 +44,8 @@ export default function ContactPage() {
                 <div className="contact-info-icon">📅</div>
                 <div>
                   <h4>Schedule Service</h4>
-                  <a href="https://booking.aspenmtnplumbing.com" target="_blank" rel="noopener noreferrer">
-                    Book Online at booking.aspenmtnplumbing.com
+                  <a href="https://crystaldrain.ca" target="_blank" rel="noopener noreferrer">
+                    Book Online at crystaldrain.ca
                   </a>
                 </div>
               </div>
@@ -54,26 +54,24 @@ export default function ContactPage() {
                 <div className="contact-info-icon">📍</div>
                 <div>
                   <h4>Main Office</h4>
-                  <p>1219 Elk St, Rock Springs, WY 82901</p>
+                  <p>3250 Bloor St W, #631, Toronto, ON M8X 2X9</p>
+                </div>
+              </div>
+
+              <div className="contact-info-item">
+                <div className="contact-info-icon">✉️</div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:info@crystaldrain.ca">info@crystaldrain.ca</a>
                 </div>
               </div>
 
               <div className="contact-info-item">
                 <div className="contact-info-icon">⏰</div>
                 <div>
-                  <h4>Business Hours</h4>
-                  <p>Mon–Fri: 8:00 AM – 5:00 PM</p>
-                  <p>24/7 Online Booking Available</p>
-                </div>
-              </div>
-
-              <div className="contact-info-item">
-                <div className="contact-info-icon">⭐</div>
-                <div>
-                  <h4>Write a Review</h4>
-                  <a href="https://aspenmtnplumbing.revue.us" target="_blank" rel="noopener noreferrer">
-                    Leave us a review
-                  </a>
+                  <h4>Service Hours</h4>
+                  <p>24 Hours, 7 Days a Week</p>
+                  <p>Emergency Services Available</p>
                 </div>
               </div>
             </div>

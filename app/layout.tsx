@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Aspen Mountain Plumbing - Wyoming Plumbing & HVAC Services",
-  description: "At Aspen Mountain Plumbing, we make sure that Wyoming residents receive the best plumbing service from our team of experienced, licensed, plumbing technicians.",
+  title: "Crystal Drain & Plumbing - Toronto Drain & Plumbing Services",
+  description: "Crystal Drain & Plumbing provides expert drain cleaning, sewer repair, and emergency plumbing services to Toronto and the Greater Toronto Area. Call (647) 686-4566 today.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
