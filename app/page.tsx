@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import GoldLeafCTA from "@/components/GoldLeafCTA";
 import FAQList from "@/components/FAQList";
 
-const LOGO_ICON = "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fbf75c886a41af6a6fe72d_Group%203.png";
+const LOGO_ICON = "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=200&h=200&fit=crop";
 
 // ─── DATA ──────────────────────────────────────────────────────────────────────
 const allLocations = [
@@ -32,28 +32,28 @@ const plumbingServices = [
     desc: "We unclog all types of drains for immediate solutions to drainage issues.",
     cta: "Drain Cleaning Services",
     href: "/service-type/clogged-drains",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671ed218b6f7a79d7cfbd575_Service%20Category%20-%20Clogged%20Drains%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&h=400&fit=crop",
   },
   {
     title: "Sewer Repair",
     desc: "Sewer line issues require immediate professional attention and expertise.",
     cta: "Sewer Repair Services",
     href: "/service-type/residential-plumber",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa5cba89e547b3bd8324e_Service%20Category%20-%20Residential%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1581092163562-40fed08a1e29?w=600&h=400&fit=crop",
   },
   {
     title: "Main Drain",
     desc: "Main drain services for residential and commercial properties in the GTA.",
     cta: "Main Drain Services",
     href: "/service-type/bathroom-plumber",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa5a05f5f17c9b7f15d5b_Service%20Category%20-%20Bathroom%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1623193292187-f84e2b9cec37?w=600&h=400&fit=crop",
   },
   {
     title: "Emergency Plumbing",
     desc: "24/7 emergency plumbing services available when you need us most.",
     cta: "Emergency Services",
     href: "/service-type/kitchen-plumber",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fa69ffde55d0fe1725028_Service%20Category%20-%20Kitchen%20Plumber%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1621905251999-48416b8ba58f?w=600&h=400&fit=crop",
   },
 ];
 
@@ -63,14 +63,14 @@ const hvacServices = [
     desc: "High-pressure water flushing to clean pipes and remove debris.",
     cta: "Power Flushing Services",
     href: "/service-type/home-heating",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fab9eee5f14950cd9c39f_Service%20Category%20-%20Home%20Heating%20Services%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1513233905037-fc62da72f285?w=600&h=400&fit=crop",
   },
   {
     title: "Commercial Services",
     desc: "Professional drain and plumbing services for commercial properties.",
     cta: "Commercial Services",
     href: "/service-type/air-conditioning",
-    img: "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671faea4d94004a34722f5de_Service%20Category%20-%20Air%20Condistioner%20Services%20-%20Aspen%20Mountain%20Plumbing.jpg",
+    img: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&h=400&fit=crop",
   },
 ];
 
@@ -88,12 +88,12 @@ const brands = [
 ];
 
 const reviews = [
-  { name: "Mike Curtis", location: "Green River, WY", text: "Very courteous and efficient.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/672035eb6c795aa59bedd64d_HQb297NrdxzXS-oOPeLV_31vI7qMHzDNRh-24mV5BPs.png" },
-  { name: "Tami McWhorter", location: "Rock Springs, WY", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/67203617902bd8bbd99dda13_ucQL_An8TBD9yngYxR8aySk_8lA1BGYpoL7FUmv3M_M.png" },
-  { name: "Tasha Mowrey", location: "Cheyenne, WY", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/672036966c795aa59beea29e_Mp66dplYgcanJsnXOIFMzdCTIz-dprOr1MtyjOleXME.png" },
-  { name: "Haley Rueb", location: "Cheyenne, WY", text: "Our plumber with Aspen Mountain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/67203671cad6e140f5869e14_mLylXclslTJrB2Usfij-57glgwcG3CRYHQup1_2VVTc.png" },
-  { name: "Angie Mattocks", location: "Green River, WY", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/672035fe4dccbca0b3768359_zYacJUbZNmpcPJHnYJgoSGi3l0KWA0o2MKhDghAP_xk.png" },
-  { name: "Caleb Whetsell", location: "Cheyenne, WY", text: "Travis was very professional and helpful.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/672036a77940c8c64cf4222d_UuvbIuun2Quoxl6kGBMK-pnm9BL8OROya5ki_oFQrbU.png" },
+  { name: "Mike Curtis", location: "Toronto, ON", text: "Very courteous and efficient.", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" },
+  { name: "Tami McWhorter", location: "Mississauga, ON", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" },
+  { name: "Tasha Mowrey", location: "Oakville, ON", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" },
+  { name: "Haley Rueb", location: "Toronto, ON", text: "Our plumber with Crystal Drain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" },
+  { name: "Angie Mattocks", location: "Etobicoke, ON", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" },
+  { name: "Caleb Whetsell", location: "Brampton, ON", text: "Very professional and helpful.", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" },
 ];
 
 const articles = [

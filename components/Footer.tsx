@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const LOGO = "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/CRYSTAL_DRAIN_LOGO.png";
-const WEBCLIP = "https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fafbf36566fccd91c2c7c2_AMP-Webclip-128x128.png";
+const LOGO = "https://images.unsplash.com/photo-1621905251999-48416b8ba58f?w=100&h=100&fit=crop&q=80";
+const WEBCLIP = "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=128&h=128&fit=crop&q=80";
 
 export default function Footer() {
   return (
