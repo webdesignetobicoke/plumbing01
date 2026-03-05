@@ -47,7 +47,7 @@ export default function LeasingPage() {
               <a href="/contact-us" className="btn btn-gold" style={{ marginTop: "1.5rem", display: "inline-block" }}>SCHEDULE SERVICE</a>
             </div>
             <div>
-              <Image src="{CDN}67327a07703d174c253f5de8_Leasing%20Program%20Lance%20Ball%20Aspen%20Mountain%20Plumbing.jpg" alt="Leasing Program - Lance Ball, Aspen Mountain Plumbing" width={580} height={380} style={{ width: "100%", height: "auto", objectFit: "cover" }} />
+              <Image src="https://via.placeholder.com/580x380/2B5D4C/FFFFFF?text=Leasing+Program" alt="Leasing Program - Crystal Drain & Plumbing" width={580} height={380} style={{ width: "100%", height: "auto", objectFit: "cover" }} />
             </div>
           </div>
 

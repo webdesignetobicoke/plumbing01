@@ -27,14 +27,14 @@ export default function JobsPage() {
           <p style={{ textAlign: "center", color: "var(--text-mid)", marginBottom: "2.5rem" }}>Choose your desired work location to start your Aspen Mountain Plumbing career!</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px,1fr))", gap: "2rem", maxWidth: 800, margin: "0 auto" }}>
             <div style={{ overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.1)" }}>
-              <Image src="{CDN}66fb09de4af2a0886ed8bd4a_Plumbers%20in%20Wyoming%20-%20Aspen%20Mountain%20Plumbing.jpg" alt="Plumbers in Wyoming" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+              <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=Plumbing+Jobs" alt="Plumbers in Wyoming" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Rock Springs, WY</h3>
                 <a href="https://aspenmtnplumbing.applicantpro.com/jobs/" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Apply Now</a>
               </div>
             </div>
             <div style={{ overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.1)" }}>
-              <Image src="{CDN}66fbf219baae876d02a9b4f9_The%20State%20of%20Wyoming%20-%20Aspen%20Mountain%20Plumbing%20Background.jpg" alt="Wyoming" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+              <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=Wyoming+Careers" alt="Wyoming" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Cheyenne, WY</h3>
                 <a href="https://app.eddy.com/careers/aspenmountainplumbing/546b4972-87e9-4977-a1eb-773470c1a379" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Apply Now</a>
