@@ -83,7 +83,7 @@ export default function GoldLeafClubPage() {
               <span className="eyebrow">Why Join?</span>
               <h2>Protect Your Home, Save Money Year-Round</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "2rem" }}>
-                Regular plumbing maintenance is crucial for preventing costly emergencies and ensuring your home&apos;s plumbing system operates smoothly. The Gold Leaf Club offers Wyoming homeowners an easy, cost-effective way to keep their plumbing in top condition all year long.
+                Regular plumbing maintenance is crucial for preventing costly emergencies and ensuring your home&apos;s plumbing system operates smoothly. The Gold Leaf Club offers Toronto area homeowners an easy, cost-effective way to keep their plumbing in top condition all year long.
               </p>
               <div style={{ display: "grid", gap: "1.25rem" }}>
                 {whyJoin.map(item => (

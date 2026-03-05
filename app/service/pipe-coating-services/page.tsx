@@ -16,7 +16,7 @@ export default function Page() {
       sections={[
         {
           heading: "What Is Pipe Coating (CIPP Lining)?",
-          paragraphs: ["Cured-In-Place Pipe (CIPP) lining is a trenchless technology that creates a new pipe inside an existing damaged pipe. A flexible liner saturated with resin is inserted into the damaged pipe, inflated, and then cured using UV light or hot water/steam. The result is a smooth, jointless new pipe inside the old one.", "Crystal Drain & Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace pipe lining technologies available — specifically to serve Southwest Wyoming homeowners."],
+          paragraphs: ["Cured-In-Place Pipe (CIPP) lining is a trenchless technology that creates a new pipe inside an existing damaged pipe. A flexible liner saturated with resin is inserted into the damaged pipe, inflated, and then cured using UV light or hot water/steam. The result is a smooth, jointless new pipe inside the old one.", "Crystal Drain & Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace pipe lining technologies available — specifically to serve Southwest Toronto area homeowners."],
         },
         {
           heading: "Benefits of Pipe Coating",

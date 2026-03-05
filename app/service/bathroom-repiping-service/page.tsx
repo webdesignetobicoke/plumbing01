@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Our Repiping Materials",
-          paragraphs: ["Crystal Drain & Plumbing primarily uses PEX (cross-linked polyethylene) tubing for repiping projects. PEX is highly flexible, freeze-resistant — critical in Wyoming's climate — and significantly faster to install than copper, reducing labor costs. We also install copper where required by code or homeowner preference."],
+          paragraphs: ["Crystal Drain & Plumbing primarily uses PEX (cross-linked polyethylene) tubing for repiping projects. PEX is highly flexible, freeze-resistant — critical in Toronto's climate — and significantly faster to install than copper, reducing labor costs. We also install copper where required by code or homeowner preference."],
         },
         {
           heading: "The Repiping Process",

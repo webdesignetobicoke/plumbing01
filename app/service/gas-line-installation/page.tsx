@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Ensuring Safety and Compliance",
-          paragraphs: ["All gas line installations by Crystal Drain & Plumbing are performed by licensed technicians and fully pressure-tested before service. We obtain all required permits and ensure every installation meets Wyoming's gas piping codes, including proper bonding of CSST systems.", "Gas line work done by unlicensed individuals is dangerous and can void your homeowner's insurance. Always use a licensed plumber for any gas piping work."],
+          paragraphs: ["All gas line installations by Crystal Drain & Plumbing are performed by licensed technicians and fully pressure-tested before service. We obtain all required permits and ensure every installation meets Toronto's gas piping codes, including proper bonding of CSST systems.", "Gas line work done by unlicensed individuals is dangerous and can void your homeowner's insurance. Always use a licensed plumber for any gas piping work."],
         },
         {
           heading: "The Installation Process",

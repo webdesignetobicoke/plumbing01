@@ -16,7 +16,7 @@ export default function Page() {
       sections={[
         {
           heading: "Common Causes of Sink Drain Clogs",
-          items: ["Bathroom sinks: Hair, soap scum, and toothpaste buildup", "Kitchen sinks: Grease, food particles, and soap accumulation", "Laundry sinks: Lint and detergent buildup", "All sinks: Mineral scale from Wyoming's hard water narrowing pipe interior"],
+          items: ["Bathroom sinks: Hair, soap scum, and toothpaste buildup", "Kitchen sinks: Grease, food particles, and soap accumulation", "Laundry sinks: Lint and detergent buildup", "All sinks: Mineral scale from Toronto's hard water narrowing pipe interior"],
         },
         {
           heading: "Our Sink Drain Cleaning Methods",

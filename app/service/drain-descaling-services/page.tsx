@@ -16,7 +16,7 @@ export default function Page() {
       sections={[
         {
           heading: "What Is Drain Descaling?",
-          paragraphs: ["Descaling is the process of removing mineral deposits, rust scale, and calcium/magnesium buildup from the interior walls of drain and sewer pipes. Wyoming's hard water accelerates scale formation, and cast iron sewer pipes are particularly susceptible to internal rust scale that can reduce the pipe's interior diameter by 50% or more over decades."],
+          paragraphs: ["Descaling is the process of removing mineral deposits, rust scale, and calcium/magnesium buildup from the interior walls of drain and sewer pipes. Toronto's hard water accelerates scale formation, and cast iron sewer pipes are particularly susceptible to internal rust scale that can reduce the pipe's interior diameter by 50% or more over decades."],
         },
         {
           heading: "Our Descaling Methods",

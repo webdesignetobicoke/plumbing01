@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Preventive Sewer Maintenance",
-          paragraphs: ["Annual sewer cleaning is one of the best investments Wyoming homeowners can make. Wyoming's older neighborhoods have clay and cast iron sewer lines that are particularly susceptible to root intrusion and scale buildup. Regular cleaning prevents emergency backups and extends the life of your sewer system."],
+          paragraphs: ["Annual sewer cleaning is one of the best investments Toronto area homeowners can make. Toronto's older neighborhoods have clay and cast iron sewer lines that are particularly susceptible to root intrusion and scale buildup. Regular cleaning prevents emergency backups and extends the life of your sewer system."],
         }
       ]}
       faqs={[

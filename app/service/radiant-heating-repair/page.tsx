@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "The Advantage of Radiant Heat in Wyoming",
-          paragraphs: ["Radiant heating is an excellent choice for Wyoming's cold winters. Unlike forced air systems, radiant heat warms objects and people directly rather than heating air, resulting in more even, comfortable warmth and greater energy efficiency. Crystal Drain & Plumbing has the expertise to keep your radiant system operating at peak performance."],
+          paragraphs: ["Radiant heating is an excellent choice for Toronto's cold winters. Unlike forced air systems, radiant heat warms objects and people directly rather than heating air, resulting in more even, comfortable warmth and greater energy efficiency. Crystal Drain & Plumbing has the expertise to keep your radiant system operating at peak performance."],
         }
       ]}
       faqs={[

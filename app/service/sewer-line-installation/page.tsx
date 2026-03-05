@@ -24,11 +24,11 @@ export default function Page() {
         },
         {
           heading: "From Permit to Final Inspection",
-          paragraphs: ["Crystal Drain & Plumbing manages the entire sewer line installation process from permit application through final municipal inspection. Our licensed plumbers ensure every installation meets Wyoming's plumbing codes and is built to last for decades."],
+          paragraphs: ["Crystal Drain & Plumbing manages the entire sewer line installation process from permit application through final municipal inspection. Our licensed plumbers ensure every installation meets Toronto's plumbing codes and is built to last for decades."],
         }
       ]}
       faqs={[
-        { q: "How deep does a sewer line need to be buried?", a: "In Wyoming, sewer lines must be buried below the frost line to prevent freezing — typically 36-48 inches depending on your location. Our technicians are experienced with Wyoming's soil and frost conditions and will install your sewer line at the correct depth." },
+        { q: "How deep does a sewer line need to be buried?", a: "In Wyoming, sewer lines must be buried below the frost line to prevent freezing — typically 36-48 inches depending on your location. Our technicians are experienced with Toronto's soil and frost conditions and will install your sewer line at the correct depth." },
         { q: "How long does sewer line installation take?", a: "Most residential sewer line installations take 2-5 days, depending on the length of the line, soil conditions, and whether rock excavation is required. We'll provide a detailed timeline as part of your project estimate." },
       ]}
     />

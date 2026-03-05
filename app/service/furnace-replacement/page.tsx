@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "What size furnace do I need?", a: "Furnace sizing is calculated based on your home's square footage, insulation levels, window area, and Wyoming's climate zone. An oversized furnace will short-cycle (turn on and off rapidly), wasting energy and causing temperature swings. Our technicians perform a proper Manual J load calculation to size your new furnace correctly." },
+        { q: "What size furnace do I need?", a: "Furnace sizing is calculated based on your home's square footage, insulation levels, window area, and Toronto's climate zone. An oversized furnace will short-cycle (turn on and off rapidly), wasting energy and causing temperature swings. Our technicians perform a proper Manual J load calculation to size your new furnace correctly." },
         { q: "Do you offer financing for furnace replacement?", a: "Yes, Crystal Drain & Plumbing partners with financing companies to offer low-interest monthly payment options for furnace replacements. Contact us at (647) 686-4566 to discuss financing options." },
       ]}
     />

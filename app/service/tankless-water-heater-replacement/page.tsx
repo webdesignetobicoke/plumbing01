@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "Is a tankless water heater worth it?", a: "For most Wyoming homeowners, yes. Tankless water heaters use significantly less energy than tank models because they only heat water on demand. Over the lifespan of the unit, the energy savings typically offset the higher upfront cost. Plus, you'll never run out of hot water." },
+        { q: "Is a tankless water heater worth it?", a: "For most Toronto area homeowners, yes. Tankless water heaters use significantly less energy than tank models because they only heat water on demand. Over the lifespan of the unit, the energy savings typically offset the higher upfront cost. Plus, you'll never run out of hot water." },
         { q: "Do you need to upgrade gas lines for a tankless water heater?", a: "Tankless water heaters require a larger gas supply than traditional tank heaters. In many cases, we'll need to upgrade the gas line and meter to accommodate the higher BTU demand. Our technicians will assess this during the estimate process." },
       ]}
     />

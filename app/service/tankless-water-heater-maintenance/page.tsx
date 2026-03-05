@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Why Annual Maintenance Matters in Wyoming",
-          paragraphs: ["Wyoming's water is notoriously hard, containing high levels of calcium and magnesium that deposit scale inside your tankless water heater's heat exchanger over time. Left untreated, this scale reduces efficiency, restricts flow, and can ultimately destroy the heat exchanger — costing thousands to replace.", "An annual descaling service typically takes 1-2 hours and costs a fraction of a heat exchanger replacement. Gold Leaf Club members receive $100 off their annual tankless water heater maintenance service."],
+          paragraphs: ["Toronto's water is notoriously hard, containing high levels of calcium and magnesium that deposit scale inside your tankless water heater's heat exchanger over time. Left untreated, this scale reduces efficiency, restricts flow, and can ultimately destroy the heat exchanger — costing thousands to replace.", "An annual descaling service typically takes 1-2 hours and costs a fraction of a heat exchanger replacement. Gold Leaf Club members receive $100 off their annual tankless water heater maintenance service."],
         },
         {
           heading: "Gold Leaf Club Members Save $100",

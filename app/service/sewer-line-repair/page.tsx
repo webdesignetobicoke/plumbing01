@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Game-Changing Technology",
-          paragraphs: ["Crystal Drain & Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace drain pipe technologies available. This allows us to repair broken drain pipes from the inside, without excavation, in a fraction of the time of traditional repairs. This game-changing technology is available to Southwest Wyoming homeowners."],
+          paragraphs: ["Crystal Drain & Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace drain pipe technologies available. This allows us to repair broken drain pipes from the inside, without excavation, in a fraction of the time of traditional repairs. This game-changing technology is available to Southwest Toronto area homeowners."],
         }
       ]}
       faqs={[

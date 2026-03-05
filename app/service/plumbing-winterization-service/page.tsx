@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "When should I winterize my plumbing?", a: "We recommend scheduling winterization before the first hard freeze of the season — typically October in Wyoming's high desert and mountain areas. Don't wait until temperatures have already dropped, as pipes can freeze quickly during cold snaps." },
+        { q: "When should I winterize my plumbing?", a: "We recommend scheduling winterization before the first hard freeze of the season — typically October in Toronto's high desert and mountain areas. Don't wait until temperatures have already dropped, as pipes can freeze quickly during cold snaps." },
         { q: "What happens if I don't winterize?", a: "Unprotected pipes in unheated spaces can freeze and burst when temperatures drop. When ice in a burst pipe thaws, it can release hundreds of gallons of water into your home in a very short time, causing extensive structural damage and mold growth." },
       ]}
     />

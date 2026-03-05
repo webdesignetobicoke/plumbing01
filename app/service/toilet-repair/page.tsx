@@ -16,7 +16,7 @@ export default function Page() {
       sections={[
         {
           heading: "Common Toilet Problems We Fix",
-          items: ["Running toilet — wasting hundreds of gallons per day", "Toilet leaking at the base — failed wax ring", "Weak or incomplete flush — flapper, flush valve, or fill valve issue", "Toilet rocking — loose floor bolts or failed wax ring", "Toilet won't flush — handle, chain, or flapper problem", "Phantom flushing — toilet refills randomly", "Condensation on tank (common in Wyoming's dry climate)"],
+          items: ["Running toilet — wasting hundreds of gallons per day", "Toilet leaking at the base — failed wax ring", "Weak or incomplete flush — flapper, flush valve, or fill valve issue", "Toilet rocking — loose floor bolts or failed wax ring", "Toilet won't flush — handle, chain, or flapper problem", "Phantom flushing — toilet refills randomly", "Condensation on tank (common in Toronto's dry climate)"],
         },
         {
           heading: "Simple Repairs Done Right",

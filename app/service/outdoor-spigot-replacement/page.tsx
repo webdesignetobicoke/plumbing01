@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "What is a frost-free hose bib?", a: "A frost-free hose bib (also called an anti-siphon or anti-frost spigot) has a long stem that positions the internal valve seat inside the heated envelope of your home, preventing the pipe from freezing. In Wyoming's climate, we strongly recommend frost-free models for all outdoor faucets." },
+        { q: "What is a frost-free hose bib?", a: "A frost-free hose bib (also called an anti-siphon or anti-frost spigot) has a long stem that positions the internal valve seat inside the heated envelope of your home, preventing the pipe from freezing. In Toronto's climate, we strongly recommend frost-free models for all outdoor faucets." },
         { q: "Can I replace an outdoor spigot myself?", a: "While it's possible for an experienced DIYer, outdoor spigot replacement requires cutting into water supply lines and working with soldering or press fittings. An improperly installed spigot can leak inside your wall, causing hidden water damage. Crystal Drain & Plumbing can typically complete a replacement in under an hour." },
       ]}
     />

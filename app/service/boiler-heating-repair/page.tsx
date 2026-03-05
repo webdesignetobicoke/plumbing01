@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "Why is my boiler losing pressure?", a: "Pressure loss in a boiler is typically caused by a water leak in the system, a faulty pressure relief valve, or a bleeding radiator that was not re-pressurized. Our technicians will diagnose the cause and repair or replace the faulty component." },
-        { q: "What is the kettling noise my boiler makes?", a: "Kettling (a rumbling, bubbling sound) is usually caused by limescale buildup on the heat exchanger, which causes localized overheating and steam formation. Wyoming's hard water accelerates this process. A power flush or descaling service can resolve the issue." },
+        { q: "What is the kettling noise my boiler makes?", a: "Kettling (a rumbling, bubbling sound) is usually caused by limescale buildup on the heat exchanger, which causes localized overheating and steam formation. Toronto's hard water accelerates this process. A power flush or descaling service can resolve the issue." },
       ]}
     />
   );

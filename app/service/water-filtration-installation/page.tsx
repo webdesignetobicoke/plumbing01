@@ -16,11 +16,11 @@ export default function Page() {
       sections={[
         {
           heading: "Why Install a Water Filtration System?",
-          items: ["Remove chlorine, sediment, and other contaminants from your tap water", "Improve the taste and odor of your drinking water", "Protect your plumbing fixtures and appliances from mineral buildup", "Reduce dependence on bottled water — better for the environment and your wallet", "Wyoming's hard water can be particularly harsh on pipes and water heaters"],
+          items: ["Remove chlorine, sediment, and other contaminants from your tap water", "Improve the taste and odor of your drinking water", "Protect your plumbing fixtures and appliances from mineral buildup", "Reduce dependence on bottled water — better for the environment and your wallet", "Toronto's hard water can be particularly harsh on pipes and water heaters"],
         },
         {
           heading: "Types of Water Filtration Systems We Install",
-          items: ["Whole-House Water Filtration Systems — filter every tap in your home", "Under-Sink Filtration Units — targeted filtration at your kitchen sink", "Water Softeners — combat Wyoming's famously hard water", "Reverse Osmosis Systems — advanced purification for drinking water", "UV Purification Systems — eliminate bacteria and viruses"],
+          items: ["Whole-House Water Filtration Systems — filter every tap in your home", "Under-Sink Filtration Units — targeted filtration at your kitchen sink", "Water Softeners — combat Toronto's famously hard water", "Reverse Osmosis Systems — advanced purification for drinking water", "UV Purification Systems — eliminate bacteria and viruses"],
         },
         {
           heading: "The Installation Process",

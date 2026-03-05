@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "The Crystal Drain & Plumbing Difference",
-          paragraphs: ["When it comes to water line installation, quality workmanship and materials make all the difference. At Crystal Drain & Plumbing, we use only industry-leading pipe materials that are rated to withstand Wyoming's freeze-thaw cycles and varying ground conditions.", "Our team of licensed plumbers ensures every installation meets or exceeds local building codes, giving you complete confidence in your new water line for years to come."],
+          paragraphs: ["When it comes to water line installation, quality workmanship and materials make all the difference. At Crystal Drain & Plumbing, we use only industry-leading pipe materials that are rated to withstand Toronto's freeze-thaw cycles and varying ground conditions.", "Our team of licensed plumbers ensures every installation meets or exceeds local building codes, giving you complete confidence in your new water line for years to come."],
         }
       ]}
       faqs={[

@@ -29,7 +29,7 @@ export default function Page() {
         },
         {
           heading: "Benefits of Professional Water Heater Installation",
-          items: ["Optimal Performance: Proper installation ensures consistent hot water supply", "Safety Assurance: Expert workmanship reduces the risk of leaks, gas emissions, or electrical issues", "Compliance with Local Codes: We stay up-to-date with Wyoming's building codes", "Long-Term Savings: Quality installations reduce maintenance costs and extend the lifespan"],
+          items: ["Optimal Performance: Proper installation ensures consistent hot water supply", "Safety Assurance: Expert workmanship reduces the risk of leaks, gas emissions, or electrical issues", "Compliance with Local Codes: We stay up-to-date with Toronto's building codes", "Long-Term Savings: Quality installations reduce maintenance costs and extend the lifespan"],
         }
       ]}
       faqs={[

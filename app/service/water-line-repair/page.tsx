@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Why Trust Crystal Drain & Plumbing",
-          paragraphs: ["Crystal Drain & Plumbing has been serving Wyoming homeowners since 2013. Our licensed technicians are experienced in diagnosing and repairing all types of water line issues, from minor leaks to full line replacements. We use only high-quality materials and adhere to all local plumbing codes to ensure a long-lasting repair.", "We understand that a damaged water line is a serious problem that can affect your home's foundation, landscaping, and water quality. That's why we prioritize prompt response times and transparent pricing on every water line repair job."],
+          paragraphs: ["Crystal Drain & Plumbing has been serving Toronto area homeowners since 2013. Our licensed technicians are experienced in diagnosing and repairing all types of water line issues, from minor leaks to full line replacements. We use only high-quality materials and adhere to all local plumbing codes to ensure a long-lasting repair.", "We understand that a damaged water line is a serious problem that can affect your home's foundation, landscaping, and water quality. That's why we prioritize prompt response times and transparent pricing on every water line repair job."],
         }
       ]}
       faqs={[

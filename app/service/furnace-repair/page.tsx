@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "Why is my furnace blowing cold air?", a: "The most common causes are an overheated furnace (check your filter — a clogged filter is the #1 cause), a faulty ignitor or flame sensor that's not proving ignition, a malfunctioning gas valve, or a tripped high-limit switch. Our technicians can diagnose and fix the cause on the same visit." },
-        { q: "How often should I change my furnace filter?", a: "In Wyoming's dusty environment, we recommend checking your filter monthly and replacing 1-inch filters every 1-3 months. Thicker 4-inch media filters can last 6-12 months. A dirty filter is the number one cause of furnace service calls." },
+        { q: "How often should I change my furnace filter?", a: "In Toronto's dusty environment, we recommend checking your filter monthly and replacing 1-inch filters every 1-3 months. Thicker 4-inch media filters can last 6-12 months. A dirty filter is the number one cause of furnace service calls." },
       ]}
     />
   );
