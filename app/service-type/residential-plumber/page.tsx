@@ -6,7 +6,7 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Residential Plumbing Services Wyoming | Aspen Mountain Plumbing",
+  title: "Residential Plumbing Services Wyoming | Crystal Drain & Plumbing",
   description: "Complete residential plumbing solutions for Wyoming homes. Expert water heater services, pipe repairs & water line installations. Serving Rock Springs, Cheyenne & beyond.",
 };
 
@@ -54,9 +54,9 @@ export default function ResidentialPlumberPage() {
       <Navbar />
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing</span>
+          <span className="eyebrow">Crystal Drain & Plumbing</span>
           <h1>Residential Plumber</h1>
-          <p>Welcome to the Residential Plumber section of Aspen Mountain Plumbing. Here, you&apos;ll find expert solutions tailored for your home&apos;s plumbing needs.</p>
+          <p>Welcome to the Residential Plumber section of Crystal Drain & Plumbing. Here, you&apos;ll find expert solutions tailored for your home&apos;s plumbing needs.</p>
         </div>
       </section>
 

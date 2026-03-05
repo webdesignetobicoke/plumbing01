@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom P-Trap Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing provides professional bathroom P-trap replacement services across Wyoming. A faulty P-trap causes sewer odors and drain leaks.",
+  title: "Bathroom P-Trap Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing provides professional bathroom P-trap replacement services across Wyoming. A faulty P-trap causes sewer odors and drain leaks.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Bathroom P-Trap Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5fe57e63e518b54cd005_6-oJMeOF2fIjrFT24x6S6xkhjQZqca-KSmL3Prbc-5w.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Aspen Mountain Plumbing provides professional bathroom P-trap replacement services across Wyoming. A faulty P-trap causes sewer odors and drain leaks."
+      tagline="Crystal Drain & Plumbing provides professional bathroom P-trap replacement services across Wyoming. A faulty P-trap causes sewer odors and drain leaks."
       sections={[
         {
           heading: "What Is a Bathroom P-Trap?",

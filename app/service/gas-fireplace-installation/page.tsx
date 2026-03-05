@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Gas Fireplace Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Add warmth and ambiance to your Wyoming home with a gas fireplace installed by Aspen Mountain Plumbing. We handle the gas line connection and all plumbing aspects of your installation.",
+  title: "Gas Fireplace Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Add warmth and ambiance to your Wyoming home with a gas fireplace installed by Crystal Drain & Plumbing. We handle the gas line connection and all plumbing aspects of your installation.",
 };
 
 export default function Page() {
@@ -12,14 +12,14 @@ export default function Page() {
       title="Gas Fireplace Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601b8280398b5c21ca58_LikN3wctQ46akbJ511RBPSLeH2_KshqCDgI3FK_fFqM.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Add warmth and ambiance to your Wyoming home with a gas fireplace installed by Aspen Mountain Plumbing. We handle the gas line connection and all plumbing aspects of your installation."
+      tagline="Add warmth and ambiance to your Wyoming home with a gas fireplace installed by Crystal Drain & Plumbing. We handle the gas line connection and all plumbing aspects of your installation."
       sections={[
         {
           heading: "Types of Gas Fireplaces We Connect",
           items: ["Gas fireplace inserts (convert existing wood-burning fireplace)", "Built-in/zero-clearance gas fireplaces for new installations", "Freestanding gas stoves and fireplaces", "Outdoor gas fire pits and fire tables", "Linear and contemporary gas fireplace units"],
         },
         {
-          heading: "What Aspen Mountain Plumbing Provides",
+          heading: "What Crystal Drain & Plumbing Provides",
           paragraphs: ["Our role in a gas fireplace installation is the critical gas line work: running a new dedicated gas line from your main gas supply to the fireplace location, installing the appropriate shut-off valve, connecting the gas appliance, performing a pressure test, and completing the startup and safety checks.", "We coordinate with fireplace dealers and contractors to ensure the gas work integrates seamlessly with the overall installation."],
         },
         {

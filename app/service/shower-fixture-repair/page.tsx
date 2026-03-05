@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Shower Fixture Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Dripping shower or inconsistent water temperature? Aspen Mountain Plumbing repairs all types of shower valves and fixtures across Wyoming.",
+  title: "Shower Fixture Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Dripping shower or inconsistent water temperature? Crystal Drain & Plumbing repairs all types of shower valves and fixtures across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Shower Fixture Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6044dd3e3e68f4250c67_b4IKK17jSs5yOiVuLUERFcJ74cmy3sG73GaB7x_gvRI.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Dripping shower or inconsistent water temperature? Aspen Mountain Plumbing repairs all types of shower valves and fixtures across Wyoming."
+      tagline="Dripping shower or inconsistent water temperature? Crystal Drain & Plumbing repairs all types of shower valves and fixtures across Wyoming."
       sections={[
         {
           heading: "Common Shower Fixture Problems We Fix",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Repair Without Tile Damage",
-          paragraphs: ["Aspen Mountain Plumbing uses valve repair techniques that minimize the need to cut into tile. In most cases, the cartridge or internal valve components can be replaced through the trim opening without opening the wall. We'll assess your specific valve and advise if wall access is required before beginning work."],
+          paragraphs: ["Crystal Drain & Plumbing uses valve repair techniques that minimize the need to cut into tile. In most cases, the cartridge or internal valve components can be replaced through the trim opening without opening the wall. We'll assess your specific valve and advise if wall access is required before beginning work."],
         },
         {
           heading: "Brands We Repair",

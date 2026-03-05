@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Drain Descaling Services | Aspen Mountain Plumbing Wyoming",
-  description: "Mineral scale and rust buildup can significantly reduce your drain pipe's flow capacity. Aspen Mountain Plumbing's drain descaling services restore full flow to your pipes.",
+  title: "Drain Descaling Services | Crystal Drain & Plumbing Wyoming",
+  description: "Mineral scale and rust buildup can significantly reduce your drain pipe's flow capacity. Crystal Drain & Plumbing's drain descaling services restore full flow to your pipes.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Drain Descaling Services"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Mineral scale and rust buildup can significantly reduce your drain pipe's flow capacity. Aspen Mountain Plumbing's drain descaling services restore full flow to your pipes."
+      tagline="Mineral scale and rust buildup can significantly reduce your drain pipe's flow capacity. Crystal Drain & Plumbing's drain descaling services restore full flow to your pipes."
       sections={[
         {
           heading: "What Is Drain Descaling?",

@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Boiler Heating Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing provides professional boiler repair services across Wyoming. Our certified technicians diagnose and fix all types of residential boiler systems.",
+  title: "Boiler Heating Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing provides professional boiler repair services across Wyoming. Our certified technicians diagnose and fix all types of residential boiler systems.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Boiler Heating Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601eb032af360f102653_IrOLlxn1lLZxyS1Av8BNOvIP_Z4bO3OiAmHI2n06NIA.jpeg"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Aspen Mountain Plumbing provides professional boiler repair services across Wyoming. Our certified technicians diagnose and fix all types of residential boiler systems."
+      tagline="Crystal Drain & Plumbing provides professional boiler repair services across Wyoming. Our certified technicians diagnose and fix all types of residential boiler systems."
       sections={[
         {
           heading: "Common Boiler Problems We Repair",
@@ -23,8 +23,8 @@ export default function Page() {
           items: ["Gas-fired hot water boilers", "Oil-fired boilers", "Electric boilers", "Combi boilers", "System boilers", "High-efficiency condensing boilers"],
         },
         {
-          heading: "Why Choose Aspen Mountain Plumbing",
-          paragraphs: ["Aspen Mountain Plumbing is now certified to work on all types of home heating and cooling units. Our team of skilled technicians has undergone extensive training to diagnose, repair, and maintain a wide range of heating systems including boilers. *HVAC services not available in Albany County & Laramie County."],
+          heading: "Why Choose Crystal Drain & Plumbing",
+          paragraphs: ["Crystal Drain & Plumbing is now certified to work on all types of home heating and cooling units. Our team of skilled technicians has undergone extensive training to diagnose, repair, and maintain a wide range of heating systems including boilers. *HVAC services not available in Albany County & Laramie County."],
         }
       ]}
       faqs={[

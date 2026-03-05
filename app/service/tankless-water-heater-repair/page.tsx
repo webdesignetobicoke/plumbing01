@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Tankless Water Heater Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing offers fast and reliable tankless water heater repair services across Wyoming. Our certified technicians diagnose and fix all makes and models.",
+  title: "Tankless Water Heater Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing offers fast and reliable tankless water heater repair services across Wyoming. Our certified technicians diagnose and fix all makes and models.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Tankless Water Heater Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Aspen Mountain Plumbing offers fast and reliable tankless water heater repair services across Wyoming. Our certified technicians diagnose and fix all makes and models."
+      tagline="Crystal Drain & Plumbing offers fast and reliable tankless water heater repair services across Wyoming. Our certified technicians diagnose and fix all makes and models."
       sections={[
         {
           heading: "Common Tankless Water Heater Problems We Fix",

@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Tankless Water Heater Maintenance | Aspen Mountain Plumbing Wyoming",
-  description: "Regular maintenance keeps your tankless water heater running efficiently for 20+ years. Aspen Mountain Plumbing offers comprehensive annual service visits across Wyoming.",
+  title: "Tankless Water Heater Maintenance | Crystal Drain & Plumbing Wyoming",
+  description: "Regular maintenance keeps your tankless water heater running efficiently for 20+ years. Crystal Drain & Plumbing offers comprehensive annual service visits across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Tankless Water Heater Maintenance"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Regular maintenance keeps your tankless water heater running efficiently for 20+ years. Aspen Mountain Plumbing offers comprehensive annual service visits across Wyoming."
+      tagline="Regular maintenance keeps your tankless water heater running efficiently for 20+ years. Crystal Drain & Plumbing offers comprehensive annual service visits across Wyoming."
       sections={[
         {
           heading: "What's Included in Our Tankless Maintenance Service",
@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "How do I know if my tankless water heater needs to be descaled?", a: "Signs of heavy scale buildup include reduced hot water output, longer wait times for hot water, error codes, and a noticeable decrease in energy efficiency. If you've never had your unit serviced and have lived in Wyoming for over a year, it's time to schedule a maintenance visit." },
-        { q: "Can I descale my tankless water heater myself?", a: "While it's possible to DIY with a descaling kit, improper procedures can damage components. Aspen Mountain Plumbing's technicians are trained to service all major brands safely and thoroughly, and can identify other developing issues during the service visit." },
+        { q: "Can I descale my tankless water heater myself?", a: "While it's possible to DIY with a descaling kit, improper procedures can damage components. Crystal Drain & Plumbing's technicians are trained to service all major brands safely and thoroughly, and can identify other developing issues during the service visit." },
       ]}
     />
   );

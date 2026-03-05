@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathtub Drain Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Slow or completely blocked bathtub drain? Aspen Mountain Plumbing clears bathtub drains quickly and thoroughly across Wyoming.",
+  title: "Bathtub Drain Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Slow or completely blocked bathtub drain? Crystal Drain & Plumbing clears bathtub drains quickly and thoroughly across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Bathtub Drain Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Slow or completely blocked bathtub drain? Aspen Mountain Plumbing clears bathtub drains quickly and thoroughly across Wyoming."
+      tagline="Slow or completely blocked bathtub drain? Crystal Drain & Plumbing clears bathtub drains quickly and thoroughly across Wyoming."
       sections={[
         {
           heading: "Why Bathtub Drains Get Clogged",
@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "Why does my bathtub drain gurgle?", a: "Gurgling from a bathtub drain usually indicates a partial blockage or a venting problem. When water drains, it pulls air through the partial clog or around improper vent connections, creating the gurgling sound. Aspen Mountain Plumbing can diagnose and resolve the issue quickly." },
+        { q: "Why does my bathtub drain gurgle?", a: "Gurgling from a bathtub drain usually indicates a partial blockage or a venting problem. When water drains, it pulls air through the partial clog or around improper vent connections, creating the gurgling sound. Crystal Drain & Plumbing can diagnose and resolve the issue quickly." },
       ]}
     />
   );

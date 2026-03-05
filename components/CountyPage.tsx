@@ -25,10 +25,10 @@ export default function CountyPage({ county, state, tagline, cities }: CountyPag
       {/* Hero */}
       <section style={{ background: "var(--forest)", padding: "3rem 2rem" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", textAlign: "center" }}>
-          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
+          <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Crystal Drain & Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem, 4vw, 3rem)", marginBottom: "1rem" }}>{county}</h1>
           <p style={{ color: "rgba(255,255,255,0.75)", fontSize: "1rem", maxWidth: 600, margin: "0 auto 2rem" }}>{tagline}</p>
-          <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+          <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
         </div>
       </section>
 

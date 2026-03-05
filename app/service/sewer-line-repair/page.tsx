@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sewer Line Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Fast and reliable sewer line repair from Aspen Mountain Plumbing. We use advanced camera inspection and trenchless technology to fix sewer problems with minimal disruption.",
+  title: "Sewer Line Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Fast and reliable sewer line repair from Crystal Drain & Plumbing. We use advanced camera inspection and trenchless technology to fix sewer problems with minimal disruption.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Sewer Line Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc60632a25483e73144e03_Vtj_zf9dKOckJBSkLx80ugMHN5ru9_dPtK8oQRW-wxQ.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Fast and reliable sewer line repair from Aspen Mountain Plumbing. We use advanced camera inspection and trenchless technology to fix sewer problems with minimal disruption."
+      tagline="Fast and reliable sewer line repair from Crystal Drain & Plumbing. We use advanced camera inspection and trenchless technology to fix sewer problems with minimal disruption."
       sections={[
         {
           heading: "Common Sewer Line Problems We Repair",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Game-Changing Technology",
-          paragraphs: ["Aspen Mountain Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace drain pipe technologies available. This allows us to repair broken drain pipes from the inside, without excavation, in a fraction of the time of traditional repairs. This game-changing technology is available to Southwest Wyoming homeowners."],
+          paragraphs: ["Crystal Drain & Plumbing has invested in the Lightray LR3 LED UV system — one of the most advanced UV cure-and-replace drain pipe technologies available. This allows us to repair broken drain pipes from the inside, without excavation, in a fraction of the time of traditional repairs. This game-changing technology is available to Southwest Wyoming homeowners."],
         }
       ]}
       faqs={[

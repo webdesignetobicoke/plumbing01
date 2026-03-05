@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Toilet Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing replaces toilets of all makes and models across Wyoming. We handle removal, disposal, and installation of your new toilet.",
+  title: "Toilet Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing replaces toilets of all makes and models across Wyoming. We handle removal, disposal, and installation of your new toilet.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Toilet Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc60a4bfea45895e574b2b_M78a0zU3TygXwi6M3JXY-LNi_qqWb1n6VgtuQoQNj-w.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Aspen Mountain Plumbing replaces toilets of all makes and models across Wyoming. We handle removal, disposal, and installation of your new toilet."
+      tagline="Crystal Drain & Plumbing replaces toilets of all makes and models across Wyoming. We handle removal, disposal, and installation of your new toilet."
       sections={[
         {
           heading: "When to Replace Your Toilet",

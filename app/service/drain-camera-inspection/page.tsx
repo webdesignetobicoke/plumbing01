@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Drain Camera Inspection | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing uses state-of-the-art drain inspection cameras to see inside your pipes — diagnosing clogs, cracks, root intrusions, and more without guesswork.",
+  title: "Drain Camera Inspection | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing uses state-of-the-art drain inspection cameras to see inside your pipes — diagnosing clogs, cracks, root intrusions, and more without guesswork.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Drain Camera Inspection"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc60527e63e518b54d530a_5JKBvvkzdnftw898EYnCe-ociU_9dVciNPgO3HvOt3Y.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Aspen Mountain Plumbing uses state-of-the-art drain inspection cameras to see inside your pipes — diagnosing clogs, cracks, root intrusions, and more without guesswork."
+      tagline="Crystal Drain & Plumbing uses state-of-the-art drain inspection cameras to see inside your pipes — diagnosing clogs, cracks, root intrusions, and more without guesswork."
       sections={[
         {
           heading: "What Is a Drain Camera Inspection?",

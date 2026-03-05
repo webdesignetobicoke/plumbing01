@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Radiant Heating Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Radiant floor or baseboard heating system not working? Aspen Mountain Plumbing provides expert radiant heating repair services across Wyoming.",
+  title: "Radiant Heating Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Radiant floor or baseboard heating system not working? Crystal Drain & Plumbing provides expert radiant heating repair services across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Radiant Heating Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601eb032af360f102653_IrOLlxn1lLZxyS1Av8BNOvIP_Z4bO3OiAmHI2n06NIA.jpeg"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Radiant floor or baseboard heating system not working? Aspen Mountain Plumbing provides expert radiant heating repair services across Wyoming."
+      tagline="Radiant floor or baseboard heating system not working? Crystal Drain & Plumbing provides expert radiant heating repair services across Wyoming."
       sections={[
         {
           heading: "Types of Radiant Heating We Repair",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "The Advantage of Radiant Heat in Wyoming",
-          paragraphs: ["Radiant heating is an excellent choice for Wyoming's cold winters. Unlike forced air systems, radiant heat warms objects and people directly rather than heating air, resulting in more even, comfortable warmth and greater energy efficiency. Aspen Mountain Plumbing has the expertise to keep your radiant system operating at peak performance."],
+          paragraphs: ["Radiant heating is an excellent choice for Wyoming's cold winters. Unlike forced air systems, radiant heat warms objects and people directly rather than heating air, resulting in more even, comfortable warmth and greater energy efficiency. Crystal Drain & Plumbing has the expertise to keep your radiant system operating at peak performance."],
         }
       ]}
       faqs={[

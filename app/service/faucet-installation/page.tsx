@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Faucet Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Upgrade your kitchen or bathroom with a new faucet installed by Aspen Mountain Plumbing. We install all styles and brands of faucets across Wyoming.",
+  title: "Faucet Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Upgrade your kitchen or bathroom with a new faucet installed by Crystal Drain & Plumbing. We install all styles and brands of faucets across Wyoming.",
 };
 
 export default function Page() {
@@ -12,11 +12,11 @@ export default function Page() {
       title="Faucet Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Upgrade your kitchen or bathroom with a new faucet installed by Aspen Mountain Plumbing. We install all styles and brands of faucets across Wyoming."
+      tagline="Upgrade your kitchen or bathroom with a new faucet installed by Crystal Drain & Plumbing. We install all styles and brands of faucets across Wyoming."
       sections={[
         {
           heading: "Why Have a Professional Install Your Faucet?",
-          paragraphs: ["While faucet replacement appears straightforward, working in confined sink cabinet spaces, dealing with corroded supply shut-offs, and making watertight connections requires experience. An improperly installed faucet can leak at the supply connections or under the deck, causing hidden water damage to your cabinet and subfloor.", "Aspen Mountain Plumbing installs faucets correctly the first time, and we'll also inspect and replace shut-off valves and supply lines if they show any signs of age or corrosion."],
+          paragraphs: ["While faucet replacement appears straightforward, working in confined sink cabinet spaces, dealing with corroded supply shut-offs, and making watertight connections requires experience. An improperly installed faucet can leak at the supply connections or under the deck, causing hidden water damage to your cabinet and subfloor.", "Crystal Drain & Plumbing installs faucets correctly the first time, and we'll also inspect and replace shut-off valves and supply lines if they show any signs of age or corrosion."],
         },
         {
           heading: "What We Install",

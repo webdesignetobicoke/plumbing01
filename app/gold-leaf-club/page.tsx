@@ -42,8 +42,8 @@ export default function GoldLeafClubPage() {
           <h1>Gold Leaf Club</h1>
           <p>Get 15% off all plumbing services with the Aspen Mountain Plumbing Gold Leaf Club. As a Gold Leaf Club member, your friends and family receive a 10% discount. Start saving your time, and money, by becoming a Gold Leaf Club member today!</p>
           <div className="page-hero-btns">
-            <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+            <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>

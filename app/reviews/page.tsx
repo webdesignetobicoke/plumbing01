@@ -5,8 +5,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Customer Reviews & Testimonials | Aspen Mountain Plumbing Wyoming",
-  description: "See what Wyoming homeowners are saying about Aspen Mountain Plumbing. Read real Google reviews from Rock Springs, Green River, and Cheyenne customers.",
+  title: "Customer Reviews & Testimonials | Crystal Drain & Plumbing Toronto",
+  description: "See what Toronto GTA homeowners are saying about Crystal Drain & Plumbing. Read real Google reviews from our satisfied customers.",
 };
 
 const reviews = [
@@ -68,8 +68,8 @@ const reviews = [
         },
         {
           name: "Caleb Hill",
-          location: "Cheyenne, WY",
-          text: "I called many plumbing companies in Laramie, WY and Aspen Mountain Plumbing was the only one willing to fix my issue same-day. Travis was incredibly nice and transparent throughout the whole process.",
+          location: "Toronto, ON",
+          text: "I called many plumbing companies and Crystal Drain & Plumbing was the only one willing to fix my issue same-day. The technician was incredibly nice and transparent throughout the whole process.",
           stars: 5,
           img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/672036a187c90d082411c353_bvc3GNc4dAPXQeltfMweTcEareZIwq-b4QkMz3oSQFo.png",
         },

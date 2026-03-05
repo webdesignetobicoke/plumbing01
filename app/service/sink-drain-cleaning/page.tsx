@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sink Drain Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Slow sink drain? Aspen Mountain Plumbing clears kitchen and bathroom sink drains quickly across Wyoming. Same-day service available.",
+  title: "Sink Drain Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Slow sink drain? Crystal Drain & Plumbing clears kitchen and bathroom sink drains quickly across Wyoming. Same-day service available.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Sink Drain Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Slow sink drain? Aspen Mountain Plumbing clears kitchen and bathroom sink drains quickly across Wyoming. Same-day service available."
+      tagline="Slow sink drain? Crystal Drain & Plumbing clears kitchen and bathroom sink drains quickly across Wyoming. Same-day service available."
       sections={[
         {
           heading: "Common Causes of Sink Drain Clogs",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Same-Day Service",
-          paragraphs: ["A slow or blocked sink drain is a daily inconvenience. Aspen Mountain Plumbing prioritizes drain cleaning calls and offers same-day service across our Wyoming service area. Most sink drain clogs are resolved in under an hour."],
+          paragraphs: ["A slow or blocked sink drain is a daily inconvenience. Crystal Drain & Plumbing prioritizes drain cleaning calls and offers same-day service across our Wyoming service area. Most sink drain clogs are resolved in under an hour."],
         }
       ]}
       faqs={[

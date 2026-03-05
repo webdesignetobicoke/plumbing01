@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Outdoor Spigot Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Need a new outdoor water spigot installed? Aspen Mountain Plumbing installs frost-free hose bibs in the ideal locations for your yard and landscaping needs across Wyoming.",
+  title: "Outdoor Spigot Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Need a new outdoor water spigot installed? Crystal Drain & Plumbing installs frost-free hose bibs in the ideal locations for your yard and landscaping needs across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Outdoor Spigot Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Need a new outdoor water spigot installed? Aspen Mountain Plumbing installs frost-free hose bibs in the ideal locations for your yard and landscaping needs across Wyoming."
+      tagline="Need a new outdoor water spigot installed? Crystal Drain & Plumbing installs frost-free hose bibs in the ideal locations for your yard and landscaping needs across Wyoming."
       sections={[
         {
           heading: "Why Add an Outdoor Spigot?",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Code Requirements",
-          paragraphs: ["All outdoor hose bibs installed by Aspen Mountain Plumbing include an anti-siphon (vacuum breaker) device as required by the Wyoming Plumbing Code to prevent contaminated water from back-siphoning into your drinking water supply."],
+          paragraphs: ["All outdoor hose bibs installed by Crystal Drain & Plumbing include an anti-siphon (vacuum breaker) device as required by the Wyoming Plumbing Code to prevent contaminated water from back-siphoning into your drinking water supply."],
         }
       ]}
       faqs={[

@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom Plumber Services Wyoming | Aspen Mountain Plumbing",
-  description: "We provide quality bathroom plumbing services in Wyoming. Expert toilet repair, shower installation, sink repair and more from Aspen Mountain Plumbing.",
+  title: "Bathroom Plumber Services Wyoming | Crystal Drain & Plumbing",
+  description: "We provide quality bathroom plumbing services in Wyoming. Expert toilet repair, shower installation, sink repair and more from Crystal Drain & Plumbing.",
 };
 
 const services = [
@@ -31,9 +31,9 @@ export default function BathroomPlumberPage() {
       <Navbar />
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing</span>
+          <span className="eyebrow">Crystal Drain & Plumbing</span>
           <h1>Bathroom Plumber</h1>
-          <p>We provide quality bathroom plumbing services in Wyoming. Aspen Mountain Plumbing recognizes the importance of a fully functional bathroom for every homeowner.</p>
+          <p>We provide quality bathroom plumbing services in Wyoming. Crystal Drain & Plumbing recognizes the importance of a fully functional bathroom for every homeowner.</p>
         </div>
       </section>
       <section className="section">

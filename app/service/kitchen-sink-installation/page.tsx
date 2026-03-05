@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Sink Installation | Aspen Mountain Plumbing Wyoming",
-  description: "New kitchen sink? Aspen Mountain Plumbing installs all types of kitchen sinks — undermount, drop-in, farmhouse, and more — across Wyoming.",
+  title: "Kitchen Sink Installation | Crystal Drain & Plumbing Wyoming",
+  description: "New kitchen sink? Crystal Drain & Plumbing installs all types of kitchen sinks — undermount, drop-in, farmhouse, and more — across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Kitchen Sink Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="New kitchen sink? Aspen Mountain Plumbing installs all types of kitchen sinks — undermount, drop-in, farmhouse, and more — across Wyoming."
+      tagline="New kitchen sink? Crystal Drain & Plumbing installs all types of kitchen sinks — undermount, drop-in, farmhouse, and more — across Wyoming."
       sections={[
         {
           heading: "Types of Kitchen Sinks We Install",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Farmhouse Sink Considerations",
-          paragraphs: ["Farmhouse (apron-front) sinks require cabinet modification to accommodate the front apron. Aspen Mountain Plumbing works with your cabinet maker or can coordinate the cabinet modification ourselves. These sinks also require front-mount faucet drilling since they don't have the deck space of standard sinks."],
+          paragraphs: ["Farmhouse (apron-front) sinks require cabinet modification to accommodate the front apron. Crystal Drain & Plumbing works with your cabinet maker or can coordinate the cabinet modification ourselves. These sinks also require front-mount faucet drilling since they don't have the deck space of standard sinks."],
         }
       ]}
       faqs={[

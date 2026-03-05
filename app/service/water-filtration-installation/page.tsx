@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Filtration Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Clean water is a necessity, not a luxury. With Aspen Mountain Plumbing's water filtration services, households are guaranteed pure and contaminant-free water directly from their taps.",
+  title: "Water Filtration Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Clean water is a necessity, not a luxury. With Crystal Drain & Plumbing's water filtration services, households are guaranteed pure and contaminant-free water directly from their taps.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Water Filtration Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc60ad04e108d1244cdb90_p9FZR8IpmffzP67MZiW_Hv6A786x0MuCHDHMZEnr48Y.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Clean water is a necessity, not a luxury. With Aspen Mountain Plumbing's water filtration services, households are guaranteed pure and contaminant-free water directly from their taps."
+      tagline="Clean water is a necessity, not a luxury. With Crystal Drain & Plumbing's water filtration services, households are guaranteed pure and contaminant-free water directly from their taps."
       sections={[
         {
           heading: "Why Install a Water Filtration System?",
@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "How do I know if I need a water filtration system?", a: "If your water has an unusual taste, odor, or color, or if you have hard water causing scale buildup on fixtures, a filtration or softening system can help. We recommend having your water tested first — Aspen Mountain Plumbing can advise on the best solution based on your specific water quality." },
+        { q: "How do I know if I need a water filtration system?", a: "If your water has an unusual taste, odor, or color, or if you have hard water causing scale buildup on fixtures, a filtration or softening system can help. We recommend having your water tested first — Crystal Drain & Plumbing can advise on the best solution based on your specific water quality." },
         { q: "How often do water filters need to be replaced?", a: "Filter replacement frequency depends on the type of system and your water usage. Most whole-house filters need replacement every 3-6 months, while reverse osmosis membranes last 2-3 years. We'll provide a maintenance schedule specific to your system at time of installation." },
       ]}
     />

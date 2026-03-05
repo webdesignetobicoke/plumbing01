@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Outdoor Spigot Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Leaking outdoor faucet? Aspen Mountain Plumbing provides fast, affordable outdoor spigot repairs across Wyoming. We fix all types of hose bib issues.",
+  title: "Outdoor Spigot Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Leaking outdoor faucet? Crystal Drain & Plumbing provides fast, affordable outdoor spigot repairs across Wyoming. We fix all types of hose bib issues.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Outdoor Spigot Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc604a96a52fddf0c287b5_AEZdW6GAUL3xYlwcCq7SmLX_5_qheRYXpruXnwWSP5Q.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Leaking outdoor faucet? Aspen Mountain Plumbing provides fast, affordable outdoor spigot repairs across Wyoming. We fix all types of hose bib issues."
+      tagline="Leaking outdoor faucet? Crystal Drain & Plumbing provides fast, affordable outdoor spigot repairs across Wyoming. We fix all types of hose bib issues."
       sections={[
         {
           heading: "Common Outdoor Spigot Problems We Fix",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "When to Repair vs. Replace",
-          paragraphs: ["Minor repairs like replacing a washer or packing nut are inexpensive and worth doing. However, if your spigot is an older style without backflow prevention, has been damaged by freezing, or has significant corrosion, we typically recommend upgrading to a new frost-free model. Aspen Mountain Plumbing will give you an honest assessment."],
+          paragraphs: ["Minor repairs like replacing a washer or packing nut are inexpensive and worth doing. However, if your spigot is an older style without backflow prevention, has been damaged by freezing, or has significant corrosion, we typically recommend upgrading to a new frost-free model. Crystal Drain & Plumbing will give you an honest assessment."],
         }
       ]}
       faqs={[

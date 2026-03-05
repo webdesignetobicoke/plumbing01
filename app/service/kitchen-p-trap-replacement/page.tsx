@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen P-Trap Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Leaking or smelly kitchen drain? Aspen Mountain Plumbing provides fast kitchen P-trap replacement services across Wyoming.",
+  title: "Kitchen P-Trap Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Kitchen P-Trap Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="Leaking or smelly kitchen drain? Aspen Mountain Plumbing provides fast kitchen P-trap replacement services across Wyoming."
+      tagline="Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Wyoming."
       sections={[
         {
           heading: "What Does the Kitchen P-Trap Do?",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Quick, Affordable Fix",
-          paragraphs: ["Kitchen P-trap replacement is one of the most straightforward plumbing repairs. Aspen Mountain Plumbing can typically complete the replacement in under an hour. We use PVC or ABS P-trap assemblies that are durable and long-lasting, and we verify proper slope and connections to prevent future leaks."],
+          paragraphs: ["Kitchen P-trap replacement is one of the most straightforward plumbing repairs. Crystal Drain & Plumbing can typically complete the replacement in under an hour. We use PVC or ABS P-trap assemblies that are durable and long-lasting, and we verify proper slope and connections to prevent future leaks."],
         }
       ]}
       faqs={[

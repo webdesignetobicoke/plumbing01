@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "P-Trap Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Slow drain or sewer smell? Aspen Mountain Plumbing provides professional P-trap cleaning services for sinks, showers, and floor drains across Wyoming.",
+  title: "P-Trap Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Slow drain or sewer smell? Crystal Drain & Plumbing provides professional P-trap cleaning services for sinks, showers, and floor drains across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="P-Trap Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Slow drain or sewer smell? Aspen Mountain Plumbing provides professional P-trap cleaning services for sinks, showers, and floor drains across Wyoming."
+      tagline="Slow drain or sewer smell? Crystal Drain & Plumbing provides professional P-trap cleaning services for sinks, showers, and floor drains across Wyoming."
       sections={[
         {
           heading: "Why P-Traps Need Cleaning",

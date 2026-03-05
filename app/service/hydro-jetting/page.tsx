@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hydro Jetting | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing uses high-pressure hydro jetting to blast through the toughest drain and sewer clogs — grease, scale, roots, and more — across Wyoming.",
+  title: "Hydro Jetting | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing uses high-pressure hydro jetting to blast through the toughest drain and sewer clogs — grease, scale, roots, and more — across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Hydro Jetting"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Aspen Mountain Plumbing uses high-pressure hydro jetting to blast through the toughest drain and sewer clogs — grease, scale, roots, and more — across Wyoming."
+      tagline="Crystal Drain & Plumbing uses high-pressure hydro jetting to blast through the toughest drain and sewer clogs — grease, scale, roots, and more — across Wyoming."
       sections={[
         {
           heading: "What Is Hydro Jetting?",

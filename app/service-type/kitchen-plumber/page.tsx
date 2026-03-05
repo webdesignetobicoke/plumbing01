@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Plumber Services Wyoming | Aspen Mountain Plumbing",
-  description: "Need a licensed plumber to add value to your kitchen? Aspen Mountain Plumbing offers complete kitchen plumbing solutions across Wyoming.",
+  title: "Kitchen Plumber Services Wyoming | Crystal Drain & Plumbing",
+  description: "Need a licensed plumber to add value to your kitchen? Crystal Drain & Plumbing offers complete kitchen plumbing solutions across Wyoming.",
 };
 
 const services = [
@@ -28,7 +28,7 @@ export default function KitchenPlumberPage() {
       <Navbar />
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing</span>
+          <span className="eyebrow">Crystal Drain & Plumbing</span>
           <h1>Kitchen Plumber</h1>
           <p>Need a licensed plumber to add value to your kitchen? The kitchen, the heart of every home, deserves an impeccable plumbing system. From fixing leaky faucets to installing state-of-the-art fixtures, our expert team ensures your kitchen plumbing runs flawlessly.</p>
         </div>

@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sewer Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Professional sewer cleaning services from Aspen Mountain Plumbing. We use advanced hydro jetting and electric snaking equipment to clear blockages and restore full flow.",
+  title: "Sewer Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Professional sewer cleaning services from Crystal Drain & Plumbing. We use advanced hydro jetting and electric snaking equipment to clear blockages and restore full flow.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Sewer Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Professional sewer cleaning services from Aspen Mountain Plumbing. We use advanced hydro jetting and electric snaking equipment to clear blockages and restore full flow."
+      tagline="Professional sewer cleaning services from Crystal Drain & Plumbing. We use advanced hydro jetting and electric snaking equipment to clear blockages and restore full flow."
       sections={[
         {
           heading: "Signs Your Sewer Line Needs Cleaning",

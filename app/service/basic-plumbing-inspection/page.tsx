@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Basic Plumbing Inspection | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing's basic plumbing inspection helps Wyoming homeowners identify potential problems before they become costly emergencies. Included free with Gold Leaf Club membership.",
+  title: "Basic Plumbing Inspection | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing's basic plumbing inspection helps Wyoming homeowners identify potential problems before they become costly emergencies. Included free with Gold Leaf Club membership.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Basic Plumbing Inspection"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5fc55d1f6ff2fb2d151a_zt4RBYV2V3aR0Mnh6IYnGEQYkdg7YP3mH8kP4_CCSc0.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Aspen Mountain Plumbing's basic plumbing inspection helps Wyoming homeowners identify potential problems before they become costly emergencies. Included free with Gold Leaf Club membership."
+      tagline="Crystal Drain & Plumbing's basic plumbing inspection helps Wyoming homeowners identify potential problems before they become costly emergencies. Included free with Gold Leaf Club membership."
       sections={[
         {
           heading: "What's Included in a Basic Plumbing Inspection",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Why Annual Inspections Matter",
-          paragraphs: ["Wyoming's hard water, freeze-thaw cycles, and extreme temperature swings are tough on plumbing systems. An annual inspection by Aspen Mountain Plumbing catches minor issues — a corroding supply line, a slow drain, a weakening washing machine hose — before they turn into flooding emergencies.", "Gold Leaf Club members receive a yearly plumbing inspection as part of their $36.99/month membership, along with 15% off all services and priority scheduling."],
+          paragraphs: ["Wyoming's hard water, freeze-thaw cycles, and extreme temperature swings are tough on plumbing systems. An annual inspection by Crystal Drain & Plumbing catches minor issues — a corroding supply line, a slow drain, a weakening washing machine hose — before they turn into flooding emergencies.", "Gold Leaf Club members receive a yearly plumbing inspection as part of their $36.99/month membership, along with 15% off all services and priority scheduling."],
         },
         {
           heading: "Home Buyers and Sellers",

@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Toilet Drain Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Clogged toilet that won't clear with a plunger? Aspen Mountain Plumbing clears toilet drain blockages quickly across Wyoming.",
+  title: "Toilet Drain Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Clogged toilet that won't clear with a plunger? Crystal Drain & Plumbing clears toilet drain blockages quickly across Wyoming.",
 };
 
 export default function Page() {
@@ -12,11 +12,11 @@ export default function Page() {
       title="Toilet Drain Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Clogged toilet that won't clear with a plunger? Aspen Mountain Plumbing clears toilet drain blockages quickly across Wyoming."
+      tagline="Clogged toilet that won't clear with a plunger? Crystal Drain & Plumbing clears toilet drain blockages quickly across Wyoming."
       sections={[
         {
           heading: "When to Call a Plumber for a Clogged Toilet",
-          paragraphs: ["If your toilet is overflowing, has been plunged multiple times without success, or if multiple drains in your home are slow simultaneously (indicating a main line blockage), it's time to call Aspen Mountain Plumbing rather than attempting further DIY solutions."],
+          paragraphs: ["If your toilet is overflowing, has been plunged multiple times without success, or if multiple drains in your home are slow simultaneously (indicating a main line blockage), it's time to call Crystal Drain & Plumbing rather than attempting further DIY solutions."],
         },
         {
           heading: "Tools We Use",

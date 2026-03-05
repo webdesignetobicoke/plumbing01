@@ -18,8 +18,8 @@ export default function VideosPage() {
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Video Vault</h1>
           <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Watch our latest plumbing tips, service walkthroughs, and company updates from Wyoming's Gold Leaf plumbing experts.</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="tel:+18332697794" className="btn btn-gold">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-outline-white">Schedule Service</a>
+            <a href="tel:+18332697794" className="btn btn-gold">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-outline-white">Schedule Service</a>
           </div>
         </div>
       </section>

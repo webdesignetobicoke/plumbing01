@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Shower Fixture Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing installs shower valves, showerheads, body sprays, and complete shower systems across Wyoming.",
+  title: "Shower Fixture Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing installs shower valves, showerheads, body sprays, and complete shower systems across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Shower Fixture Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6044dd3e3e68f4250c67_b4IKK17jSs5yOiVuLUERFcJ74cmy3sG73GaB7x_gvRI.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Aspen Mountain Plumbing installs shower valves, showerheads, body sprays, and complete shower systems across Wyoming."
+      tagline="Crystal Drain & Plumbing installs shower valves, showerheads, body sprays, and complete shower systems across Wyoming."
       sections={[
         {
           heading: "Shower Fixtures We Install",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Code-Compliant Installation",
-          paragraphs: ["All showers in Wyoming require a pressure-balancing or thermostatic valve to prevent scalding. Aspen Mountain Plumbing installs only code-compliant valves and ensures all shower work meets Wyoming plumbing code requirements. For new shower installations, we handle the rough-in valve installation and trim installation in two separate phases around your tile work."],
+          paragraphs: ["All showers in Wyoming require a pressure-balancing or thermostatic valve to prevent scalding. Crystal Drain & Plumbing installs only code-compliant valves and ensures all shower work meets Wyoming plumbing code requirements. For new shower installations, we handle the rough-in valve installation and trim installation in two separate phases around your tile work."],
         },
         {
           heading: "Brands We Install",

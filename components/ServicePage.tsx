@@ -62,7 +62,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
             </div>
             <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "2rem", fontSize: "1rem", lineHeight: 1.7 }}>{tagline}</p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
-              <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
+              <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
               <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
             </div>
           </div>

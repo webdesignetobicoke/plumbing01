@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Shower Drain Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Slow shower drain? Aspen Mountain Plumbing clears shower drains quickly and thoroughly across Wyoming using professional drain cleaning equipment.",
+  title: "Shower Drain Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Slow shower drain? Crystal Drain & Plumbing clears shower drains quickly and thoroughly across Wyoming using professional drain cleaning equipment.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Shower Drain Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Slow shower drain? Aspen Mountain Plumbing clears shower drains quickly and thoroughly across Wyoming using professional drain cleaning equipment."
+      tagline="Slow shower drain? Crystal Drain & Plumbing clears shower drains quickly and thoroughly across Wyoming using professional drain cleaning equipment."
       sections={[
         {
           heading: "Why Shower Drains Get Clogged",
@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "Why does my shower drain gurgle?", a: "Gurgling from a shower drain typically indicates a partial blockage, a dried-out P-trap (in an infrequently used shower), or a venting problem. Aspen Mountain Plumbing can diagnose whether it's a blockage or a vent issue." },
+        { q: "Why does my shower drain gurgle?", a: "Gurgling from a shower drain typically indicates a partial blockage, a dried-out P-trap (in an infrequently used shower), or a venting problem. Crystal Drain & Plumbing can diagnose whether it's a blockage or a vent issue." },
       ]}
     />
   );

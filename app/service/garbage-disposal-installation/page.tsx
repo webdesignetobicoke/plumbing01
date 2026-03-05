@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Garbage Disposal Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Keep your kitchen clean and odor-free. Aspen Mountain Plumbing installs garbage disposals of all brands and sizes across Wyoming.",
+  title: "Garbage Disposal Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Keep your kitchen clean and odor-free. Crystal Drain & Plumbing installs garbage disposals of all brands and sizes across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Garbage Disposal Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="Keep your kitchen clean and odor-free. Aspen Mountain Plumbing installs garbage disposals of all brands and sizes across Wyoming."
+      tagline="Keep your kitchen clean and odor-free. Crystal Drain & Plumbing installs garbage disposals of all brands and sizes across Wyoming."
       sections={[
         {
           heading: "When to Install a New Garbage Disposal",
@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "Do I need an electrician to install a garbage disposal?", a: "If you're replacing an existing disposal that already has an electrical connection, no electrician is required — Aspen Mountain Plumbing handles the complete installation. If installing a disposal for the first time and no electrical circuit is present, we'll coordinate with an electrician for the circuit installation." },
+        { q: "Do I need an electrician to install a garbage disposal?", a: "If you're replacing an existing disposal that already has an electrical connection, no electrician is required — Crystal Drain & Plumbing handles the complete installation. If installing a disposal for the first time and no electrical circuit is present, we'll coordinate with an electrician for the circuit installation." },
       ]}
     />
   );

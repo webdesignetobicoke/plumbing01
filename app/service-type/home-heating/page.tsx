@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Home Heating Services Wyoming | Aspen Mountain Plumbing",
-  description: "Aspen Mountain Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. *Not available in Albany or Laramie County.",
+  title: "Home Heating Services Wyoming | Crystal Drain & Plumbing",
+  description: "Crystal Drain & Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. *Not available in Albany or Laramie County.",
 };
 
 const services = [
@@ -27,12 +27,12 @@ export default function HomeHeatingPage() {
       <Navbar />
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing — HVAC</span>
+          <span className="eyebrow">Crystal Drain & Plumbing — HVAC</span>
           <h1>Home Heating</h1>
-          <p>Aspen Mountain Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
+          <p>Crystal Drain & Plumbing offers reliable and efficient home heating services to ensure your home-comfort throughout the winter. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
           <div className="page-hero-btns">
-            <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+            <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>

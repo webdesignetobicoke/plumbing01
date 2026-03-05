@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Leak Detection | Aspen Mountain Plumbing Wyoming",
-  description: "Our state-of-the-art leak detection equipment allows Aspen Mountain Plumbing to find hidden leaks quickly and accurately — protecting your home from water damage.",
+  title: "Water Leak Detection | Crystal Drain & Plumbing Wyoming",
+  description: "Our state-of-the-art leak detection equipment allows Crystal Drain & Plumbing to find hidden leaks quickly and accurately — protecting your home from water damage.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Water Leak Detection"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Our state-of-the-art leak detection equipment allows Aspen Mountain Plumbing to find hidden leaks quickly and accurately — protecting your home from water damage."
+      tagline="Our state-of-the-art leak detection equipment allows Crystal Drain & Plumbing to find hidden leaks quickly and accurately — protecting your home from water damage."
       sections={[
         {
           heading: "Signs of a Hidden Water Leak",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Our Leak Detection Technology",
-          paragraphs: ["Aspen Mountain Plumbing uses advanced, non-invasive leak detection technology to locate leaks without unnecessary destruction to your property. Our electronic leak detection equipment can pinpoint the precise location of a leak behind walls, under slabs, and underground.", "We also use drain inspection cameras that can inspect up to 200 feet of your drain line, providing a clear view of the inside of your pipes to accurately locate and diagnose issues."],
+          paragraphs: ["Crystal Drain & Plumbing uses advanced, non-invasive leak detection technology to locate leaks without unnecessary destruction to your property. Our electronic leak detection equipment can pinpoint the precise location of a leak behind walls, under slabs, and underground.", "We also use drain inspection cameras that can inspect up to 200 feet of your drain line, providing a clear view of the inside of your pipes to accurately locate and diagnose issues."],
         },
         {
           heading: "Why Early Detection Matters",
@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "How do you detect a leak without tearing up my walls?", a: "We use electronic leak detection equipment that can identify the sound and location of water movement through walls, floors, and slabs without requiring destructive investigation. This technology allows us to pinpoint leaks accurately and minimize disruption to your home." },
-        { q: "How much does leak detection cost?", a: "The cost of leak detection varies depending on the complexity and location of the leak. We offer transparent, upfront pricing before beginning any work. Contact us at (833) 269-7794 for a quote." },
+        { q: "How much does leak detection cost?", a: "The cost of leak detection varies depending on the complexity and location of the leak. We offer transparent, upfront pricing before beginning any work. Contact us at (647) 686-4566 for a quote." },
       ]}
     />
   );

@@ -6,8 +6,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Air Conditioning Services Wyoming | Aspen Mountain Plumbing",
-  description: "Aspen Mountain Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. Serving Wyoming homeowners.",
+  title: "Air Conditioning Services Wyoming | Crystal Drain & Plumbing",
+  description: "Crystal Drain & Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. Serving Wyoming homeowners.",
 };
 
 const services = [
@@ -26,12 +26,12 @@ export default function AirConditioningPage() {
       <Navbar />
       <section className="page-hero">
         <div className="page-hero-inner">
-          <span className="eyebrow">Aspen Mountain Plumbing — HVAC</span>
+          <span className="eyebrow">Crystal Drain & Plumbing — HVAC</span>
           <h1>Air Conditioning</h1>
-          <p>Aspen Mountain Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
+          <p>Crystal Drain & Plumbing provides reliable and efficient air conditioning services to maximize comfort throughout the summer. <strong>*HVAC services not available in Albany County &amp; Laramie County</strong></p>
           <div className="page-hero-btns">
-            <a href="tel:+18332697794" className="btn btn-outline-white">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-gold">Schedule Service</a>
+            <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-gold">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function AirConditioningPage() {
               <span className="eyebrow">Stay Cool</span>
               <h2>Expert Air Conditioning Services Across Wyoming</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "1rem" }}>
-                Whether you need a new AC installation, emergency repair, or routine maintenance to keep your system running at peak efficiency, Aspen Mountain Plumbing is your trusted partner for all things cooling.
+                Whether you need a new AC installation, emergency repair, or routine maintenance to keep your system running at peak efficiency, Crystal Drain & Plumbing is your trusted partner for all things cooling.
               </p>
               <p style={{ color: "var(--text-mid)" }}>
                 Our certified HVAC technicians handle all makes and models of air conditioning equipment, from traditional central AC units to modern ductless mini-split systems.

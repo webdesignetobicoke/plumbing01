@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Water Heater Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Since 2013, Aspen Mountain Plumbing has earned the reputation of being the best choice for water heater replacement services in Rock Springs, WY and across Wyoming.",
+  title: "Water Heater Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Since 2013, Crystal Drain & Plumbing has earned the reputation of being the best choice for water heater replacement services in Rock Springs, WY and across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Water Heater Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc60b8a3f368537fbf6344_nvN2b-7n65wA2Y5Jy-VRaC3A7_J3khaONo9OdaQ2Tb8.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Since 2013, Aspen Mountain Plumbing has earned the reputation of being the best choice for water heater replacement services in Rock Springs, WY and across Wyoming."
+      tagline="Since 2013, Crystal Drain & Plumbing has earned the reputation of being the best choice for water heater replacement services in Rock Springs, WY and across Wyoming."
       sections={[
         {
           heading: "When Should You Replace Your Water Heater?",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Our Water Heater Replacement Process",
-          paragraphs: ["At Aspen Mountain Plumbing, we take customer service very seriously, and we strive to exceed all of our customers' expectations. When you hire Aspen Mountain Plumbing to replace your water heater, you can count on exemplary service from the initial phone call to your stamp of approval once the installation is complete.", "Our team of highly qualified technicians has been trained to diagnose water heater problems and quickly determine whether or not your hot water heater needs to be replaced or simply repaired. From traditional tanked water heaters to energy-efficient tankless water heaters, Aspen Mountain Plumbing makes sure your water heater replacement meets all of your needs."],
+          paragraphs: ["At Crystal Drain & Plumbing, we take customer service very seriously, and we strive to exceed all of our customers' expectations. When you hire Crystal Drain & Plumbing to replace your water heater, you can count on exemplary service from the initial phone call to your stamp of approval once the installation is complete.", "Our team of highly qualified technicians has been trained to diagnose water heater problems and quickly determine whether or not your hot water heater needs to be replaced or simply repaired. From traditional tanked water heaters to energy-efficient tankless water heaters, Crystal Drain & Plumbing makes sure your water heater replacement meets all of your needs."],
         },
         {
           heading: "Brands We Service",

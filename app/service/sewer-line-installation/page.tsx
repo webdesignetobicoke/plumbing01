@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sewer Line Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing installs new sewer lines for new construction, home additions, and full sewer system replacements across Wyoming.",
+  title: "Sewer Line Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing installs new sewer lines for new construction, home additions, and full sewer system replacements across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Sewer Line Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Aspen Mountain Plumbing installs new sewer lines for new construction, home additions, and full sewer system replacements across Wyoming."
+      tagline="Crystal Drain & Plumbing installs new sewer lines for new construction, home additions, and full sewer system replacements across Wyoming."
       sections={[
         {
           heading: "When Is New Sewer Line Installation Required?",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "From Permit to Final Inspection",
-          paragraphs: ["Aspen Mountain Plumbing manages the entire sewer line installation process from permit application through final municipal inspection. Our licensed plumbers ensure every installation meets Wyoming's plumbing codes and is built to last for decades."],
+          paragraphs: ["Crystal Drain & Plumbing manages the entire sewer line installation process from permit application through final municipal inspection. Our licensed plumbers ensure every installation meets Wyoming's plumbing codes and is built to last for decades."],
         }
       ]}
       faqs={[

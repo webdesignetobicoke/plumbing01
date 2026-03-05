@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Leak Detection Service | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing uses advanced electronic leak detection equipment to locate hidden leaks behind walls, under slabs, and underground — without unnecessary destruction.",
+  title: "Leak Detection Service | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing uses advanced electronic leak detection equipment to locate hidden leaks behind walls, under slabs, and underground — without unnecessary destruction.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Leak Detection Service"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6044dd3e3e68f4250c67_b4IKK17jSs5yOiVuLUERFcJ74cmy3sG73GaB7x_gvRI.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Aspen Mountain Plumbing uses advanced electronic leak detection equipment to locate hidden leaks behind walls, under slabs, and underground — without unnecessary destruction."
+      tagline="Crystal Drain & Plumbing uses advanced electronic leak detection equipment to locate hidden leaks behind walls, under slabs, and underground — without unnecessary destruction."
       sections={[
         {
           heading: "Types of Leaks We Detect",

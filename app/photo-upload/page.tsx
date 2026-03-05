@@ -25,7 +25,7 @@ export default function PhotoUploadPage() {
           <p style={{ color: "var(--text-mid)", lineHeight: 1.8, marginBottom: "1.5rem" }}>Photos help our technicians diagnose your issue faster and arrive with the right parts and equipment — saving you time and money. Please share a clear photo of the problem area along with your name and contact information.</p>
           <div style={{ background: "var(--cream)", padding: "2rem", marginBottom: "1.5rem" }}>
             <p style={{ color: "var(--forest)", fontWeight: 700, marginBottom: "0.5rem" }}>To upload your photo, contact us at:</p>
-            <a href="tel:+18332697794" style={{ color: "var(--gold)", fontWeight: 900, fontSize: "1.25rem", display: "block", marginBottom: "0.5rem" }}>(833) 269-7794</a>
+            <a href="tel:+18332697794" style={{ color: "var(--gold)", fontWeight: 900, fontSize: "1.25rem", display: "block", marginBottom: "0.5rem" }}>(647) 686-4566</a>
             <p style={{ color: "var(--text-mid)", fontSize: "0.875rem" }}>or use our online contact form</p>
           </div>
           <a href="/contact-us" className="btn btn-gold">Contact Us</a>

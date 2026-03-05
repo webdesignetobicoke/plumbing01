@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Sink Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Leaking kitchen sink? Aspen Mountain Plumbing provides fast kitchen sink repair services across Wyoming. We fix drain leaks, supply line issues, and more.",
+  title: "Kitchen Sink Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Leaking kitchen sink? Crystal Drain & Plumbing provides fast kitchen sink repair services across Wyoming. We fix drain leaks, supply line issues, and more.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Kitchen Sink Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="Leaking kitchen sink? Aspen Mountain Plumbing provides fast kitchen sink repair services across Wyoming. We fix drain leaks, supply line issues, and more."
+      tagline="Leaking kitchen sink? Crystal Drain & Plumbing provides fast kitchen sink repair services across Wyoming. We fix drain leaks, supply line issues, and more."
       sections={[
         {
           heading: "Common Kitchen Sink Problems We Fix",
@@ -28,7 +28,7 @@ export default function Page() {
         }
       ]}
       faqs={[
-        { q: "Why is there water under my kitchen sink?", a: "The most common causes are a leaking P-trap connection, a failed basket strainer seal, a leaking supply line or shut-off valve, or a garbage disposal leak. Aspen Mountain Plumbing will identify the exact source and make the repair." },
+        { q: "Why is there water under my kitchen sink?", a: "The most common causes are a leaking P-trap connection, a failed basket strainer seal, a leaking supply line or shut-off valve, or a garbage disposal leak. Crystal Drain & Plumbing will identify the exact source and make the repair." },
       ]}
     />
   );

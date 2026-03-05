@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Furnace Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Furnace not heating? Aspen Mountain Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models.",
+  title: "Furnace Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Furnace not heating? Crystal Drain & Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Furnace Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601b8280398b5c21ca58_LikN3wctQ46akbJ511RBPSLeH2_KshqCDgI3FK_fFqM.jpeg"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Furnace not heating? Aspen Mountain Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models."
+      tagline="Furnace not heating? Crystal Drain & Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models."
       sections={[
         {
           heading: "Signs Your Furnace Needs Repair",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Safety First",
-          paragraphs: ["A cracked heat exchanger can allow carbon monoxide — an odorless, colorless gas — to enter your home's air supply. Aspen Mountain Plumbing includes a heat exchanger inspection on every furnace service call. If we find a crack, we'll advise you immediately. *HVAC services not available in Albany County & Laramie County."],
+          paragraphs: ["A cracked heat exchanger can allow carbon monoxide — an odorless, colorless gas — to enter your home's air supply. Crystal Drain & Plumbing includes a heat exchanger inspection on every furnace service call. If we find a crack, we'll advise you immediately. *HVAC services not available in Albany County & Laramie County."],
         }
       ]}
       faqs={[

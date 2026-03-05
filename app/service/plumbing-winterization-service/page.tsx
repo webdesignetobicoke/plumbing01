@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Plumbing Winterization Service | Aspen Mountain Plumbing Wyoming",
-  description: "Protect your home from frozen pipes this winter. Aspen Mountain Plumbing offers comprehensive plumbing winterization services for Wyoming homes and vacation properties.",
+  title: "Plumbing Winterization Service | Crystal Drain & Plumbing Wyoming",
+  description: "Protect your home from frozen pipes this winter. Crystal Drain & Plumbing offers comprehensive plumbing winterization services for Wyoming homes and vacation properties.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Plumbing Winterization Service"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Protect your home from frozen pipes this winter. Aspen Mountain Plumbing offers comprehensive plumbing winterization services for Wyoming homes and vacation properties."
+      tagline="Protect your home from frozen pipes this winter. Crystal Drain & Plumbing offers comprehensive plumbing winterization services for Wyoming homes and vacation properties."
       sections={[
         {
           heading: "What Is Plumbing Winterization?",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Seasonal Properties and Vacation Homes",
-          paragraphs: ["Aspen Mountain Plumbing specializes in winterizing vacation homes and seasonal properties across Wyoming. We provide a comprehensive checklist of all work completed so you can leave for the season with complete confidence your home is protected."],
+          paragraphs: ["Crystal Drain & Plumbing specializes in winterizing vacation homes and seasonal properties across Wyoming. We provide a comprehensive checklist of all work completed so you can leave for the season with complete confidence your home is protected."],
         }
       ]}
       faqs={[

@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Commercial Clogged Drain Services | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing provides professional commercial drain cleaning services across Wyoming for restaurants, office buildings, retail spaces, and other commercial properties.",
+  title: "Commercial Clogged Drain Services | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing provides professional commercial drain cleaning services across Wyoming for restaurants, office buildings, retail spaces, and other commercial properties.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Commercial Clogged Drain Services"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Clogged Drains", href: "/service-type/clogged-drains" }}
-      tagline="Aspen Mountain Plumbing provides professional commercial drain cleaning services across Wyoming for restaurants, office buildings, retail spaces, and other commercial properties."
+      tagline="Crystal Drain & Plumbing provides professional commercial drain cleaning services across Wyoming for restaurants, office buildings, retail spaces, and other commercial properties."
       sections={[
         {
           heading: "Commercial Drain Problems We Solve",
@@ -20,11 +20,11 @@ export default function Page() {
         },
         {
           heading: "Commercial-Grade Equipment",
-          paragraphs: ["Commercial drain systems often require more powerful equipment than residential snakes can provide. Aspen Mountain Plumbing uses commercial-grade hydro jetting systems capable of 3,500+ PSI water pressure to blast through grease accumulations, root intrusions, and heavy scale buildups common in commercial drain systems."],
+          paragraphs: ["Commercial drain systems often require more powerful equipment than residential snakes can provide. Crystal Drain & Plumbing uses commercial-grade hydro jetting systems capable of 3,500+ PSI water pressure to blast through grease accumulations, root intrusions, and heavy scale buildups common in commercial drain systems."],
         },
         {
           heading: "Minimize Downtime for Your Business",
-          paragraphs: ["We understand that drain problems in a commercial setting can halt operations and cost your business money. Aspen Mountain Plumbing responds quickly to commercial drain calls and works efficiently to restore your drains to full function with minimal disruption to your business operations."],
+          paragraphs: ["We understand that drain problems in a commercial setting can halt operations and cost your business money. Crystal Drain & Plumbing responds quickly to commercial drain calls and works efficiently to restore your drains to full function with minimal disruption to your business operations."],
         }
       ]}
       faqs={[

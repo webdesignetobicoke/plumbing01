@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom Sink Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Leaking bathroom sink? Aspen Mountain Plumbing provides fast, affordable bathroom sink repair services across Wyoming for all types of sinks and faucets.",
+  title: "Bathroom Sink Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Leaking bathroom sink? Crystal Drain & Plumbing provides fast, affordable bathroom sink repair services across Wyoming for all types of sinks and faucets.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Bathroom Sink Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5fe57e63e518b54cd005_6-oJMeOF2fIjrFT24x6S6xkhjQZqca-KSmL3Prbc-5w.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Leaking bathroom sink? Aspen Mountain Plumbing provides fast, affordable bathroom sink repair services across Wyoming for all types of sinks and faucets."
+      tagline="Leaking bathroom sink? Crystal Drain & Plumbing provides fast, affordable bathroom sink repair services across Wyoming for all types of sinks and faucets."
       sections={[
         {
           heading: "Common Bathroom Sink Problems We Fix",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "When Repair Turns Into Replacement",
-          paragraphs: ["If your sink basin is cracked, severely stained, or structurally compromised, replacement may be more cost-effective than repair. Aspen Mountain Plumbing gives you an honest assessment and will recommend the option that makes the most sense for your budget."],
+          paragraphs: ["If your sink basin is cracked, severely stained, or structurally compromised, replacement may be more cost-effective than repair. Crystal Drain & Plumbing gives you an honest assessment and will recommend the option that makes the most sense for your budget."],
         }
       ]}
       faqs={[

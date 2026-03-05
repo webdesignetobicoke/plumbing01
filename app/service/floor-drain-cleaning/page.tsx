@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Floor Drain Cleaning | Aspen Mountain Plumbing Wyoming",
-  description: "Slow or blocked floor drain? Aspen Mountain Plumbing clears floor drains in basements, utility rooms, garages, and commercial spaces quickly and thoroughly across Wyoming.",
+  title: "Floor Drain Cleaning | Crystal Drain & Plumbing Wyoming",
+  description: "Slow or blocked floor drain? Crystal Drain & Plumbing clears floor drains in basements, utility rooms, garages, and commercial spaces quickly and thoroughly across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Floor Drain Cleaning"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc6005f413258b329ae7d7_k86O_G7TNFDdC_ma5WVjNVqlfiSIZD4rqlVM.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Slow or blocked floor drain? Aspen Mountain Plumbing clears floor drains in basements, utility rooms, garages, and commercial spaces quickly and thoroughly across Wyoming."
+      tagline="Slow or blocked floor drain? Crystal Drain & Plumbing clears floor drains in basements, utility rooms, garages, and commercial spaces quickly and thoroughly across Wyoming."
       sections={[
         {
           heading: "Common Floor Drain Problems",
@@ -24,7 +24,7 @@ export default function Page() {
         },
         {
           heading: "Prevent Sewer Gas with a Trap Primer",
-          paragraphs: ["Floor drain P-traps can dry out in infrequently used drains, allowing sewer gas to enter your home. Aspen Mountain Plumbing can install an automatic trap primer that periodically adds water to your floor drain P-trap, maintaining the seal and preventing sewer odors."],
+          paragraphs: ["Floor drain P-traps can dry out in infrequently used drains, allowing sewer gas to enter your home. Crystal Drain & Plumbing can install an automatic trap primer that periodically adds water to your floor drain P-trap, maintaining the seal and preventing sewer odors."],
         }
       ]}
       faqs={[

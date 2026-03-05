@@ -17,8 +17,8 @@ export default function FinancingPage() {
           <p style={{ color: "var(--gold)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Financing</h1>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="tel:+18332697794" className="btn btn-gold">(833) 269-7794</a>
-            <a href="https://booking.aspenmtnplumbing.com" className="btn btn-outline-white">Schedule Service</a>
+            <a href="tel:+18332697794" className="btn btn-gold">(647) 686-4566</a>
+            <a href="https://crystaldrain.ca" className="btn btn-outline-white">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -46,8 +46,8 @@ export default function FinancingPage() {
             <h3 style={{ color: "var(--gold)", marginBottom: "0.75rem" }}>Ready to Get Started?</h3>
             <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>Contact Aspen Mountain Plumbing today to discuss financing options for your plumbing or HVAC project.</p>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <a href="tel:+18332697794" className="btn btn-gold">(833) 269-7794</a>
-              <a href="https://booking.aspenmtnplumbing.com" className="btn btn-outline-white">Schedule Service</a>
+              <a href="tel:+18332697794" className="btn btn-gold">(647) 686-4566</a>
+              <a href="https://crystaldrain.ca" className="btn btn-outline-white">Schedule Service</a>
             </div>
           </div>
         </div>

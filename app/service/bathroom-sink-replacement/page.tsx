@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom Sink Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Ready for a new bathroom sink? Aspen Mountain Plumbing replaces bathroom sinks of all styles and sizes across Wyoming with professional, leak-free installation.",
+  title: "Bathroom Sink Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Ready for a new bathroom sink? Crystal Drain & Plumbing replaces bathroom sinks of all styles and sizes across Wyoming with professional, leak-free installation.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Bathroom Sink Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5fe57e63e518b54cd005_6-oJMeOF2fIjrFT24x6S6xkhjQZqca-KSmL3Prbc-5w.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Ready for a new bathroom sink? Aspen Mountain Plumbing replaces bathroom sinks of all styles and sizes across Wyoming with professional, leak-free installation."
+      tagline="Ready for a new bathroom sink? Crystal Drain & Plumbing replaces bathroom sinks of all styles and sizes across Wyoming with professional, leak-free installation."
       sections={[
         {
           heading: "When to Replace Your Bathroom Sink",

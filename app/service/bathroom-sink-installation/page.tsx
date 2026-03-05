@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Bathroom Sink Installation | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing installs all types of bathroom sinks — undermount, drop-in, vessel, and pedestal — with professional plumbing connections across Wyoming.",
+  title: "Bathroom Sink Installation | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing installs all types of bathroom sinks — undermount, drop-in, vessel, and pedestal — with professional plumbing connections across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Bathroom Sink Installation"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5fe57e63e518b54cd005_6-oJMeOF2fIjrFT24x6S6xkhjQZqca-KSmL3Prbc-5w.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
-      tagline="Aspen Mountain Plumbing installs all types of bathroom sinks — undermount, drop-in, vessel, and pedestal — with professional plumbing connections across Wyoming."
+      tagline="Crystal Drain & Plumbing installs all types of bathroom sinks — undermount, drop-in, vessel, and pedestal — with professional plumbing connections across Wyoming."
       sections={[
         {
           heading: "Types of Bathroom Sinks We Install",
@@ -20,7 +20,7 @@ export default function Page() {
         },
         {
           heading: "Professional Installation Matters",
-          paragraphs: ["Proper sink installation requires correctly sized drain and supply connections, a leak-free P-trap assembly, and secure mounting to prevent movement. Aspen Mountain Plumbing ensures every bathroom sink installation is watertight, level, and correctly vented."],
+          paragraphs: ["Proper sink installation requires correctly sized drain and supply connections, a leak-free P-trap assembly, and secure mounting to prevent movement. Crystal Drain & Plumbing ensures every bathroom sink installation is watertight, level, and correctly vented."],
         },
         {
           heading: "Supply Your Sink or Let Us Help",

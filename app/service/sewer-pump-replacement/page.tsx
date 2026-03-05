@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sewer Pump Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Aspen Mountain Plumbing provides professional sewer pump replacement services to keep your home's waste removal system running reliably across Wyoming.",
+  title: "Sewer Pump Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Crystal Drain & Plumbing provides professional sewer pump replacement services to keep your home's waste removal system running reliably across Wyoming.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Sewer Pump Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Aspen Mountain Plumbing provides professional sewer pump replacement services to keep your home's waste removal system running reliably across Wyoming."
+      tagline="Crystal Drain & Plumbing provides professional sewer pump replacement services to keep your home's waste removal system running reliably across Wyoming."
       sections={[
         {
           heading: "Signs Your Sewer Pump Needs Replacement",
@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "How long does a sewer pump last?", a: "Most residential sewage ejector pumps last 7-10 years with proper maintenance. Grinder pumps can last 10-15 years. If your pump is approaching this age range or experiencing issues, replacement is often more cost-effective than continued repairs." },
-        { q: "Is sewage pump replacement an emergency service?", a: "Yes — a failed sewer pump can quickly lead to sewage backup and serious health hazards. Aspen Mountain Plumbing treats sewer pump failures as urgent service calls. Contact us immediately at (833) 269-7794." },
+        { q: "Is sewage pump replacement an emergency service?", a: "Yes — a failed sewer pump can quickly lead to sewage backup and serious health hazards. Crystal Drain & Plumbing treats sewer pump failures as urgent service calls. Contact us immediately at (647) 686-4566." },
       ]}
     />
   );

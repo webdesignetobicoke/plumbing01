@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Combi Boiler Repair | Aspen Mountain Plumbing Wyoming",
-  description: "Combi boiler not working? Aspen Mountain Plumbing repairs all makes and models of combination boilers across Wyoming. Fast, reliable service from certified technicians.",
+  title: "Combi Boiler Repair | Crystal Drain & Plumbing Wyoming",
+  description: "Combi boiler not working? Crystal Drain & Plumbing repairs all makes and models of combination boilers across Wyoming. Fast, reliable service from certified technicians.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Combi Boiler Repair"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601eb032af360f102653_IrOLlxn1lLZxyS1Av8BNOvIP_Z4bO3OiAmHI2n06NIA.jpeg"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Combi boiler not working? Aspen Mountain Plumbing repairs all makes and models of combination boilers across Wyoming. Fast, reliable service from certified technicians."
+      tagline="Combi boiler not working? Crystal Drain & Plumbing repairs all makes and models of combination boilers across Wyoming. Fast, reliable service from certified technicians."
       sections={[
         {
           heading: "What Is a Combi Boiler?",

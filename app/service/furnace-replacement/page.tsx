@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Furnace Replacement | Aspen Mountain Plumbing Wyoming",
-  description: "Time for a new furnace? Aspen Mountain Plumbing installs high-efficiency furnaces across Wyoming. We'll help you choose the right unit and handle the complete installation.",
+  title: "Furnace Replacement | Crystal Drain & Plumbing Wyoming",
+  description: "Time for a new furnace? Crystal Drain & Plumbing installs high-efficiency furnaces across Wyoming. We'll help you choose the right unit and handle the complete installation.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Furnace Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601b8280398b5c21ca58_LikN3wctQ46akbJ511RBPSLeH2_KshqCDgI3FK_fFqM.jpeg"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Time for a new furnace? Aspen Mountain Plumbing installs high-efficiency furnaces across Wyoming. We'll help you choose the right unit and handle the complete installation."
+      tagline="Time for a new furnace? Crystal Drain & Plumbing installs high-efficiency furnaces across Wyoming. We'll help you choose the right unit and handle the complete installation."
       sections={[
         {
           heading: "When to Replace Your Furnace",
@@ -29,7 +29,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "What size furnace do I need?", a: "Furnace sizing is calculated based on your home's square footage, insulation levels, window area, and Wyoming's climate zone. An oversized furnace will short-cycle (turn on and off rapidly), wasting energy and causing temperature swings. Our technicians perform a proper Manual J load calculation to size your new furnace correctly." },
-        { q: "Do you offer financing for furnace replacement?", a: "Yes, Aspen Mountain Plumbing partners with financing companies to offer low-interest monthly payment options for furnace replacements. Contact us at (833) 269-7794 to discuss financing options." },
+        { q: "Do you offer financing for furnace replacement?", a: "Yes, Crystal Drain & Plumbing partners with financing companies to offer low-interest monthly payment options for furnace replacements. Contact us at (647) 686-4566 to discuss financing options." },
       ]}
     />
   );
