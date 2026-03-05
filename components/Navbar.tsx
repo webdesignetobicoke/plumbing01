@@ -16,16 +16,21 @@ const hvacServices = [
   { label: "Commercial Services", href: "/service-type/air-conditioning" },
 ];
 const primaryLocations = [
-  { label: "Cheyenne, WY", href: "/locations/cheyenne-wy" },
-  { label: "Rock Springs, WY", href: "/locations/rock-springs-wy" },
-  { label: "Laramie, WY", href: "/locations/laramie-wy" },
-  { label: "Green River, WY", href: "/locations/green-river-wy" },
-  { label: "Rawlins, WY", href: "/locations/rawlins-wy" },
-  { label: "Casper, WY", href: "/locations/casper-wy" },
-  { label: "Evanston, WY", href: "/locations/evanston-wy" },
-  { label: "Kemmerer, WY", href: "/locations/kemmerer-wy" },
-  { label: "Fort Bridger, WY", href: "/locations/ft-bridger-wy" },
-  { label: "Lyman, WY", href: "/locations/lyman-wy" },
+  { label: "Toronto, ON", href: "/locations/toronto-on" },
+  { label: "Mississauga, ON", href: "/locations/mississauga-on" },
+  { label: "Etobicoke, ON", href: "/locations/etobicoke-on" },
+  { label: "Scarborough, ON", href: "/locations/scarborough-on" },
+  { label: "North York, ON", href: "/locations/north-york-on" },
+  { label: "Oakville, ON", href: "/locations/oakville-on" },
+  { label: "Brampton, ON", href: "/locations/brampton-on" },
+  { label: "Hamilton, ON", href: "/locations/hamilton-on" },
+  { label: "Ajax, ON", href: "/locations/ajax-on" },
+  { label: "Pickering, ON", href: "/locations/pickering-on" },
+  { label: "Oshawa, ON", href: "/locations/oshawa-on" },
+  { label: "Whitby, ON", href: "/locations/whitby-on" },
+  { label: "Burlington, ON", href: "/locations/burlington-on" },
+  { label: "Richmond Hill, ON", href: "/locations/richmond-hill-on" },
+  { label: "Newmarket, ON", href: "/locations/newmarket-on" },
 ];
 const counties = [
   { label: "Greater Toronto Area", href: "/service-county/greater-toronto-area" },
@@ -100,7 +105,7 @@ export default function Navbar() {
                   <Link key={l.href} href={l.href}>{l.label}</Link>
                 ))}
                 <Link href="#" style={{ borderTop: "1px solid rgba(255,255,255,0.1)", marginTop: "0.25rem", paddingTop: "0.5rem" }}>All Locations</Link>
-                <span className="nav-dropdown-label" style={{ marginTop: "0.5rem" }}>Servicing counties in Wyoming:</span>
+                <span className="nav-dropdown-label" style={{ marginTop: "0.5rem" }}>Service Areas in Greater Toronto Area:</span>
                 {counties.map(c => (
                   <Link key={c.href} href={c.href}>{c.label}</Link>
                 ))}
