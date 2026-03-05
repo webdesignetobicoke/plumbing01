@@ -97,12 +97,12 @@ const reviews = [
 ];
 
 const articles = [
-  { title: "Western Wyoming Community College Welcomes Aspen Mountain Plumbing", excerpt: "Western Wyoming Community College invites Lance Ball to share insights about the plumbing industry and encourage students to pursue careers in skilled trades.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/671fe6e5d6d5be8ad29c6cce_ibOjsk2qIVx3xnlW55kduEuQ5MH0Ee_fV9tIl-rFZtw.jpeg", href: "/article/western-wyoming-community-college-welcomes-aspen-mountain-plumbing" },
-  { title: "Guide: Dominion Energy's Wyoming Plumbing Rebates", excerpt: "Did you know that upgrading to an energy-efficient water heater can save you money on your utility bills AND qualify you for rebates from Dominion Energy?", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/671fe6cb21e9f78ec54d2474_nAiTUNw8YoQVOKXqM5lP9UNsVFz7L4EZR10nJSEGbu4.jpeg", href: "/article/guide-dominion-energys-wyoming-plumbing-rebates" },
-  { title: "The Water in Cheyenne, WY: A Plumber's look at its History, Hardness, and Your Health", excerpt: "Tracing Cheyenne's water history from its frontier origins to modern infrastructure, explaining local water quality challenges like hardness and seasonal variations.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/68a34377a8cfd2968f747389_Aspen%20Mountain%20Plumbing%20Cheyenne%20WY%20near%20the%20water%20towers%20perched%20atop%20Storey%20Boulevard.jpg", href: "/article/the-water-in-cheyenne-wy" },
-  { title: "Heat Transfer vs. Heat Retention in Your Wyoming Home", excerpt: "Discover how heat transfer and retention work together in your Wyoming home heating system. Learn practical tips for maintaining comfort while managing energy costs.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/67d02d52a8bd4ac3c3e7772e_heat-transfer-vs-heat-retention-wyoming-home-heating-guide.jpg", href: "/article/heat-transfer-vs-heat-retention-wyoming-home-heating-guide" },
-  { title: "Sweetwater County Homeowner's Guide to Home Heating", excerpt: "Aspen Mountain Plumbing's Home Heating guide will help you make informed decisions for your home.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/6786d19bd74dff5ba3701676_Sweetwater%20County%20Wyoming%20Home%20Heating%20Guide.jpg", href: "/article/everything-you-need-to-know-about-home-heating" },
-  { title: "[VIDEO] GAME CHANGING Drain Repair Technology", excerpt: "Aspen Mountain Plumbing is bringing new game-changing technology to Southwest Wyoming homeowners in need of a repair for a broken drain pipe.", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/67abf9a20a10097455968158_GAME%20CHANGING%20Drain%20Repair%20Technology%20From%20Aspen%20Mountain%20Plumbing.jpg", href: "/article/video-game-changing-drain-repair-technology" },
+  { title: "Toronto Water Quality: What Every Homeowner Should Know", excerpt: "Understanding Toronto's water system and what it means for your home's plumbing. Learn about water hardness and treatment options for GTA homes.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Water", href: "/blog" },
+  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", excerpt: "Discover available rebates and incentives in Toronto for upgrading to energy-efficient plumbing and HVAC systems.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Rebates", href: "/blog" },
+  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", excerpt: "Expert tips from Crystal Drain & Plumbing on how to prevent burst pipes during Toronto's harsh winters.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Winter+Pipes", href: "/blog" },
+  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", excerpt: "Learn about the latest drain cleaning and plumbing repair technology available to Greater Toronto Area homeowners.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Tech", href: "/blog" },
+  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", excerpt: "Comparing tankless vs traditional water heaters for Toronto homes. Find out which is best for your needs and budget.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Tankless+WH", href: "/blog" },
+  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", excerpt: "Transform your Toronto bathroom with modern plumbing solutions. Ideas for sink installations, fixtures, and layouts.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Bathroom+Reno", href: "/blog" },
 ];
 
 const faqs = [
@@ -146,7 +146,7 @@ export default function HomePage() {
         <div className="hero-bg" style={{ backgroundImage: `url('https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fb09de4af2a0886ed8bd4a_Plumbers%20in%20Wyoming%20-%20Aspen%20Mountain%20Plumbing.jpg')` }} />
         <div className="hero-overlay" />
         <div className="hero-content">
-          <span className="eyebrow animate-up">Plumbing &amp; HVAC in Wyoming</span>
+          <span className="eyebrow animate-up">Plumbing &amp; HVAC in Toronto</span>
           <h1 className="animate-up animate-up-1">
             Drain &amp; <span>Plumbing</span><br />Services in Toronto
           </h1>

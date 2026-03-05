@@ -4,8 +4,8 @@ import GoldLeafCTA from "@/components/GoldLeafCTA";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Plumbing & HVAC Franchise Opportunities | Aspen Mountain Plumbing",
-  description: "Own an Aspen Mountain Plumbing franchise. Bring the Gold Leaf Standard to your Wyoming community with a proven plumbing business model.",
+  title: "Plumbing & HVAC Franchise Opportunities | Crystal Drain & Plumbing Toronto",
+  description: "Own a Crystal Drain & Plumbing franchise. Bring the Gold Leaf Standard to the Greater Toronto Area with a proven plumbing business model.",
 };
 
 export default function FranchisingPage() {
@@ -23,7 +23,7 @@ export default function FranchisingPage() {
       <section className="section">
         <div className="container" style={{ maxWidth: 800 }}>
           <h2 style={{ color: "var(--forest)", marginBottom: "1rem" }}>Build Your Future with Aspen Mountain Plumbing</h2>
-          <p style={{ color: "var(--text-mid)", lineHeight: 1.8, marginBottom: "1.5rem" }}>Aspen Mountain Plumbing is a fast-growing Wyoming plumbing and HVAC company built on the Gold Leaf Standard of service. Our franchise model gives motivated entrepreneurs the opportunity to own and operate their own plumbing business with the support of an established brand, proven systems, and experienced leadership.</p>
+          <p style={{ color: "var(--text-mid)", lineHeight: 1.8, marginBottom: "1.5rem" }}>Crystal Drain & Plumbing is a fast-growing Toronto-based plumbing and HVAC company built on the Gold Leaf Standard of service. Our franchise model gives motivated entrepreneurs the opportunity to own and operate their own plumbing business with the support of an established brand, proven systems, and experienced leadership.</p>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(220px,1fr))", gap: "1.5rem", marginBottom: "2rem" }}>
             {[
@@ -41,9 +41,9 @@ export default function FranchisingPage() {
 
           <div style={{ background: "var(--forest)", padding: "2rem", color: "#fff", textAlign: "center" }}>
             <h3 style={{ color: "var(--gold)", marginBottom: "0.75rem" }}>Interested in Franchising?</h3>
-            <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>Contact us to learn more about franchise opportunities with Aspen Mountain Plumbing.</p>
+            <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "1.5rem" }}>Contact us to learn more about franchise opportunities with Crystal Drain & Plumbing.</p>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <a href="tel:+18332697794" className="btn btn-gold">(647) 686-4566</a>
+              <a href="tel:+16476864566" className="btn btn-gold">(647) 686-4566</a>
               <a href="/contact-us" className="btn btn-outline-white">Contact Us</a>
             </div>
           </div>

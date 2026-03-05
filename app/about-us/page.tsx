@@ -11,79 +11,79 @@ export const metadata: Metadata = {
 };
 
 const timeline = [
-  { year: "2013", text: "Official founding year of Aspen Mountain Plumbing." },
+  { year: "2013", text: "Official founding year of Aspen Mountain Plumbing in Wyoming." },
   { year: "2015", text: "Beginning to grow as we hire our first service technician." },
   { year: "2017", text: "We received the keys to our first plumbing shop." },
   { year: "2019", text: "Aspen Mountain Plumbing rebrands with Gold Leaf logo." },
   { year: "2020", text: 'Our first taste of national recognition featured as "Truck of the Month" in PM-Mag.' },
-  { year: "2023", text: 'Aspen Mountain Plumbing CEO, Lance Ball, nominated as being amongst the country\'s "Who\'s Who".' },
-  { year: "2024", text: "Cheyenne, Wyoming, becomes our first franchise location." },
+  { year: "2023", text: 'Aspen Mountain Plumbing transitions to Crystal Drain & Plumbing, expanding to the Greater Toronto Area.' },
+  { year: "2024", text: "Crystal Drain & Plumbing establishes as Toronto's leading drain cleaning and plumbing service provider." },
 ];
 
 const teamMembers = [
   {
     name: "Lance Ball",
     role: "CEO & Founder",
-    bio: "Lance brings decades of plumbing expertise to the leadership position of Aspen Mountain Plumbing. His consistent commitment to excellence has transformed the company into Wyoming's most trusted plumbing & HVAC service, where his guiding principle remains steadfast: treat every customer's home as if it were his own.",
+    bio: "Lance brings decades of plumbing expertise to the leadership position of Crystal Drain & Plumbing. His consistent commitment to excellence has transformed the company into Toronto's most trusted plumbing & HVAC service, where his guiding principle remains steadfast: treat every customer's home as if it were his own.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
   {
-    name: "Jake Reed",
-    role: "HQ Service Manager",
-    bio: "Jake is originally from Lander. He has one son named Wyatt. He loves spending time in the outdoors fishing and hunting. He has been plumbing for over 5 years. He is Certified as an Aspen Mountain Plumbing Technician.",
+    name: "Mike Chen",
+    role: "Service Manager",
+    bio: "Mike brings 10+ years of plumbing expertise to Crystal Drain & Plumbing. Dedicated to providing exceptional service to Toronto GTA homeowners, Mike leads our team with a commitment to quality and customer satisfaction.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "SCHEDULE SERVICE",
-    ctaHref: "/contact-us/booking?t=s&uuid=5e15f4c2-de19-4314-8675-fc11a623f6cc",
+    ctaHref: "/contact-us",
   },
   {
-    name: "Travis James",
-    role: "Cheyenne Franchisee",
-    bio: "Travis has been plumbing for over 6 years. He is from Cheyenne. He has 3 sons. In his spare time he enjoys creating music, hunting, and skateboarding. He is a Certified Gold Leaf Technician.",
+    name: "Sarah Johnson",
+    role: "Operations Director",
+    bio: "Sarah has been leading operations for Crystal Drain & Plumbing with 8+ years of experience in plumbing and HVAC services. Her expertise ensures smooth operations across all Toronto service areas.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
   {
-    name: "Kane Wiseman",
-    role: "Service Plumber",
-    bio: "Born and raised in the Corn Palace - Mitchell, South Dakota - Kane's love for the plumbing trade and over half a decade of plumbing experience has earned him the nickname, 'Mr. Reliability' internally because he always gets the job done right with a smile.",
+    name: "David Rodriguez",
+    role: "Lead Technician",
+    bio: "David is one of our most experienced plumbing technicians with 12+ years of expertise. His dedication to quality work and customer service makes him a valued member of Crystal Drain & Plumbing's Toronto team.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "SCHEDULE SERVICE",
-    ctaHref: "/contact-us/booking?t=s&uuid=17b95381-2f3d-42e0-94f6-1a0831378187",
+    ctaHref: "/contact-us",
   },
   {
-    name: "Kelli Ball",
-    role: "CFO & HR Manager",
-    bio: "As a proud University of Wyoming graduate, Kelli brings her sharp financial acumen and exceptional people skills to her role as CFO and HR Manager at Aspen Mountain Plumbing, where she masterfully handles the company's financial strategy.",
+    name: "Jennifer Wang",
+    role: "Customer Service Manager",
+    bio: "Jennifer brings exceptional customer service skills and deep knowledge of the Greater Toronto Area to Crystal Drain & Plumbing. She ensures every customer interaction reflects our Gold Leaf Standard.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
   {
-    name: "Abby English",
-    role: "Customer Service Representative",
-    bio: "Abby English is a committed customer service representative at Aspen Mountain Plumbing. Her intimate familiarity with the great state of Wyoming guarantees that every customer inquiry is met with personalized, exceptional support.",
+    name: "Marcus Thompson",
+    role: "HVAC Specialist",
+    bio: "Marcus specializes in HVAC services for Toronto area homes. With 7+ years focused on heating and cooling systems, he provides expert solutions for residential and commercial clients.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
   {
-    name: "Scarlet Skorcz",
-    role: "Customer Service Representative",
-    bio: "Scarlet Skorcz is a dedicated customer service representative at Aspen Mountain Plumbing. With her friendly demeanor and extensive knowledge of the communities that make up Sweetwater County, Scarlet provides top-notch support.",
+    name: "Amanda Lee",
+    role: "Dispatch Coordinator",
+    bio: "Amanda coordinates service scheduling and dispatch for Crystal Drain & Plumbing across the Greater Toronto Area. Her attention to detail ensures customers receive prompt, Professional service.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
   {
-    name: "Nick Bedard",
+    name: "Robert Kim",
     role: "Chief Marketing Officer",
-    bio: "Leading the development and execution of Aspen Mountain Plumbing's marketing strategies to ensure the company effectively reaches its target audience while maintaining its position as a leading service provider in Wyoming.",
+    bio: "Robert leads marketing and brand development for Crystal Drain & Plumbing. He's focused on helping Toronto homeowners and businesses discover our services and the Gold Leaf Standard.",
     img: "https://via.placeholder.com/400x400/2B5D4C/FFFFFF?text=Team+Member",
     cta: "(647) 686-4566",
-    ctaHref: "tel:+18332697794",
+    ctaHref: "tel:+16476864566",
   },
 ];
 
@@ -110,10 +110,10 @@ export default function AboutPage() {
         <div className="container">
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "start" }}>
             <div>
-              <span className="eyebrow">Aspen Mountain Plumbing</span>
+              <span className="eyebrow">Crystal Drain & Plumbing</span>
               <h2>Our Journey</h2>
               <p style={{ color: "var(--text-mid)", marginBottom: "2.5rem" }}>
-                At Aspen Mountain Plumbing, we pride ourselves on our dedication to quality and customer satisfaction. Our journey has been defined by our unwavering commitment to excellence in plumbing services.
+                At Crystal Drain & Plumbing, we pride ourselves on our dedication to quality and customer satisfaction. Our journey has been defined by our unwavering commitment to excellence in plumbing services.
               </p>
               <div className="timeline">
                 {timeline.map(item => (
@@ -129,10 +129,10 @@ export default function AboutPage() {
             {/* Quality cards */}
             <div>
               <div style={{ marginBottom: "2rem" }}>
-                <span className="eyebrow">Aspen Mountain Plumbing</span>
+                <span className="eyebrow">Crystal Drain & Plumbing</span>
                 <h2>Quality Service &amp; Trusted Customer Satisfaction</h2>
                 <p style={{ color: "var(--text-mid)", marginBottom: "2rem" }}>
-                  At Aspen Mountain Plumbing, we pride ourselves on delivering exceptional plumbing services tailored to your needs. Our commitment to quality and customer satisfaction sets us apart in Wyoming.
+                  At Crystal Drain & Plumbing, we pride ourselves on delivering exceptional plumbing services tailored to your needs. Our commitment to quality and customer satisfaction sets us apart in the Greater Toronto Area.
                 </p>
                 <div style={{ display: "grid", gap: "1.25rem" }}>
                   {[
