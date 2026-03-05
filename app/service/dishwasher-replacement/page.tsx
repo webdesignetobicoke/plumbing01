@@ -2,7 +2,7 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Dishwasher Replacement | Crystal Drain & Plumbing Wyoming",
+  title: "Dishwasher Replacement | Crystal Drain & Plumbing Toronto",
   description: "Crystal Drain & Plumbing handles the plumbing aspects of dishwasher replacement — ensuring proper water supply, drain connection, and no leaks under your kitchen sink.",
 };
 

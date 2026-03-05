@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen P-Trap Replacement | Crystal Drain & Plumbing Wyoming",
-  description: "Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Wyoming.",
+  title: "Kitchen P-Trap Replacement | Crystal Drain & Plumbing Toronto",
+  description: "Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Toronto area.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Kitchen P-Trap Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Wyoming."
+      tagline="Leaking or smelly kitchen drain? Crystal Drain & Plumbing provides fast kitchen P-trap replacement services across Toronto area."
       sections={[
         {
           heading: "What Does the Kitchen P-Trap Do?",

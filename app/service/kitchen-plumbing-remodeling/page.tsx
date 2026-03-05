@@ -2,7 +2,7 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Plumbing Remodeling | Crystal Drain & Plumbing Wyoming",
+  title: "Kitchen Plumbing Remodeling | Crystal Drain & Plumbing Toronto",
   description: "Crystal Drain & Plumbing handles all plumbing aspects of kitchen remodels — from relocating sink drains to new dishwasher connections and pot filler installations.",
 };
 

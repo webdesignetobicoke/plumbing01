@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Garbage Disposal Replacement | Crystal Drain & Plumbing Wyoming",
-  description: "Keep your kitchen clean and odor-free. Crystal Drain & Plumbing provides fast garbage disposal replacement and installation services across Wyoming.",
+  title: "Garbage Disposal Replacement | Crystal Drain & Plumbing Toronto",
+  description: "Keep your kitchen clean and odor-free. Crystal Drain & Plumbing provides fast garbage disposal replacement and installation services across Toronto area.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Garbage Disposal Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
-      tagline="Keep your kitchen clean and odor-free. Crystal Drain & Plumbing provides fast garbage disposal replacement and installation services across Wyoming."
+      tagline="Keep your kitchen clean and odor-free. Crystal Drain & Plumbing provides fast garbage disposal replacement and installation services across Toronto area."
       sections={[
         {
           heading: "Signs Your Garbage Disposal Needs Replacement",

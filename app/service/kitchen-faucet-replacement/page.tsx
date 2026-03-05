@@ -2,8 +2,8 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kitchen Faucet Replacement | Crystal Drain & Plumbing Wyoming",
-  description: "Ready to upgrade your kitchen faucet? Crystal Drain & Plumbing replaces kitchen faucets of all styles across Wyoming with professional, leak-free installation.",
+  title: "Kitchen Faucet Replacement | Crystal Drain & Plumbing Toronto",
+  description: "Ready to upgrade your kitchen faucet? Crystal Drain & Plumbing replaces kitchen faucets of all styles across Toronto area with professional, leak-free installation.",
 };
 
 export default function Page() {
@@ -12,7 +12,7 @@ export default function Page() {
       title="Kitchen Faucet Replacement"
       heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5ff5548041b53d4a054d_PLzMEJcdBCghWc9XKQ-QcUXsXB3-8DT8k-O7hGxYIJE.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
-      tagline="Ready to upgrade your kitchen faucet? Crystal Drain & Plumbing replaces kitchen faucets of all styles across Wyoming with professional, leak-free installation."
+      tagline="Ready to upgrade your kitchen faucet? Crystal Drain & Plumbing replaces kitchen faucets of all styles across Toronto area with professional, leak-free installation."
       sections={[
         {
           heading: "Types of Kitchen Faucets We Install",
