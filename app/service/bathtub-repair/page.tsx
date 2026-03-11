@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Bathtub Repair"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/1029635/pexels-photo-1029635.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Expert bathtub repair services across Toronto. We fix leaks, refinish surfaces, and repair jet systems."
       sections={[

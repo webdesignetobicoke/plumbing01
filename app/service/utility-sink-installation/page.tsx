@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Utility Sink Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/3721272/pexels-photo-3721272.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Plumbing Services", href: "/service-type/general-plumbing" }}
       tagline="Professional utility sink installation for laundry rooms, basements, and garages across Toronto."
       sections={[

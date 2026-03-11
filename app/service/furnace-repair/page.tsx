@@ -2,34 +2,36 @@ import ServicePage from "@/components/ServicePage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Furnace Repair | Crystal Drain & Plumbing Wyoming",
-  description: "Furnace not heating? Crystal Drain & Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models.",
+  title: "Furnace Repair | Crystal Drain & Plumbing Toronto",
+  description: "Emergency furnace repair services for Toronto and the GTA. Fast response times and expert diagnostics.",
 };
 
 export default function Page() {
   return (
     <ServicePage
       title="Furnace Repair"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc601b8280398b5c21ca58_LikN3wctQ46akbJ511RBPSLeH2_KshqCDgI3FK_fFqM.jpeg"
+      heroImg="https://images.pexels.com/photos/5632634/pexels-photo-5632634.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Home Heating", href: "/service-type/home-heating" }}
-      tagline="Furnace not heating? Crystal Drain & Plumbing provides fast furnace repair services across Wyoming. Our certified technicians work on all major furnace brands and models."
+      tagline="Emergency furnace repair services for Toronto and the GTA with fast response times."
       sections={[
         {
-          heading: "Signs Your Furnace Needs Repair",
-          items: ["Furnace blowing cold air", "Furnace turns on and off repeatedly (short cycling)", "Unusual noises — banging, squealing, or rattling", "Yellow or flickering pilot light (should be blue)", "Increased heating bills without explanation", "Carbon monoxide detector alarms — leave immediately and call us"],
+          heading: "Common Furnace Issues We Fix",
+          items: ["Furnace won't start - No heat or ignition problems", "Weak heating - Insufficient warmth throughout your home", "Short cycling - Furnace turns on and off too frequently", "Strange noises - Banging, rattling, or squealing sounds", "Thermostat not responding - Temperature control problems", "Blower motor issues - Poor air circulation or continuous running", "Cracked heat exchanger - Dangerous condition requiring professional attention", "Pilot light problems - Won't light or keeps going out", "Gas valve malfunctions - Fuel delivery issues", "Clogged filters - Reducing efficiency and air quality"],
         },
         {
-          heading: "Common Furnace Repairs We Perform",
-          items: ["Ignitor replacement (most common furnace repair)", "Flame sensor cleaning or replacement", "Heat exchanger inspection (critical safety check)", "Blower motor repair or replacement", "Gas valve replacement", "Control board diagnosis and replacement", "Thermocouple replacement", "Filter replacement and airflow restoration"],
+          heading: "Our Repair Process",
+          items: ["Complete system inspection and diagnostics", "Identification of the root cause of the problem", "Explanation of repair options and costs", "Expert repair using quality replacement parts", "Testing to verify proper operation and safety", "Cleaning and maintenance recommendations", "Documentation of all work performed", "Warranty coverage on parts and labor"],
         },
         {
-          heading: "Safety First",
-          paragraphs: ["A cracked heat exchanger can allow carbon monoxide — an odorless, colorless gas — to enter your home's air supply. Crystal Drain & Plumbing includes a heat exchanger inspection on every furnace service call. If we find a crack, we'll advise you immediately. *HVAC services not available in Albany County & Laramie County."],
+          heading: "Emergency Service Available",
+          paragraphs: ["We understand that furnace breakdowns happen at the worst times. Our emergency repair service is available 24/7 to get your heating system back up and running. Call us anytime - day or night, weekends or holidays - for immediate assistance with your furnace emergency."],
         }
       ]}
       faqs={[
-        { q: "Why is my furnace blowing cold air?", a: "The most common causes are an overheated furnace (check your filter — a clogged filter is the #1 cause), a faulty ignitor or flame sensor that's not proving ignition, a malfunctioning gas valve, or a tripped high-limit switch. Our technicians can diagnose and fix the cause on the same visit." },
-        { q: "How often should I change my furnace filter?", a: "In Toronto's dusty environment, we recommend checking your filter monthly and replacing 1-inch filters every 1-3 months. Thicker 4-inch media filters can last 6-12 months. A dirty filter is the number one cause of furnace service calls." },
+        { q: "Why is my furnace making noise?", a: "Common furnace noises include rattling (loose parts), banging (thermal expansion), or squealing (belt issues). Our technicians can diagnose the source and recommend repairs." },
+        { q: "How much does furnace repair cost?", a: "Repair costs vary based on the specific problem and parts needed. We charge a diagnostic fee to identify the issue, then provide repair estimates before proceeding." },
+        { q: "Can I get a furnace repaired the same day?", a: "Yes, many furnace repairs can be completed same-day, especially if we have the necessary parts in stock. We'll confirm availability during your service call." },
+        { q: "When should I replace vs. repair my furnace?", a: "If your furnace is over 15 years old or repairs cost more than 50% of a new system, replacement may be more economical. We'll advise you based on your specific situation." },
       ]}
     />
   );

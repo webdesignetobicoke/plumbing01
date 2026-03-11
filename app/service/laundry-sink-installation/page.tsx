@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Laundry Sink Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/220612/pexels-photo-220612.jpeg"
       parentCategory={{ label: "Plumbing Services", href: "/service-type/general-plumbing" }}
       tagline="Professional laundry sink installation for laundry rooms across Toronto. Deep basin sinks perfect for hand washing."
       sections={[

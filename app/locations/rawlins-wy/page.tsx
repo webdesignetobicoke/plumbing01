@@ -15,7 +15,7 @@ export default function Page() {
       county="Carbon County"
       countySlug="carbon-county"
       phone="(647) 686-4566"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09eecbdfabda680d8c75_Hd0dJBz1J8E-7OwHFSnU8xYkj8nGg_kJxj0OenVUqso.webp"
+      heroImg="https://images.pexels.com/photos/2398310/pexels-photo-2398310.jpeg?auto=compress&cs=tinysrgb&w=1600"
       diagnosticFee="$110"
       rating="4.7"
       reviewCount="372"

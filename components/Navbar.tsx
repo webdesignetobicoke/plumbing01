@@ -3,17 +3,114 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-const LOGO = "/logo.png";
+const LOGO = "/plumbing%20company%20-%20logos/crystal%20drain%20plumbing%20logo.png";
 
 const plumbingServices = [
-  { label: "Drain Cleaning", href: "/service-type/clogged-drains" },
-  { label: "Sewer Repair", href: "/service-type/residential-plumber" },
-  { label: "Main Drain", href: "/service-type/bathroom-plumber" },
-  { label: "Power Flushing", href: "/service-type/kitchen-plumber" },
+  {
+    label: "Drain Cleaning",
+    href: "/service-type/clogged-drains",
+    subServices: [
+      { label: "Bathroom Drain Cleaning", href: "/service/bathroom-drain-cleaning" },
+      { label: "Kitchen Drain Cleaning", href: "/service/kitchen-drain-cleaning" },
+      { label: "Shower Drain Cleaning", href: "/service/shower-drain-cleaning" },
+      { label: "Toilet Drain Cleaning", href: "/service/toilet-drain-cleaning" },
+      { label: "Floor Drain Cleaning", href: "/service/floor-drain-cleaning" },
+      { label: "Drain Camera Inspection", href: "/service/drain-camera-inspection" },
+      { label: "Hydro-Jetting", href: "/service/hydro-jetting" },
+    ]
+  },
+  {
+    label: "Sewer Repair",
+    href: "/service-type/residential-plumber",
+    subServices: [
+      { label: "Sewer Line Repair", href: "/service/sewer-line-repair" },
+      { label: "Sewer Line Replacement", href: "/service/sewer-line-replacement" },
+      { label: "Sewer Line Installation", href: "/service/sewer-line-installation" },
+      { label: "Sewer Pump Repair", href: "/service/sewer-pump-repair" },
+      { label: "Sewer Pump Replacement", href: "/service/sewer-pump-replacement" },
+      { label: "Grease Trap Cleaning", href: "/service/grease-trap-cleaning" },
+    ]
+  },
+  {
+    label: "Main Drain",
+    href: "/service-type/bathroom-plumber",
+    subServices: [
+      { label: "Main Line Drain Cleaning", href: "/service/main-line-drain-cleaning" },
+    ]
+  },
+  {
+    label: "Power Flushing",
+    href: "/service-type/kitchen-plumber",
+    subServices: [
+      { label: "Power Flushing", href: "/service/power-flushing" },
+      { label: "Pipe Coating Services", href: "/service/pipe-coating-services" },
+    ]
+  },
+  {
+    label: "Commercial Services",
+    href: "/service/commercial-services",
+    subServices: [
+      { label: "Commercial Clogged Drains", href: "/service/commercial-clogged-drain-services" },
+    ]
+  },
+  {
+    label: "Water Leak Detection",
+    href: "/service/water-leak-detection",
+    subServices: [
+      { label: "Leak Detection", href: "/service/leak-detection" },
+      { label: "Water Line Repair", href: "/service/water-line-repair" },
+      { label: "Water Line Installation", href: "/service/water-line-installation" },
+    ]
+  },
+  {
+    label: "Gas Line Services",
+    href: "/service/gas-line-repair",
+    subServices: [
+      { label: "Gas Line Installation", href: "/service/gas-line-installation" },
+      { label: "Gas Line Repair", href: "/service/gas-line-repair" },
+      { label: "Gas Line Replacement", href: "/service/gas-line-replacement" },
+    ]
+  },
+  {
+    label: "Emergency Plumbing",
+    href: "/service/burst-pipe-repair",
+    subServices: [
+      { label: "Burst Pipe Repair", href: "/service/burst-pipe-repair" },
+      { label: "Plumbing Winterization", href: "/service/plumbing-winterization-service" },
+    ]
+  },
+  {
+    label: "Water Heater Services",
+    href: "/service/water-heater-repair",
+    subServices: [
+      { label: "Water Heater Installation", href: "/service/water-heater-installation" },
+      { label: "Water Heater Repair", href: "/service/water-heater-repair" },
+      { label: "Water Heater Replacement", href: "/service/water-heater-replacement" },
+      { label: "Tankless Water Heater Installation", href: "/service/tankless-water-heater-installation" },
+      { label: "Tankless Water Heater Repair", href: "/service/tankless-water-heater-repair" },
+    ]
+  },
 ];
 const hvacServices = [
-  { label: "Emergency Plumbing", href: "/service-type/home-heating" },
-  { label: "Commercial Services", href: "/service-type/air-conditioning" },
+  {
+    label: "Home Heating",
+    href: "/service-type/home-heating",
+    subServices: [
+      { label: "Furnace Installation", href: "/service/furnace-installation" },
+      { label: "Furnace Repair", href: "/service/furnace-repair" },
+      { label: "Furnace Replacement", href: "/service/furnace-replacement" },
+      { label: "Furnace Maintenance", href: "/service/furnace-maintenance" },
+      { label: "Boiler Repair", href: "/service/boiler-repair" },
+      { label: "Boiler Installation", href: "/service/boiler-installation" },
+      { label: "Heat Pump Installation", href: "/service/heat-pump-installation" },
+      { label: "Heat Pump Repair", href: "/service/heat-pump-repair" },
+      { label: "Annual Heating Tune-Up", href: "/service/annual-heating-tune-up" },
+    ]
+  },
+  {
+    label: "Air Conditioning",
+    href: "/service-type/air-conditioning"
+  },
 ];
 const primaryLocations = [
   { label: "Toronto, ON", href: "/locations/toronto-on" },
@@ -55,7 +152,7 @@ const companyLinks = [
 const contactLinks = [
   { label: "Schedule Service", href: "/contact-us" },
   { label: "Contact Us", href: "/contact-us" },
-  { label: "Write a Review", href: "https://crystaldrain.ca" },
+  { label: "Write a Review", href: "/write-review" },
 ];
 
 export default function Navbar() {
@@ -77,22 +174,45 @@ export default function Navbar() {
         <div className="navbar-inner">
           {/* Logo */}
           <Link href="/" className="nav-logo">
-            <Image src={LOGO} alt="Crystal Drain & Plumbing" width={2400} height={600} priority />
+            <Image src={LOGO} alt="Crystal Drain & Plumbing" width={3600} height={900} priority />
           </Link>
 
           {/* Desktop nav */}
           <ul className="nav-links">
-            {/* Services */}
+            {/* Plumbing */}
             <li className="nav-item">
-              <button>Services <ChevronDown /></button>
-              <div className="nav-dropdown" style={{ minWidth: 240 }}>
-                <span className="nav-dropdown-label">Plumbing Service Categories</span>
+              <button>Plumbing <ChevronDown /></button>
+              <div className="nav-dropdown">
                 {plumbingServices.map(s => (
-                  <Link key={s.href} href={s.href}>{s.label}</Link>
+                  <div key={s.href} className="nav-dropdown-item-wrapper">
+                    <Link href={s.href}>{s.label}</Link>
+                    {s.subServices && (
+                      <div className="nav-sub-dropdown">
+                        {s.subServices.map(sub => (
+                          <Link key={sub.href} href={sub.href}>{sub.label}</Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 ))}
-                <span className="nav-dropdown-label" style={{ marginTop: "0.5rem" }}>HVAC Service Categories</span>
+              </div>
+            </li>
+
+            {/* HVAC */}
+            <li className="nav-item">
+              <button>HVAC <ChevronDown /></button>
+              <div className="nav-dropdown">
                 {hvacServices.map(s => (
-                  <Link key={s.href} href={s.href}>{s.label}</Link>
+                  <div key={s.href} className="nav-dropdown-item-wrapper">
+                    <Link href={s.href}>{s.label}</Link>
+                    {s.subServices && (
+                      <div className="nav-sub-dropdown">
+                        {s.subServices.map(sub => (
+                          <Link key={sub.href} href={sub.href}>{sub.label}</Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 ))}
               </div>
             </li>
@@ -115,9 +235,22 @@ export default function Navbar() {
             {/* Company */}
             <li className="nav-item">
               <button>Company <ChevronDown /></button>
-              <div className="nav-dropdown">
-                {companyLinks.map(l => (
+              <div className="nav-dropdown" style={{ minWidth: 260 }}>
+                {companyLinks.slice(0, 1).map(l => (
                   <Link key={l.href} href={l.href}>{l.label}</Link>
+                ))}
+                <div className="nav-dropdown-item-wrapper">
+                  <span>Locations</span>
+                  <div className="nav-sub-dropdown">
+                    {primaryLocations.map(l => (
+                      <Link key={l.href} href={l.href}>{l.label}</Link>
+                    ))}
+                  </div>
+                </div>
+                {companyLinks.slice(1).map(l => (
+                  <div key={l.href} className="nav-dropdown-link-item">
+                    <Link href={l.href}>{l.label}</Link>
+                  </div>
                 ))}
               </div>
             </li>
@@ -159,19 +292,49 @@ export default function Navbar() {
         {/* Mobile menu */}
         <div className={`mobile-nav ${mobileOpen ? "open" : ""}`}>
           <div className="mobile-nav-inner">
-            {/* Services accordion */}
-            <button className="mobile-nav-link" style={{ background: "none", border: "none", cursor: "pointer", width: "100%", textAlign: "left", display: "flex", justifyContent: "space-between" }} onClick={() => toggleSection("services")}>
-              Services <ChevronDown />
+            {/* Plumbing accordion */}
+            <button className="mobile-nav-link" style={{ background: "none", border: "none", cursor: "pointer", width: "100%", textAlign: "left", display: "flex", justifyContent: "space-between" }} onClick={() => toggleSection("plumbing")}>
+              Plumbing <ChevronDown />
             </button>
-            {mobileSection === "services" && (
+            {mobileSection === "plumbing" && (
               <div className="mobile-nav-section">
-                <div className="mobile-nav-section-title">Plumbing</div>
-                {plumbingServices.map(s => <Link key={s.href} href={s.href} className="mobile-nav-sub-link" onClick={() => setMobileOpen(false)}>{s.label}</Link>)}
-                <div className="mobile-nav-section-title">HVAC</div>
-                {hvacServices.map(s => <Link key={s.href} href={s.href} className="mobile-nav-sub-link" onClick={() => setMobileOpen(false)}>{s.label}</Link>)}
+                {plumbingServices.map(s => (
+                  <div key={s.href}>
+                    <Link href={s.href} className="mobile-nav-sub-link" onClick={() => setMobileOpen(false)}>{s.label}</Link>
+                    {s.subServices && (
+                      <div className="mobile-nav-sub-section">
+                        {s.subServices.map(sub => (
+                          <Link key={sub.href} href={sub.href} className="mobile-nav-sub-sub-link" onClick={() => setMobileOpen(false)}>{sub.label}</Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
               </div>
             )}
 
+            {/* HVAC accordion */}
+            <button className="mobile-nav-link" style={{ background: "none", border: "none", cursor: "pointer", width: "100%", textAlign: "left", display: "flex", justifyContent: "space-between" }} onClick={() => toggleSection("hvac")}>
+              HVAC <ChevronDown />
+            </button>
+            {mobileSection === "hvac" && (
+              <div className="mobile-nav-section">
+                {hvacServices.map(s => (
+                  <div key={s.href}>
+                    <Link href={s.href} className="mobile-nav-sub-link" onClick={() => setMobileOpen(false)}>{s.label}</Link>
+                    {s.subServices && (
+                      <div className="mobile-nav-sub-section">
+                        {s.subServices.map(sub => (
+                          <Link key={sub.href} href={sub.href} className="mobile-nav-sub-sub-link" onClick={() => setMobileOpen(false)}>{sub.label}</Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* Locations accordion */}
             <button className="mobile-nav-link" style={{ background: "none", border: "none", cursor: "pointer", width: "100%", textAlign: "left", display: "flex", justifyContent: "space-between" }} onClick={() => toggleSection("locations")}>
               Locations <ChevronDown />
             </button>

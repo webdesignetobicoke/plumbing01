@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Toilet Seat Replacement"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/633860/pexels-photo-633860.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Quick and affordable toilet seat replacement across Toronto. Same-day service available."
       sections={[

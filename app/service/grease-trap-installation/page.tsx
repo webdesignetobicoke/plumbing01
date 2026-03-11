@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Grease Trap Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/4440227/pexels-photo-4440227.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Commercial Plumbing", href: "/service-type/commercial-plumbing" }}
       tagline="Professional grease trap installation for commercial kitchens and restaurants across Toronto."
       sections={[

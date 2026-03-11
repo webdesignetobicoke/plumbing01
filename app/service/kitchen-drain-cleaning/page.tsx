@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Kitchen Drain Cleaning"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/87299/pexels-photo-87299.jpeg"
       parentCategory={{ label: "Residential Plumber", href: "/service-type/residential-plumber" }}
       tagline="Professional kitchen drain cleaning across Toronto area. From slow drains to complete backups, we clear clogs using safe, effective methods."
       sections={[

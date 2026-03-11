@@ -11,12 +11,12 @@ export const metadata: Metadata = {
 };
 
 const articles = [
-  { title: "Toronto Water Quality: What Every Homeowner Should Know", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Water" },
-  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Winter+Pipes" },
-  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Rebates" },
-  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Tech" },
-  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Tankless" },
-  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", href: "/blog", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Bathroom" },
+  { title: "Toronto Water Quality: What Every Homeowner Should Know", href: "/blog", img: "https://images.pexels.com/photos/11658940/pexels-photo-11658940.jpeg?w=600&h=400&fit=crop" },
+  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", href: "/blog", img: "https://images.pexels.com/photos/7937299/pexels-photo-7937299.jpeg?w=600&h=400&fit=crop" },
+  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", href: "/blog", img: "https://images.pexels.com/photos/1029635/pexels-photo-1029635.jpeg?w=600&h=400&fit=crop" },
+  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", href: "/blog", img: "https://images.pexels.com/photos/14953886/pexels-photo-14953886.jpeg?w=600&h=400&fit=crop" },
+  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", href: "/blog", img: "https://images.pexels.com/photos/7937300/pexels-photo-7937300.jpeg?w=600&h=400&fit=crop" },
+  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", href: "/blog", img: "https://images.pexels.com/photos/271631/pexels-photo-271631.jpeg?w=600&h=400&fit=crop" },
 ];
 
 export default function SocialMediaPage() {
@@ -30,10 +30,10 @@ export default function SocialMediaPage() {
           <p style={{ color: "rgba(255,255,255,0.7)", marginBottom: "0.5rem" }}>The Gold Leaf Standard of Plumbing.</p>
           <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.875rem", marginBottom: "2rem" }}>Greater Toronto Area</p>
           <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href="https://www.facebook.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Facebook</a>
-            <a href="https://www.instagram.com/aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">Instagram</a>
-            <a href="https://www.youtube.com/@aspenmtnplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">YouTube</a>
-            <a href="/contact-us" className="btn btn-outline-white">Schedule Service</a>
+            <a href="https://www.facebook.com/crystaldrainplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Facebook</a>
+            <a href="https://www.instagram.com/crystaldrainplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">Instagram</a>
+            <a href="https://www.youtube.com/@crystaldrainplumbing" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white">YouTube</a>
+            <a href="/contact-us" className="btn btn-accent">Schedule Service</a>
           </div>
         </div>
       </section>
@@ -53,7 +53,7 @@ export default function SocialMediaPage() {
           <div style={{ textAlign: "center", background: "var(--primary)", padding: "2.5rem", color: "#fff" }}>
             <h3 style={{ color: "var(--accent)", marginBottom: "1rem" }}>WEBSITE LINKS</h3>
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <a href="/contact-us" className="btn btn-primary">SCHEDULE SERVICE</a>
+              <a href="/contact-us" className="btn btn-accent">SCHEDULE SERVICE</a>
               <Link href="/about-us" className="btn btn-outline-white">ABOUT US</Link>
               <Link href="/contact-us" className="btn btn-outline-white">CONTACT</Link>
             </div>

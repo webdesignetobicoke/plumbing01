@@ -15,7 +15,7 @@ export default function Page() {
       county="Sweetwater County"
       countySlug="sweetwater-county"
       phone="(307) 201-2437"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09c36e4e6e883728a9b6_EfkQ_vwq9ioYKwDlMCRM9HOzXwxrX75_ftCbWTePF44.webp"
+      heroImg="https://images.pexels.com/photos/2398311/pexels-photo-2398311.jpeg?auto=compress&cs=tinysrgb&w=1600"
       diagnosticFee="$110"
       rating="4.8"
       reviewCount="102"

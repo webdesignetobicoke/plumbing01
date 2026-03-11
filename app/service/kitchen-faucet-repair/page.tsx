@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Kitchen Faucet Repair"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2455119/pexels-photo-2455119.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
       tagline="Fast kitchen faucet repair across Toronto area. From dripping faucets to low water pressure issues, we diagnose and fix all problems."
       sections={[

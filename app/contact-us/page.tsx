@@ -33,7 +33,7 @@ export default function ContactPage() {
               </p>
 
               <div className="contact-info-item">
-                <div className="contact-info-icon">📞</div>
+                <div className="contact-info-icon" style={{ color: "var(--primary)" }}>☎</div>
                 <div>
                   <h4>Phone</h4>
                   <a href="tel:+16476864566">(647) 686-4566</a>
@@ -41,7 +41,7 @@ export default function ContactPage() {
               </div>
 
               <div className="contact-info-item">
-                <div className="contact-info-icon">📅</div>
+                <div className="contact-info-icon" style={{ color: "var(--primary)" }}>▲</div>
                 <div>
                   <h4>Schedule Service</h4>
                   <a href="/contact-us" target="_blank" rel="noopener noreferrer">
@@ -51,7 +51,7 @@ export default function ContactPage() {
               </div>
 
               <div className="contact-info-item">
-                <div className="contact-info-icon">📍</div>
+                <div className="contact-info-icon" style={{ color: "var(--primary)" }}>■</div>
                 <div>
                   <h4>Main Office</h4>
                   <p>3250 Bloor St W, #631, Toronto, ON M8X 2X9</p>
@@ -59,7 +59,7 @@ export default function ContactPage() {
               </div>
 
               <div className="contact-info-item">
-                <div className="contact-info-icon">✉️</div>
+                <div className="contact-info-icon" style={{ color: "var(--primary)" }}>✉</div>
                 <div>
                   <h4>Email</h4>
                   <a href="mailto:info@crystaldrain.ca">info@crystaldrain.ca</a>
@@ -67,7 +67,7 @@ export default function ContactPage() {
               </div>
 
               <div className="contact-info-item">
-                <div className="contact-info-icon">⏰</div>
+                <div className="contact-info-icon" style={{ color: "var(--primary)" }}>◐</div>
                 <div>
                   <h4>Service Hours</h4>
                   <p>24 Hours, 7 Days a Week</p>

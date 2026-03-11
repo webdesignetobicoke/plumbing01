@@ -15,7 +15,7 @@ export default function Page() {
       county="Halton Region"
       countySlug="halton-region"
       phone="(647) 686-4566"
-      heroImg="https://via.placeholder.com/1600x600/2B5D4C/FFFFFF?text=Oakville+ON"
+      heroImg="/locations/oakville.jpg"
       diagnosticFee="$95"
       rating="4.9"
       reviewCount="267"

@@ -27,14 +27,14 @@ export default function JobsPage() {
           <p style={{ textAlign: "center", color: "var(--text-mid)", marginBottom: "2.5rem" }}>Choose your desired work location to start your Crystal Drain & Plumbing career!</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px,1fr))", gap: "2rem", maxWidth: 800, margin: "0 auto" }}>
             <div style={{ overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.1)" }}>
-              <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=Plumbing+Jobs" alt="Plumbing Jobs Toronto" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+              <Image src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg" alt="Plumbing Jobs Toronto" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--primary)", marginBottom: "1rem" }}>Toronto, ON</h3>
                 <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Now</a>
               </div>
             </div>
             <div style={{ overflow: "hidden", boxShadow: "0 4px 20px rgba(0,0,0,0.1)" }}>
-              <Image src="https://via.placeholder.com/500x300/2B5D4C/FFFFFF?text=GTA+Careers" alt="Careers in GTA" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
+              <Image src="https://images.pexels.com/photos/2837863/pexels-photo-2837863.jpeg" alt="Careers in GTA" width={500} height={300} style={{ width: "100%", height: "220px", objectFit: "cover" }} />
               <div style={{ padding: "1.5rem", background: "#fff" }}>
                 <h3 style={{ color: "var(--primary)", marginBottom: "1rem" }}>Greater Toronto Area</h3>
                 <a href="/contact-us" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Apply Now</a>

@@ -15,7 +15,7 @@ export default function Page() {
       county="Laramie County"
       countySlug="laramie-county"
       phone="(307) 632-4000"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09a5be0b68b15db1a6e8_lYuqBOK9fRuPmNE3FaHxT52sMQFzXnVQAHLPGDXYEAs.webp"
+      heroImg="https://images.pexels.com/photos/2279822/pexels-photo-2279822.jpeg?auto=compress&cs=tinysrgb&w=1600"
       diagnosticFee="$110"
       rating="5.0"
       reviewCount="89"

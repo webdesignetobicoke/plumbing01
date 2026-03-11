@@ -11,13 +11,13 @@ export const metadata: Metadata = {
 };
 
 const services = [
-  { title: "AC Installation", href: "/service/ac-installation", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "AC Repair", href: "/service/ac-repair", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "AC Maintenance", href: "/service/ac-maintenance", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "AC Replacement", href: "/service/ac-replacement", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Mini-Split Installation", href: "/service/mini-split-installation", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Mini-Split Repair", href: "/service/mini-split-repair", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Annual AC Tune-Up", href: "/service/ac-tune-up", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
+  { title: "AC Installation", href: "/service/ac-installation", img: "https://images.pexels.com/photos/5632635/pexels-photo-5632635.jpeg" },
+  { title: "AC Repair", href: "/service/ac-repair", img: "https://images.pexels.com/photos/5632634/pexels-photo-5632634.jpeg" },
+  { title: "AC Maintenance", href: "/service/ac-maintenance", img: "https://images.pexels.com/photos/5081620/pexels-photo-5081620.jpeg" },
+  { title: "AC Replacement", href: "/service/ac-replacement", img: "https://images.pexels.com/photos/5632633/pexels-photo-5632633.jpeg" },
+  { title: "Mini-Split Installation", href: "/service/mini-split-installation", img: "https://images.pexels.com/photos/5081618/pexels-photo-5081618.jpeg" },
+  { title: "Mini-Split Repair", href: "/service/mini-split-repair", img: "https://images.pexels.com/photos/5632632/pexels-photo-5632632.jpeg" },
+  { title: "Annual AC Tune-Up", href: "/service/ac-tune-up", img: "https://images.pexels.com/photos/5081621/pexels-photo-5081621.jpeg" },
 ];
 
 export default function AirConditioningPage() {
@@ -49,7 +49,7 @@ export default function AirConditioningPage() {
               </p>
             </div>
             <Image
-              src="https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=800https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671faea4d94004a34722f5de_Service%20Category%20-%20Air%20Condistioner%20Services%20-%20Aspen%20Mountain%20Plumbing.jpgh=400https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671faea4d94004a34722f5de_Service%20Category%20-%20Air%20Condistioner%20Services%20-%20Aspen%20Mountain%20Plumbing.jpgfit=crop&q=80"
+              src="https://images.pexels.com/photos/5632635/pexels-photo-5632635.jpeg"
               alt="Air Conditioning Services"
               width={600} height={420}
               style={{ width: "100%", objectFit: "cover" }}

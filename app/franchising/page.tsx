@@ -14,20 +14,20 @@ export default function FranchisingPage() {
       <Navbar />
       <section style={{ background: "var(--primary)", padding: "3rem 2rem", textAlign: "center" }}>
         <div style={{ maxWidth: 700, margin: "0 auto" }}>
-          <p style={{ color: "var(--accent)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Aspen Mountain Plumbing</p>
+          <p style={{ color: "var(--accent)", fontSize: "0.7rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", marginBottom: "0.5rem" }}>Crystal Drain & Plumbing</p>
           <h1 style={{ color: "#fff", fontSize: "clamp(2rem,4vw,3rem)", marginBottom: "1rem" }}>Franchising</h1>
-          <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Own an Aspen Mountain Plumbing franchise and bring the Gold Leaf Standard to your community.</p>
+          <p style={{ color: "rgba(255,255,255,0.75)", marginBottom: "2rem" }}>Own a Crystal Drain & Plumbing franchise and bring the Gold Leaf Standard to your community.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container" style={{ maxWidth: 800 }}>
-          <h2 style={{ color: "var(--primary)", marginBottom: "1rem" }}>Build Your Future with Aspen Mountain Plumbing</h2>
+          <h2 style={{ color: "var(--primary)", marginBottom: "1rem" }}>Build Your Future with Crystal Drain & Plumbing</h2>
           <p style={{ color: "var(--text-mid)", lineHeight: 1.8, marginBottom: "1.5rem" }}>Crystal Drain & Plumbing is a fast-growing Toronto-based plumbing and HVAC company built on the Gold Leaf Standard of service. Our franchise model gives motivated entrepreneurs the opportunity to own and operate their own plumbing business with the support of an established brand, proven systems, and experienced leadership.</p>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(220px,1fr))", gap: "1.5rem", marginBottom: "2rem" }}>
             {[
-              ["Proven Brand", "Leverage the Aspen Mountain Plumbing name, reputation, and marketing systems."],
+              ["Proven Brand", "Leverage the Crystal Drain & Plumbing name, reputation, and marketing systems."],
               ["Training & Support", "Comprehensive training program and ongoing operational support."],
               ["Exclusive Territory", "Own your market with an exclusive service territory agreement."],
               ["Technology Stack", "Access to our ServiceTitan dispatch, booking, and customer management platform."],

@@ -15,7 +15,7 @@ export default function Page() {
       county="Durham Region"
       countySlug="durham-region"
       phone="(647) 686-4566"
-      heroImg="https://via.placeholder.com/1600x600/2B5D4C/FFFFFF?text=Ajax+ON"
+      heroImg="/locations/ajax.jpg"
       diagnosticFee="$95"
       rating="4.8"
       reviewCount="198"

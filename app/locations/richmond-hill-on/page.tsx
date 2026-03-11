@@ -15,7 +15,7 @@ export default function Page() {
       county="York Region"
       countySlug="york-region"
       phone="(647) 686-4566"
-      heroImg="https://via.placeholder.com/1600x600/2B5D4C/FFFFFF?text=Richmond+Hill+ON"
+      heroImg="/locations/richmond hill.jpg"
       diagnosticFee="$95"
       rating="4.8"
       reviewCount="234"

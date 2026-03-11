@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Kitchen Faucet Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2339722/pexels-photo-2339722.jpeg"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
       tagline="Professional kitchen faucet installation across Toronto area. From single-handle to pull-down sprayer faucets, we install all styles with expert connections."
       sections={[

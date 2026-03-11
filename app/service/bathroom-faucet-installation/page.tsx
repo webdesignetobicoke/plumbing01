@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Bathroom Faucet Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/586019/pexels-photo-586019.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Professional bathroom faucet installation across Toronto area. We install all brands and styles with expert plumbing connections."
       sections={[

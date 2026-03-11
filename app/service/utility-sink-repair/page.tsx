@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Utility Sink Repair"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2310904/pexels-photo-2310904.jpeg"
       parentCategory={{ label: "Plumbing Services", href: "/service-type/general-plumbing" }}
       tagline="Professional utility sink repair services across Toronto. Fix leaks, clogs, and damaged utility sinks."
       sections={[

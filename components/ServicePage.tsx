@@ -4,15 +4,15 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GoldLeafCTA from "@/components/GoldLeafCTA";
 
-const WEBCLIP = "https://via.placeholder.com/128x128/2B5D4C/C9A84C?text=CD";
+const WEBCLIP = "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg";
 
 const serviceCategories = [
-  { label: "Residential Plumber", href: "/service-type/residential-plumber" },
-  { label: "Clogged Drains", href: "/service-type/clogged-drains" },
-  { label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" },
-  { label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" },
-  { label: "Home Heating", href: "/service-type/home-heating" },
-  { label: "Air Conditioning", href: "/service-type/air-conditioning" },
+  { label: "Residential Plumber", href: "/service-type/residential-plumber", icon: "■" },
+  { label: "Clogged Drains", href: "/service-type/clogged-drains", icon: "●" },
+  { label: "Bathroom Plumber", href: "/service-type/bathroom-plumber", icon: "▲" },
+  { label: "Kitchen Plumber", href: "/service-type/kitchen-plumber", icon: "◆" },
+  { label: "Home Heating", href: "/service-type/home-heating", icon: "▸" },
+  { label: "Air Conditioning", href: "/service-type/air-conditioning", icon: "○" },
 ];
 
 const googleProfiles = [
@@ -63,7 +63,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
             <p style={{ color: "rgba(255,255,255,0.8)", marginBottom: "2rem", fontSize: "1rem", lineHeight: 1.7 }}>{tagline}</p>
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
               <a href="tel:+18332697794" className="btn btn-outline-white">(647) 686-4566</a>
-              <a href="https://booking.aspenmtnplumbing.com" className="btn btn-accent">Schedule Service</a>
+              <a href="https://booking.crystaldrainplumbing.com" className="btn btn-accent">Schedule Service</a>
             </div>
           </div>
           <div>
@@ -118,7 +118,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
               <div style={{ background: "#f8f8f8", padding: "2rem", marginTop: "2.5rem", borderLeft: "4px solid var(--accent)" }}>
                 <h3 style={{ fontSize: "1.1rem", color: "#000", marginBottom: "0.5rem" }}>Schedule Your Service Today!</h3>
                 <p style={{ fontSize: "0.875rem", color: "#444", margin: "0 0 1.25rem" }}>Easy to use online booking platform with up-to-date availability.</p>
-                <a href="https://booking.aspenmtnplumbing.com" className="btn btn-accent">Book Online Now</a>
+                <a href="https://booking.crystaldrainplumbing.com" className="btn btn-accent">Book Online Now</a>
               </div>
             </div>
 
@@ -129,7 +129,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
                 <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--accent)", marginBottom: "1rem" }}>Our Google Business Profiles</h4>
                 {googleProfiles.map(p => (
                   <a key={p.city} href={p.href} target="_blank" rel="noopener noreferrer" style={{ display: "block", padding: "0.75rem", background: "#fff", marginBottom: "0.5rem", transition: "box-shadow 0.15s", boxShadow: "0 1px 4px rgba(0,0,0,0.07)" }}>
-                    <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "#000", marginBottom: "0.2rem" }}>Aspen Mountain Plumbing - {p.city}</div>
+                    <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "#000", marginBottom: "0.2rem" }}>Crystal Drain & Plumbing - {p.city}</div>
                     <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
                       <span style={{ color: "var(--accent)", fontSize: "0.8rem" }}>★★★★★</span>
                       <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "#000" }}>{p.rating}</span>
@@ -145,7 +145,7 @@ export default function ServicePage({ title, heroImg, parentCategory, tagline, s
                 <h4 style={{ fontSize: "0.65rem", fontWeight: 900, letterSpacing: "0.2em", textTransform: "uppercase", color: "#fff", marginBottom: "1rem" }}>Service Categories</h4>
                 {serviceCategories.map(cat => (
                   <Link key={cat.href} href={cat.href} style={{ display: "flex", alignItems: "center", gap: "0.6rem", padding: "0.6rem 0", borderBottom: "1px solid rgba(255,255,255,0.08)", color: "rgba(255,255,255,0.75)", fontSize: "0.82rem", transition: "color 0.15s" }}>
-                    <Image src={WEBCLIP} alt="" width={20} height={20} />
+                    <span style={{ fontSize: "1.2rem" }}>{cat.icon}</span>
                     {cat.label}
                   </Link>
                 ))}

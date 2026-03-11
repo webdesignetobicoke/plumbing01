@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Grease Trap Cleaning"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2815899/pexels-photo-2815899.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Commercial Plumbing", href: "/service-type/commercial-plumbing" }}
       tagline="Professional grease trap cleaning and maintenance for restaurants and commercial properties across Toronto."
       sections={[

@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Dishwasher Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2238808/pexels-photo-2238808.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Kitchen Plumber", href: "/service-type/kitchen-plumber" }}
       tagline="Professional dishwasher installation across Toronto area. We handle plumbing connections, drain hookup, and ensure leak-free operation."
       sections={[

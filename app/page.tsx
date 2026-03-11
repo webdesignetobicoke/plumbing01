@@ -5,8 +5,6 @@ import Footer from "@/components/Footer";
 import GoldLeafCTA from "@/components/GoldLeafCTA";
 import FAQList from "@/components/FAQList";
 
-const LOGO_ICON = "https://via.placeholder.com/200x200/2B5D4C/FFFFFF?text=Crystal+Drain";
-
 // ─── DATA ──────────────────────────────────────────────────────────────────────
 const allLocations = [
   { city: "Toronto, ON", zip: "M8X", slug: "toronto-on" },
@@ -32,28 +30,28 @@ const plumbingServices = [
     desc: "We unclog all types of drains for immediate solutions to drainage issues.",
     cta: "Drain Cleaning Services",
     href: "/service-type/clogged-drains",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Cleaning",
+    img: "/drain cleaning.jpeg",
   },
   {
     title: "Sewer Repair",
     desc: "Sewer line issues require immediate professional attention and expertise.",
     cta: "Sewer Repair Services",
     href: "/service-type/residential-plumber",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Sewer+Repair",
+    img: "/sewar repair.jpeg",
   },
   {
     title: "Main Drain",
     desc: "Main drain services for residential and commercial properties in the GTA.",
     cta: "Main Drain Services",
     href: "/service-type/bathroom-plumber",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Main+Drain",
+    img: "/main drain.webp",
   },
   {
     title: "Emergency Plumbing",
     desc: "24/7 emergency plumbing services available when you need us most.",
     cta: "Emergency Services",
     href: "/service-type/kitchen-plumber",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Emergency+Plumbing",
+    img: "/emergency plumbing.jpg",
   },
 ];
 
@@ -62,15 +60,15 @@ const hvacServices = [
     title: "Power Flushing",
     desc: "High-pressure water flushing to clean pipes and remove debris.",
     cta: "Power Flushing Services",
-    href: "/service-type/home-heating",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Power+Flushing",
+    href: "/service/power-flushing",
+    img: "/power flushing.png",
   },
   {
     title: "Commercial Services",
     desc: "Professional drain and plumbing services for commercial properties.",
     cta: "Commercial Services",
-    href: "/service-type/air-conditioning",
-    img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Commercial+Services",
+    href: "/service/commercial-services",
+    img: "/commercial plumbing.jpeg",
   },
 ];
 
@@ -88,27 +86,27 @@ const brands = [
 ];
 
 const reviews = [
-  { name: "Mike Curtis", location: "Toronto, ON", text: "Very courteous and efficient.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Mike+C" },
-  { name: "Tami McWhorter", location: "Mississauga, ON", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Tami+M" },
-  { name: "Tasha Mowrey", location: "Oakville, ON", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Tasha+M" },
-  { name: "Haley Rueb", location: "Toronto, ON", text: "Our plumber with Crystal Drain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Haley+R" },
-  { name: "Angie Mattocks", location: "Etobicoke, ON", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Angie+M" },
-  { name: "Caleb Whetsell", location: "Brampton, ON", text: "Very professional and helpful.", img: "https://via.placeholder.com/150x150/2B5D4C/FFFFFF?text=Caleb+W" },
+  { name: "Mike Curtis", location: "Toronto, ON", text: "Very courteous and efficient.", img: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" },
+  { name: "Tami McWhorter", location: "Mississauga, ON", text: "We developed a leak and they were there within 2 hours! He was so nice and did such a wonderful job!", img: "https://images.pexels.com/photos/2733918/pexels-photo-2733918.jpeg" },
+  { name: "Tasha Mowrey", location: "Oakville, ON", text: "Very good experience. Didn't push services I didn't need. Will use again if needed.", img: "https://images.pexels.com/photos/2128906/pexels-photo-2128906.jpeg" },
+  { name: "Haley Rueb", location: "Toronto, ON", text: "Our plumber with Crystal Drain was very helpful, friendly, and competent. He took care of our plumbing problem, looking at the whole picture, and answered any questions I had.", img: "https://images.pexels.com/photos/2172282/pexels-photo-2172282.jpeg" },
+  { name: "Angie Mattocks", location: "Etobicoke, ON", text: "Arrived early, was very thorough and explained everything well. Very knowledgeable. Did everything he could to help. Very nice person.", img: "https://images.pexels.com/photos/3719517/pexels-photo-3719517.jpeg" },
+  { name: "Caleb Whetsell", location: "Brampton, ON", text: "Very professional and helpful.", img: "https://images.pexels.com/photos/2128911/pexels-photo-2128911.jpeg" },
 ];
 
 const articles = [
-  { title: "Toronto Water Quality: What Every Homeowner Should Know", excerpt: "Understanding Toronto's water system and what it means for your home's plumbing. Learn about water hardness and treatment options for GTA homes.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Water", href: "/blog" },
-  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", excerpt: "Discover available rebates and incentives in Toronto for upgrading to energy-efficient plumbing and HVAC systems.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Toronto+Rebates", href: "/blog" },
-  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", excerpt: "Expert tips from Crystal Drain & Plumbing on how to prevent burst pipes during Toronto's harsh winters.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Winter+Pipes", href: "/blog" },
-  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", excerpt: "Learn about the latest drain cleaning and plumbing repair technology available to Greater Toronto Area homeowners.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Drain+Tech", href: "/blog" },
-  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", excerpt: "Comparing tankless vs traditional water heaters for Toronto homes. Find out which is best for your needs and budget.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Tankless+WH", href: "/blog" },
-  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", excerpt: "Transform your Toronto bathroom with modern plumbing solutions. Ideas for sink installations, fixtures, and layouts.", img: "https://via.placeholder.com/600x400/2B5D4C/FFFFFF?text=Bathroom+Reno", href: "/blog" },
+  { title: "Toronto Water Quality: What Every Homeowner Should Know", excerpt: "Understanding Toronto's water system and what it means for your home's plumbing. Learn about water hardness and treatment options for GTA homes.", img: "https://images.pexels.com/photos/11658940/pexels-photo-11658940.jpeg?w=600&h=400&fit=crop", href: "/blog" },
+  { title: "Energy Rebates for Toronto Homeowners: Save on Your Plumbing Upgrades", excerpt: "Discover available rebates and incentives in Toronto for upgrading to energy-efficient plumbing and HVAC systems.", img: "https://images.pexels.com/photos/1029635/pexels-photo-1029635.jpeg?w=600&h=400&fit=crop", href: "/blog" },
+  { title: "Winter Pipe Freezing Prevention Guide for Toronto Homes", excerpt: "Expert tips from Crystal Drain & Plumbing on how to prevent burst pipes during Toronto's harsh winters.", img: "https://images.pexels.com/photos/7937299/pexels-photo-7937299.jpeg?w=600&h=400&fit=crop", href: "/blog" },
+  { title: "Drain Cleaning Technology: What's New in Toronto Plumbing", excerpt: "Learn about the latest drain cleaning and plumbing repair technology available to Greater Toronto Area homeowners.", img: "https://images.pexels.com/photos/14953886/pexels-photo-14953886.jpeg?w=600&h=400&fit=crop", href: "/blog" },
+  { title: "Tankless Water Heaters: Toronto Homeowner's Guide", excerpt: "Comparing tankless vs traditional water heaters for Toronto homes. Find out which is best for your needs and budget.", img: "https://images.pexels.com/photos/7937300/pexels-photo-7937300.jpeg?w=600&h=400&fit=crop", href: "/blog" },
+  { title: "Bathroom Plumbing Renovation Ideas for Toronto Homes", excerpt: "Transform your Toronto bathroom with modern plumbing solutions. Ideas for sink installations, fixtures, and layouts.", img: "https://images.pexels.com/photos/271631/pexels-photo-271631.jpeg?w=600&h=400&fit=crop", href: "/blog" },
 ];
 
 const faqs = [
   { q: "How do I shut off the main water in my home?", a: "The location of the shut-off valve can vary based on the age of the home. In most newer homes, the valve is located in the utility room near your water heater prior to the water meter. If you still can't find it, look for the shut-off valve near your water meter or where the main water line enters your home. Turn the handle clockwise to close it." },
   { q: "Do you have a drain inspection camera?", a: "Yes, we have state-of-the-art drain inspection cameras that allow us to inspect up to 200 feet of your drain line. Our high-resolution cameras provide a clear view of the inside of your pipes, helping us accurately locate and diagnose any issues, such as clogs, leaks, or damage." },
-  { q: "Can you service me today?", a: "At Aspen Mountain Plumbing, we understand that plumbing issues can't always wait. That's why we offer a convenient online booking platform that allows you, the homeowner, to schedule service at a time that works best for you. Our online booking system shows up-to-the-minute availability, so you can easily find a slot that fits your schedule. Plus, you have the option to choose the plumber you prefer based on their availability." },
+  { q: "Can you service me today?", a: "At Crystal Drain & Plumbing, we understand that plumbing issues can't always wait. That's why we offer a convenient online booking platform that allows you, the homeowner, to schedule service at a time that works best for you. Our online booking system shows up-to-the-minute availability, so you can easily find a slot that fits your schedule. Plus, you have the option to choose the plumber you prefer based on their availability." },
   { q: "How long should my water heater last?", a: "The lifespan of a water heater depends on several factors. Traditional natural gas water heaters can last 6 years or more. Electric water heaters typically last around 8 to 12 years. Tankless water heaters often last more than 20 years. Heat pump water heaters can last 10 to 15 years with proper maintenance." },
   { q: "How quickly can you respond to emergencies?", a: "Crystal Drain & Plumbing offers 24/7 emergency plumbing services to the Greater Toronto Area. Our team can typically respond within hours of your call, depending on current demand and location." },
 ];
@@ -143,7 +141,7 @@ export default function HomePage() {
 
       {/* ── HERO ─────────────────────────────────────────────────────────── */}
       <section className="hero">
-        <div className="hero-bg" style={{ backgroundImage: `url('https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fb09de4af2a0886ed8bd4a_Plumbers%20in%20Wyoming%20-%20Aspen%20Mountain%20Plumbing.jpg')` }} />
+        <div className="hero-bg" style={{ backgroundImage: `url('/hero image.jpg')`, backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed" }} />
         <div className="hero-overlay" />
         <div className="hero-content">
           <span className="eyebrow animate-up">Plumbing &amp; HVAC in Toronto</span>
@@ -158,7 +156,7 @@ export default function HomePage() {
             <div>
               <div className="company-name">Crystal Drain & Plumbing</div>
               <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginTop: "2px" }}>
-                <div className="stars">★★★★★</div>
+                <div className="stars" style={{ color: "#FFD700" }}>★★★★★</div>
                 <span className="score" style={{ color: "#fff", fontWeight: 900, fontSize: "1rem" }}>4.9</span>
                 <a href="#reviews" className="reviews" style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.8rem" }}>250+ reviews</a>
               </div>
@@ -191,18 +189,52 @@ export default function HomePage() {
             <p>With service across the Greater Toronto Area. Please enter your location:</p>
           </div>
           <div className="location-search">
-            <input type="text" placeholder="Enter city or zip code..." />
+            <input type="text" placeholder="Enter city or postal code..." />
             <button>Search</button>
           </div>
           <div className="locations-grid">
             {allLocations.map(loc => (
               <Link key={loc.slug} href={`/locations/${loc.slug}`} className="location-card">
-                <Image src={LOGO_ICON} alt="" width={26} height={26} />
+                <div style={{ fontSize: "1.5rem", color: "var(--primary)", display: "flex", alignItems: "center", justifyContent: "center", width: "32px", height: "32px" }}>
+                  📍
+                </div>
                 <div>
                   <div className="city">{loc.city}</div>
                   <div className="zip">{loc.zip}</div>
                 </div>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── BADGES ───────────────────────────────────────────────────────── */}
+      <section style={{ backgroundColor: "#e8f3ff", paddingTop: "3rem", paddingBottom: "3rem" }}>
+        <div className="container">
+          <div className="section-header center" style={{ marginBottom: "3rem" }}>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
+            <h2>Trusted certifications & awards</h2>
+            <p>Industry-recognized badges and certifications that demonstrate our commitment to quality and customer satisfaction.</p>
+          </div>
+          <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(8, 1fr)",
+            gap: "1.5rem",
+            alignItems: "center"
+          }}>
+            {[
+              { src: "/badges /HomeStars.png", alt: "HomeStars" },
+              { src: "/badges /bbb logo.png", alt: "BBB" },
+              { src: "/badges /google guaranteed logo.png", alt: "Google Guaranteed" },
+              { src: "/badges /trust pilot reviews logo.png", alt: "TrustPilot" },
+              { src: "/badges /yelp reviews logo.png", alt: "Yelp" },
+              { src: "/badges /baeumler approved logo.png", alt: "Baeumler Approved" },
+              { src: "/badges /toronto cash back program logo.png", alt: "Toronto Cash Back" },
+              { src: "/badges /wsib cspaat ontario logo.png", alt: "WSIB" },
+            ].map((badge, idx) => (
+              <div key={idx} style={{ display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <Image src={badge.src} alt={badge.alt} width={80} height={80} style={{ maxWidth: "100%", height: "auto" }} />
+              </div>
             ))}
           </div>
         </div>
@@ -214,22 +246,24 @@ export default function HomePage() {
           <div className="about-grid">
             <div className="about-image-wrap">
               <Image
-                src="https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/66fbf4890b436aab0c972466_Aspen%20Mountain%20Plumbing%20Family%20Owned%20Plumbing%20Service%20Company%20In%20Wyoming.jpg"
-                alt="Aspen Mountain Plumbing family"
+                src="/about us.jpg"
+                alt="Crystal Drain & Plumbing team"
                 width={600} height={500}
               />
             </div>
             <div>
-              <span className="eyebrow">Aspen Mountain Plumbing</span>
-              <h2>About Us - Aspen Mountain Plumbing</h2>
+              <span className="eyebrow">Crystal Drain & Plumbing</span>
+              <h2>About Us - Crystal Drain & Plumbing</h2>
               <div className="about-pillars">
                 {[
-                  { title: "A Passion For Great Service", desc: "It's our passion for great service that drives our team to exceed the expectations of every Toronto GTA homeowner." },
-                  { title: "A Customer First Experience", desc: "We prioritize your needs, ensuring a personalized and exceptional experience with each job we service." },
-                  { title: "A Commitment To Quality", desc: "Our unwavering dedication to excellence ensures every Toronto homeowner receives reliable, top-quality service every time." },
+                  { title: "A Passion For Great Service", desc: "It's our passion for great service that drives our team to exceed the expectations of every Toronto GTA homeowner.", num: "1" },
+                  { title: "A Customer First Experience", desc: "We prioritize your needs, ensuring a personalized and exceptional experience with each job we service.", num: "2" },
+                  { title: "A Commitment To Quality", desc: "Our unwavering dedication to excellence ensures every Toronto homeowner receives reliable, top-quality service every time.", num: "3" },
                 ].map(p => (
                   <div key={p.title} className="about-pillar">
-                    <Image src={LOGO_ICON} alt="" width={32} height={32} />
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "50px", height: "50px", backgroundColor: "var(--primary)", color: "#fff", borderRadius: "50%", fontSize: "1.5rem", fontWeight: "bold", flexShrink: 0 }}>
+                      {p.num}
+                    </div>
                     <div>
                       <h3>{p.title}</h3>
                       <p>{p.desc}</p>
@@ -318,8 +352,8 @@ export default function HomePage() {
               { value: "100%", label: "Customer Satisfaction" },
             ].map(s => (
               <div key={s.label} className="stat-item">
-                <div className="stat-value">{s.value}</div>
-                <div className="stat-label">{s.label}</div>
+                <div className="stat-value" style={{ color: "rgba(201,168,76,0.9)", fontWeight: 900, fontSize: "2.5rem" }}>{s.value}</div>
+                <div className="stat-label" style={{ color: "rgba(255,255,255,0.8)", fontSize: "0.95rem" }}>{s.label}</div>
               </div>
             ))}
           </div>
@@ -340,7 +374,9 @@ export default function HomePage() {
                 <Stars />
                 <p className="review-text">&ldquo;{r.text}&rdquo;</p>
                 <div className="review-author">
-                  <Image src={r.img} alt={r.name} width={40} height={40} style={{ borderRadius: "50%", objectFit: "cover" }} />
+                  <div style={{ width: "40px", height: "40px", borderRadius: "50%", backgroundColor: "var(--primary)", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: "bold", fontSize: "0.9rem", flexShrink: 0 }}>
+                    {r.name.split(" ").map(n => n[0]).join("")}
+                  </div>
                   <div>
                     <div className="review-name">{r.name}</div>
                     <div className="review-location">{r.location} · Google</div>
@@ -384,14 +420,14 @@ export default function HomePage() {
       <section className="section">
         <div className="container">
           <div className="section-header center">
-            <span className="eyebrow">Aspen Mountain Plumbing</span>
+            <span className="eyebrow">Crystal Drain & Plumbing</span>
             <h2>Frequently Asked Questions</h2>
             <p>Our FAQ section helps you find answers to common plumbing questions quickly and easily.</p>
           </div>
           <FAQList faqs={faqs} />
           <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
             <p style={{ color: "var(--text-mid)", marginBottom: "1rem", fontWeight: 700 }}>Still have questions?</p>
-            <p style={{ color: "var(--text-mid)", marginBottom: "1.5rem", fontSize: "0.9rem" }}>Feel free to reach out to Aspen Mountain Plumbing.</p>
+            <p style={{ color: "var(--text-mid)", marginBottom: "1.5rem", fontSize: "0.9rem" }}>Feel free to reach out to Crystal Drain & Plumbing.</p>
             <Link href="/contact-us" className="btn btn-primary">Contact Us</Link>
           </div>
         </div>

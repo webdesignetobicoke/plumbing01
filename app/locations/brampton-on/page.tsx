@@ -15,7 +15,7 @@ export default function Page() {
       county="Peel Region"
       countySlug="peel-region"
       phone="(647) 686-4566"
-      heroImg="https://via.placeholder.com/1600x600/2B5D4C/FFFFFF?text=Brampton+ON"
+      heroImg="/locations/brampton.jpg"
       diagnosticFee="$95"
       rating="4.8"
       reviewCount="301"

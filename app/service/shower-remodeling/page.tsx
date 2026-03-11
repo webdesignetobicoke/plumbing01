@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Shower Remodeling"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2310904/pexels-photo-2310904.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Professional shower remodeling and renovation services across Toronto. Full bathroom shower upgrades."
       sections={[

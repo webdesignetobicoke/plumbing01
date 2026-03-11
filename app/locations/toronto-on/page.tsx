@@ -15,7 +15,7 @@ export default function Page() {
       county="Greater Toronto Area"
       countySlug="greater-toronto-area"
       phone="(647) 686-4566"
-      heroImg="https://via.placeholder.com/1600x600/2B5D4C/FFFFFF?text=Toronto+ON"
+      heroImg="/locations/toronto.jpg"
       diagnosticFee="$95"
       rating="4.9"
       reviewCount="428"

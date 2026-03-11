@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Bathtub Faucet Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/5711732/pexels-photo-5711732.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Professional bathtub faucet and valve installation across Toronto. Expert installation of shower valves and trim."
       sections={[

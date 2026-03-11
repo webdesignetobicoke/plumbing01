@@ -15,7 +15,7 @@ export default function Page() {
       county="Uinta County"
       countySlug="unita-county"
       phone="(647) 686-4566"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09b81e3462cbcdf6de90_Lj8rdcpLAQFlBsVelgxuIlU3UiknBi9FP3yWmDrFuYw.webp"
+      heroImg="https://images.pexels.com/photos/2279828/pexels-photo-2279828.jpeg?auto=compress&cs=tinysrgb&w=1600"
       diagnosticFee="$110"
       rating="4.7"
       reviewCount="372"

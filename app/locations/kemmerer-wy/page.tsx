@@ -15,7 +15,7 @@ export default function Page() {
       county="Lincoln County"
       countySlug="lincoln-county"
       phone="(647) 686-4566"
-      heroImg="https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09cc0c8a0d06ae6d48b6_ZI19MrUDsefFpRhlBOb9WMzb8N-Ob53sN8_9IpFHblo.webp"
+      heroImg="https://images.pexels.com/photos/2279830/pexels-photo-2279830.jpeg?auto=compress&cs=tinysrgb&w=1600"
       diagnosticFee="$110"
       rating="4.7"
       reviewCount="372"

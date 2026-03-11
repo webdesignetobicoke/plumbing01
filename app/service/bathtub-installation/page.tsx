@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Bathtub Installation"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Professional bathtub installation for new construction and renovations across Toronto and the GTA."
       sections={[

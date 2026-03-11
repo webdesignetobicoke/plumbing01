@@ -1,8 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const LOGO = "https://via.placeholder.com/100x100/2B5D4C/C9A84C?text=Crystal+Drain";
-const WEBCLIP = "https://via.placeholder.com/128x128/2B5D4C/C9A84C?text=CD";
+const WEBCLIP = "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg";
 
 export default function Footer() {
   return (
@@ -11,7 +10,7 @@ export default function Footer() {
         {/* Brand col */}
         <div className="footer-col-brand">
           <div className="logo">
-            <Link href="/"><Image src={LOGO} alt="Crystal Drain & Plumbing" width={180} height={46} /></Link>
+            <Link href="/"><Image src="/logo.svg" alt="Crystal Drain & Plumbing" width={180} height={46} /></Link>
           </div>
           <a href="tel:+16476864566" className="footer-phone">(647) 686-4566</a>
           <Link href="/contact-us" className="btn btn-primary" style={{ fontSize: "0.7rem", padding: "0.7rem 1.25rem" }}>

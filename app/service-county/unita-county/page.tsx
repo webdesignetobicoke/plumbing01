@@ -2,8 +2,8 @@ import CountyPage from "@/components/CountyPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Plumbing & HVAC Services Uinta County | Aspen Mountain Plumbing",
-  description: "Expert plumbing and HVAC services throughout Uinta County. Aspen Mountain Plumbing serves all cities and communities in Uinta County, Wyoming.",
+  title: "Plumbing & HVAC Services Uinta County | Crystal Drain & Plumbing",
+  description: "Expert plumbing and HVAC services throughout Uinta County. Crystal Drain & Plumbing serves all cities and communities in Uinta County, Wyoming.",
 };
 
 export default function Page() {
@@ -11,7 +11,7 @@ export default function Page() {
     <CountyPage
       county="Uinta County"
       state="Wyoming"
-      tagline="Choose your city in Uinta County, and call Aspen Mountain Plumbing."
+      tagline="Choose your city in Uinta County, and call Crystal Drain & Plumbing."
       cities={[
         { name: "Evanston, WY", slug: "evanston-wy", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09afbe0b68b15db1c0a6_HEuqiK2lDABOajJ8ZAaA-52VGQ9MmG8c5u9Eo7EPNR8.webp" },
         { name: "Lyman, WY", slug: "lyman-wy", img: "https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc09d3a3ae0e01b74b2e11_DdMqYvAMvzqGXGpGST0JNPBJaJwNjwIf9A7sM-k3Xes.webp" },

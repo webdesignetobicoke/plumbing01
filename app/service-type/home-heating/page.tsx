@@ -11,14 +11,14 @@ export const metadata: Metadata = {
 };
 
 const services = [
-  { title: "Furnace Installation", href: "/service/furnace-installation", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Furnace Repair", href: "/service/furnace-repair", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Furnace Maintenance", href: "/service/furnace-maintenance", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Heat Pump Installation", href: "/service/heat-pump-installation", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Heat Pump Repair", href: "/service/heat-pump-repair", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Boiler Installation", href: "/service/boiler-installation", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Boiler Repair", href: "/service/boiler-repair", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
-  { title: "Annual Heating Tune-Up", href: "/service/heating-tune-up", img: "https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=600https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegh=400https://cdn.prod.website-files.com/66fbfa10acc227665751a712/66fc5feb0f037871fd01b440_ujTpC3J8qFnfl8t_FCHhU0g5dAUfNf_aAsoZq2EEduA.jpegfit=crop&q=80" },
+  { title: "Furnace Installation", href: "/service/furnace-installation", img: "https://images.pexels.com/photos/5632637/pexels-photo-5632637.jpeg" },
+  { title: "Furnace Repair", href: "/service/furnace-repair", img: "https://images.pexels.com/photos/5081619/pexels-photo-5081619.jpeg" },
+  { title: "Furnace Maintenance", href: "/service/furnace-maintenance", img: "https://images.pexels.com/photos/5632630/pexels-photo-5632630.jpeg" },
+  { title: "Heat Pump Installation", href: "/service/heat-pump-installation", img: "https://images.pexels.com/photos/2659685/pexels-photo-2659685.jpeg" },
+  { title: "Heat Pump Repair", href: "/service/heat-pump-repair", img: "https://images.pexels.com/photos/5632638/pexels-photo-5632638.jpeg" },
+  { title: "Boiler Installation", href: "/service/boiler-installation", img: "https://images.pexels.com/photos/4393661/pexels-photo-4393661.jpeg" },
+  { title: "Boiler Repair", href: "/service/boiler-repair", img: "https://images.pexels.com/photos/5632636/pexels-photo-5632636.jpeg" },
+  { title: "Annual Heating Tune-Up", href: "/service/heating-tune-up", img: "https://images.pexels.com/photos/6393323/pexels-photo-6393323.jpeg" },
 ];
 
 export default function HomeHeatingPage() {
@@ -52,7 +52,7 @@ export default function HomeHeatingPage() {
               </p>
             </div>
             <Image
-              src="https://via.placeholder.com/800x400/2B5D4C/FFFFFF?text=Plumbing+Service?w=800https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fab9eee5f14950cd9c39f_Service%20Category%20-%20Home%20Heating%20Services%20-%20Aspen%20Mountain%20Plumbing.jpgh=400https://cdn.prod.website-files.com/66f99713e14c68996f4f3756/671fab9eee5f14950cd9c39f_Service%20Category%20-%20Home%20Heating%20Services%20-%20Aspen%20Mountain%20Plumbing.jpgfit=crop&q=80"
+              src="https://images.pexels.com/photos/5632637/pexels-photo-5632637.jpeg"
               alt="Home Heating Services"
               width={600} height={420}
               style={{ width: "100%", objectFit: "cover" }}

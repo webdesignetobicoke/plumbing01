@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <ServicePage
       title="Shower Head Replacement"
-      heroImg="https://via.placeholder.com/1200x300"
+      heroImg="https://images.pexels.com/photos/2569839/pexels-photo-2569839.jpeg?auto=compress&cs=tinysrgb&w=1200"
       parentCategory={{ label: "Bathroom Plumber", href: "/service-type/bathroom-plumber" }}
       tagline="Professional shower head replacement across Toronto. Upgrade to modern shower heads with better flow and features."
       sections={[
